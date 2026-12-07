@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">Ponastavi prilagoditve aktivne teme na privzete.</string>
     <string name="reset_to_defaults">Ponastavitev na prednastavljene nastavitve</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">Naslov</string>
+    <string name="rest_api_address_none">Ni omrežne povezave</string>
+    <string name="rest_api_documentation">Dokumentacija API</string>
+    <string name="rest_api_error">Strežnik ne teče: %1$s</string>
+    <string name="rest_api_local_only">Samo lokalno omrežje</string>
+    <string name="rest_api_local_only_summary">Zavrni odjemalce zunaj lokalnega omrežja. To ni preverjanje pristnosti!</string>
+    <string name="rest_api_permission_missing">Manjka dovoljenje za naprave v bližini. Druge naprave se ne morejo povezati.</string>
+    <string name="rest_api_port">Vrata</string>
+    <string name="rest_api_port_invalid">Neveljavna vrata. Uporabite število med 1024 in 65535.</string>
+    <string name="rest_api_summary">Branje in nastavljanje alarmov prek lokalnega omrežja, npr. iz Home Assistanta. Brez preverjanja pristnosti!</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>

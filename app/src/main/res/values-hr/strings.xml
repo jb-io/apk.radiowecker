@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">Vrati prilagodbe za aktivnu temu na zadano.</string>
     <string name="reset_to_defaults">Vrati na tvorničke postavke</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">Adresa</string>
+    <string name="rest_api_address_none">Nema mrežne veze</string>
+    <string name="rest_api_documentation">API dokumentacija</string>
+    <string name="rest_api_error">Poslužitelj nije pokrenut: %1$s</string>
+    <string name="rest_api_local_only">Samo lokalna mreža</string>
+    <string name="rest_api_local_only_summary">Odbij klijente izvan lokalne mreže. Ovo nije autentifikacija!</string>
+    <string name="rest_api_permission_missing">Nedostaje dopuštenje za uređaje u blizini. Ostali uređaji se ne mogu povezati.</string>
+    <string name="rest_api_port">Port</string>
+    <string name="rest_api_port_invalid">Nevažeći port. Upotrijebite broj između 1024 i 65535.</string>
+    <string name="rest_api_summary">Čitanje i postavljanje alarma putem lokalne mreže, npr. iz Home Assistanta. Bez autentifikacije!</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>

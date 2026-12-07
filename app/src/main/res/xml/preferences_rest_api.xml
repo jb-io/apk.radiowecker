@@ -1,0 +1,45 @@
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:key="restApi"
+    app:fragment="de.jbio.radiowecker.PreferencesFragment"
+    app:title="@string/rest_api">
+
+    <SwitchPreferenceCompat
+        app:defaultValue="false"
+        app:iconSpaceReserved="false"
+        app:key="restApiEnabled"
+        app:summary="@string/rest_api_summary"
+        app:title="@string/rest_api" />
+
+    <Preference
+        app:iconSpaceReserved="false"
+        app:key="restApiAddress"
+        app:selectable="false"
+        app:title="@string/rest_api_address" />
+
+    <EditTextPreference
+        app:defaultValue="8080"
+        app:dialogTitle="@string/rest_api_port"
+        app:iconSpaceReserved="false"
+        app:key="restApiPort"
+        app:title="@string/rest_api_port"
+        app:useSimpleSummaryProvider="true" />
+
+    <SwitchPreferenceCompat
+        app:defaultValue="true"
+        app:iconSpaceReserved="false"
+        app:key="restApiLocalNetworkOnly"
+        app:summary="@string/rest_api_local_only_summary"
+        app:title="@string/rest_api_local_only" />
+
+    <Preference
+        app:iconSpaceReserved="false"
+        app:key="restApiDocumentation"
+        app:title="@string/rest_api_documentation">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="https://github.com/jb-io/apk.radiowecker/blob/master/docs/rest-api.md" />
+    </Preference>
+
+</PreferenceScreen>

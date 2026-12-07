@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">アクティブなテーマのカスタマイズをデフォルトに戻す。</string>
     <string name="reset_to_defaults">初期設定にリセット</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">アドレス</string>
+    <string name="rest_api_address_none">ネットワーク接続がありません</string>
+    <string name="rest_api_documentation">API ドキュメント</string>
+    <string name="rest_api_error">サーバーが実行されていません: %1$s</string>
+    <string name="rest_api_local_only">ローカルネットワークのみ</string>
+    <string name="rest_api_local_only_summary">ローカルネットワーク外のクライアントを拒否します。これは認証ではありません！</string>
+    <string name="rest_api_permission_missing">付近のデバイスの権限がありません。他のデバイスから接続できません。</string>
+    <string name="rest_api_port">ポート</string>
+    <string name="rest_api_port_invalid">無効なポートです。1024～65535 の数値を使用してください。</string>
+    <string name="rest_api_summary">ローカルネットワーク経由でアラームを読み取り・設定します（例: Home Assistant から）。認証はありません！</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>

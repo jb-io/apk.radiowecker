@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">إعادة ضبط</string>
     <string name="reset_theme_defaults_summary">إعادة تعيين تخصيصات السمة النشطة إلى الافتراضية.</string>
     <string name="reset_to_defaults">إعادة الضبط الافتراضي</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">العنوان</string>
+    <string name="rest_api_address_none">لا يوجد اتصال بالشبكة</string>
+    <string name="rest_api_documentation">توثيق الواجهة البرمجية</string>
+    <string name="rest_api_error">الخادم لا يعمل: %1$s</string>
+    <string name="rest_api_local_only">الشبكة المحلية فقط</string>
+    <string name="rest_api_local_only_summary">رفض العملاء من خارج الشبكة المحلية. هذا ليس مصادقة!</string>
+    <string name="rest_api_permission_missing">إذن الأجهزة المجاورة مفقود. لا يمكن للأجهزة الأخرى الاتصال.</string>
+    <string name="rest_api_port">المنفذ</string>
+    <string name="rest_api_port_invalid">منفذ غير صالح. استخدم رقمًا بين 1024 و65535.</string>
+    <string name="rest_api_summary">قراءة المنبهات وضبطها عبر الشبكة المحلية، مثلًا من Home Assistant. بدون مصادقة!</string>
     <string name="rss">شريط آر إس إس</string>
     <string name="rss_charset">ترميز الأحرف</string>
     <string name="rss_data_error">حدث خطأ. لا توجد بيانات متاحة.</string>

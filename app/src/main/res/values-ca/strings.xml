@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">restablir</string>
     <string name="reset_theme_defaults_summary">Restableix les personalitzacions del tema actiu per defecte.</string>
     <string name="reset_to_defaults">Restableix els valors predeterminats</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">Adreça</string>
+    <string name="rest_api_address_none">Sense connexió de xarxa</string>
+    <string name="rest_api_documentation">Documentació de l\'API</string>
+    <string name="rest_api_error">El servidor no s\'està executant: %1$s</string>
+    <string name="rest_api_local_only">Només xarxa local</string>
+    <string name="rest_api_local_only_summary">Rebutja clients de fora de la xarxa local. Això no és una autenticació!</string>
+    <string name="rest_api_permission_missing">Falta el permís per a dispositius propers. Altres dispositius no es poden connectar.</string>
+    <string name="rest_api_port">Port</string>
+    <string name="rest_api_port_invalid">Port no vàlid. Utilitzeu un número entre 1024 i 65535.</string>
+    <string name="rest_api_summary">Llegeix i configura alarmes a través de la xarxa local, p. ex. des de Home Assistant. Sense autenticació!</string>
     <string name="rss">Ticker RSS</string>
     <string name="rss_charset">codificació de caràcters</string>
     <string name="rss_data_error">S\'ha produït un error. No hi ha dades disponibles.</string>

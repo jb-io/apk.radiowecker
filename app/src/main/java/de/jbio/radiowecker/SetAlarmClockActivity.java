@@ -414,6 +414,25 @@ public class SetAlarmClockActivity extends AppCompatActivity {
         if (layout != null) {
             layout.updateAlarmClockEntry(event.entry);
         }
+        replaceOrAddEntry(event.entry);
+    }
+
+    /**
+     * Alarms may also be created or changed outside of this screen (e.g. via the REST API).
+     * Keeps the list in sync; events for the screen's own entry objects change nothing.
+     */
+    private void replaceOrAddEntry(SimpleTime entry) {
+        if (entries == null || entry == null) return;
+        for (int i = 0; i < entries.size(); i++) {
+            if (entries.get(i).id == entry.id) {
+                if (entries.get(i) == entry) return;
+                entries.set(i, entry);
+                update();
+                return;
+            }
+        }
+        entries.add(entry);
+        update();
     }
 
     public void onAlarmEntryDeleted(OnAlarmEntryDeleted event) {

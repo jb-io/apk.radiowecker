@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">Obnoviť prispôsobenia pre aktívnu tému na predvolené.</string>
     <string name="reset_to_defaults">Obnoviť predvolené nastavenia</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">Adresa</string>
+    <string name="rest_api_address_none">Žiadne pripojenie k sieti</string>
+    <string name="rest_api_documentation">Dokumentácia API</string>
+    <string name="rest_api_error">Server nebeží: %1$s</string>
+    <string name="rest_api_local_only">Iba miestna sieť</string>
+    <string name="rest_api_local_only_summary">Odmietať klientov mimo miestnej siete. Nejde o overenie totožnosti!</string>
+    <string name="rest_api_permission_missing">Chýba povolenie pre zariadenia v okolí. Ostatné zariadenia sa nemôžu pripojiť.</string>
+    <string name="rest_api_port">Port</string>
+    <string name="rest_api_port_invalid">Neplatný port. Použite číslo od 1024 do 65535.</string>
+    <string name="rest_api_summary">Čítanie a nastavenie budíkov cez miestnu sieť, napr. z Home Assistant. Bez overenia!</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>

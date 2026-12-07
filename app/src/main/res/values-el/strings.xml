@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">Επαναφορά προσαρμογών για το ενεργό θέμα στις προεπιλογές.</string>
     <string name="reset_to_defaults">Επαναφορά στις αρχικές ρυθμίσεις</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">Διεύθυνση</string>
+    <string name="rest_api_address_none">Δεν υπάρχει σύνδεση δικτύου</string>
+    <string name="rest_api_documentation">Τεκμηρίωση API</string>
+    <string name="rest_api_error">Ο διακομιστής δεν εκτελείται: %1$s</string>
+    <string name="rest_api_local_only">Μόνο τοπικό δίκτυο</string>
+    <string name="rest_api_local_only_summary">Απόρριψη πελατών εκτός του τοπικού δικτύου. Αυτό δεν είναι έλεγχος ταυτότητας!</string>
+    <string name="rest_api_permission_missing">Λείπει η άδεια για συσκευές κοντά. Άλλες συσκευές δεν μπορούν να συνδεθούν.</string>
+    <string name="rest_api_port">Θύρα</string>
+    <string name="rest_api_port_invalid">Μη έγκυρη θύρα. Χρησιμοποιήστε έναν αριθμό από 1024 έως 65535.</string>
+    <string name="rest_api_summary">Ανάγνωση και ρύθμιση ξυπνητηριών μέσω του τοπικού δικτύου, π.χ. από το Home Assistant. Χωρίς έλεγχο ταυτότητας!</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>

@@ -76,6 +76,12 @@
         app:title="@string/webhooks"/>
 
     <Preference
+        app:icon="@drawable/ic_api"
+        app:key="restApi"
+        app:fragment="de.jbio.radiowecker.PreferencesFragment"
+        app:title="@string/rest_api"/>
+
+    <Preference
         app:icon="@drawable/ic_help"
         app:key="help"
         app:fragment="de.jbio.radiowecker.PreferencesFragment"

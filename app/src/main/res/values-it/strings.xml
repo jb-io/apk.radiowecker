@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">ripristina</string>
     <string name="reset_theme_defaults_summary">Ripristina le personalizzazioni del tema attivo ai valori predefiniti.</string>
     <string name="reset_to_defaults">Reset ai valori predefiniti</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">Indirizzo</string>
+    <string name="rest_api_address_none">Nessuna connessione di rete</string>
+    <string name="rest_api_documentation">Documentazione API</string>
+    <string name="rest_api_error">Il server non è in esecuzione: %1$s</string>
+    <string name="rest_api_local_only">Solo rete locale</string>
+    <string name="rest_api_local_only_summary">Rifiuta i client esterni alla rete locale. Questa non è un\'autenticazione!</string>
+    <string name="rest_api_permission_missing">Manca l\'autorizzazione per i dispositivi nelle vicinanze. Gli altri dispositivi non possono connettersi.</string>
+    <string name="rest_api_port">Porta</string>
+    <string name="rest_api_port_invalid">Porta non valida. Usa un numero tra 1024 e 65535.</string>
+    <string name="rest_api_summary">Leggi e configura le sveglie tramite la rete locale, ad es. da Home Assistant. Nessuna autenticazione!</string>
     <string name="rss">Lettore RSS</string>
     <string name="rss_charset">codifica caratteri</string>
     <string name="rss_data_error">Si è verificato un errore. Nessun dato disponibile.</string>

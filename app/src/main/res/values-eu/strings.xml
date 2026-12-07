@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">Berrezarri gai aktiboaren pertsonalizazioak lehenetsitakora.</string>
     <string name="reset_to_defaults">Reset to default</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">Helbidea</string>
+    <string name="rest_api_address_none">Ez dago sare-konexiorik</string>
+    <string name="rest_api_documentation">APIaren dokumentazioa</string>
+    <string name="rest_api_error">Zerbitzaria ez dago martxan: %1$s</string>
+    <string name="rest_api_local_only">Sare lokala soilik</string>
+    <string name="rest_api_local_only_summary">Baztertu sare lokaletik kanpoko bezeroak. Hau ez da autentifikazio bat!</string>
+    <string name="rest_api_permission_missing">Inguruko gailuetarako baimena falta da. Beste gailuak ezin dira konektatu.</string>
+    <string name="rest_api_port">Ataka</string>
+    <string name="rest_api_port_invalid">Ataka baliogabea. Erabili 1024 eta 65535 arteko zenbaki bat.</string>
+    <string name="rest_api_summary">Irakurri eta konfiguratu alarmak sare lokalaren bidez, adib. Home Assistant-etik. Autentifikaziorik gabe!</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>

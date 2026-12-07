@@ -316,6 +316,17 @@ simply follow these steps
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">Reset customizations for the active theme to default.</string>
     <string name="reset_to_defaults">Reset to defaults</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">Address</string>
+    <string name="rest_api_address_none">No network connection</string>
+    <string name="rest_api_documentation">API documentation</string>
+    <string name="rest_api_error">Server not running: %1$s</string>
+    <string name="rest_api_local_only">Local network only</string>
+    <string name="rest_api_local_only_summary">Reject clients outside the local network. This is not an authentication!</string>
+    <string name="rest_api_permission_missing">Permission for nearby devices is missing. Other devices cannot connect.</string>
+    <string name="rest_api_port">Port</string>
+    <string name="rest_api_port_invalid">Invalid port. Use a number between 1024 and 65535.</string>
+    <string name="rest_api_summary">Read and configure alarms over the local network, e.g. from Home Assistant. No authentication!</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>

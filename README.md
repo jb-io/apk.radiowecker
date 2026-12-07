@@ -32,6 +32,7 @@ Quellcode: <https://github.com/jb-io/apk.radiowecker>
   jetzt beim Abspielen eines Radiosenders im lokalen Netzwerk angefragt
 - Keine Bewertungsaufforderung und keine Links zur Bewertung im Google Play Store
 - Webhooks: Wecker-Ereignisse können konfigurierbare URLs aufrufen (siehe unten)
+- REST API: Wecker lassen sich über das lokale Netzwerk lesen und einstellen (siehe unten)
 
 Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der Git-Historie.
 
@@ -76,6 +77,28 @@ Vollständige Beschreibung des Formats: [`docs/webhooks.md`](docs/webhooks.md).
 Webhooks werden „fire and forget" gesendet (5 s Timeout, 1 Wiederholung) und beeinflussen
 den Wecker nicht. Ziele im lokalen Netzwerk benötigen ab Android 17 die Berechtigung für das
 lokale Netzwerk; sie wird beim Speichern einer lokalen URL angefragt.
+
+## REST API
+
+Unter *Einstellungen → REST API* startet die App einen kleinen HTTP-Server (Standard-Port
+`8080`), über den sich Wecker per JSON lesen, anlegen, ändern und löschen lassen, z.B. aus
+Home Assistant. Der Server läuft in einem dauerhaften Vordergrunddienst; die erreichbare
+Adresse steht in den Einstellungen und in der Benachrichtigung.
+
+```bash
+curl http://192.168.1.5:8080/api/v1/alarms
+curl -X PATCH http://192.168.1.5:8080/api/v1/alarms/3 \
+     -H 'Content-Type: application/json' -d '{"enabled":false}'
+```
+
+Endpunkte: `/api/v1/status`, `/api/v1/radio-stations`, `/api/v1/alarms[/{id}]`
+(`GET`, `POST`, `PUT`, `PATCH`, `DELETE`) sowie `/api/v1/alarms/active/stop|snooze`.
+
+**Es gibt keine Authentifizierung.** Als Schutz ist „Nur lokales Netzwerk" standardmäßig an
+(Client-Adresse und `Host`-Header müssen lokal sein), und ändernde Anfragen benötigen
+`Content-Type: application/json` (schützt vor Webseiten im Browser). Ab Android 17 wird die
+Berechtigung für Geräte in der Nähe (lokales Netzwerk) benötigt, um Verbindungen anzunehmen.
+Vollständige Beschreibung: [`docs/rest-api.md`](docs/rest-api.md).
 
 ## Bauen
 

@@ -256,20 +256,7 @@ public class AlarmClockLayout extends LinearLayout {
             dialog.show(fm, "custom sounds");
         });
 
-        String stationName = getResources().getString(R.string.radio_station_none);
-        if (alarmClockEntry != null && alarmClockEntry.radioStationIndex > -1) {
-
-            stationName = getResources().getString(R.string.radio_station) + " #" + (alarmClockEntry.radioStationIndex + 1);
-            if (radioStations != null) {
-                RadioStation station = radioStations.get(alarmClockEntry.radioStationIndex);
-                if (station != null) {
-                    stationName = station.name;
-                }
-            }
-
-        }
-
-        textViewRadio.setText(stationName);
+        updateRadioStationText();
         textViewRadio.setOnClickListener(view -> {
             if (alarmClockEntry == null) return;
 
@@ -364,10 +351,26 @@ public class AlarmClockLayout extends LinearLayout {
                 // The permission for reading the external storage ma not be granted.
             }
             textViewSound.setText(displayName);
+            updateRadioStationText();
             setupVibrationIcon();
             setupDeleteIcon();
         }
         invalidate();
+    }
+
+    private void updateRadioStationText() {
+        String stationName = getResources().getString(R.string.radio_station_none);
+        if (alarmClockEntry != null && alarmClockEntry.radioStationIndex > -1) {
+            stationName = getResources().getString(R.string.radio_station)
+                    + " #" + (alarmClockEntry.radioStationIndex + 1);
+            if (radioStations != null) {
+                RadioStation station = radioStations.get(alarmClockEntry.radioStationIndex);
+                if (station != null) {
+                    stationName = station.name;
+                }
+            }
+        }
+        textViewRadio.setText(stationName);
     }
 
     void setupVibrationIcon() {

@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">resetuj</string>
     <string name="reset_theme_defaults_summary">Przywróć domyślne dostosowania aktywnego motywu.</string>
     <string name="reset_to_defaults">Przywrócenie ustawień domyślnych</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">Adres</string>
+    <string name="rest_api_address_none">Brak połączenia sieciowego</string>
+    <string name="rest_api_documentation">Dokumentacja API</string>
+    <string name="rest_api_error">Serwer nie działa: %1$s</string>
+    <string name="rest_api_local_only">Tylko sieć lokalna</string>
+    <string name="rest_api_local_only_summary">Odrzucaj klientów spoza sieci lokalnej. To nie jest uwierzytelnianie!</string>
+    <string name="rest_api_permission_missing">Brak uprawnienia do urządzeń w pobliżu. Inne urządzenia nie mogą się połączyć.</string>
+    <string name="rest_api_port">Port</string>
+    <string name="rest_api_port_invalid">Nieprawidłowy port. Użyj liczby z zakresu od 1024 do 65535.</string>
+    <string name="rest_api_summary">Odczyt i konfiguracja alarmów przez sieć lokalną, np. z Home Assistant. Bez uwierzytelniania!</string>
     <string name="rss">Czytnik RSS</string>
     <string name="rss_charset">kodowanie znaków</string>
     <string name="rss_data_error">Wystąpił błąd. Brak dostępnych danych.</string>

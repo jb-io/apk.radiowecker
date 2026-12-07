@@ -25,6 +25,7 @@ import android.util.Log;
 
 import de.jbio.radiowecker.Settings;
 import de.jbio.radiowecker.Utility;
+import de.jbio.radiowecker.integrations.IntegrationService;
 import de.jbio.radiowecker.services.CheckChargingStateJob;
 import de.jbio.radiowecker.services.ScreenWatcherService;
 import de.jbio.radiowecker.services.SqliteIntentService;
@@ -47,6 +48,7 @@ public class BootReceiver extends BroadcastReceiver {
 
             Settings settings = new Settings(context);
             ScreenWatcherService.conditionallyStart(context, settings);
+            IntegrationService.update(context);
         } catch (Exception e) {
             Log.e(TAG, "Error in onReceive", e);
         }

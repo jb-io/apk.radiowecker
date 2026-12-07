@@ -132,6 +132,15 @@
         </service>
 
         <service
+            android:name=".integrations.IntegrationService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Hosts a user-enabled local network server (REST API) that home automation systems use to read and configure alarms. It must stay reachable permanently, which no other foreground service type covers." />
+        </service>
+
+        <service
             android:name=".services.ImageCopyService"
             android:exported="false"
             android:foregroundServiceType="dataSync"

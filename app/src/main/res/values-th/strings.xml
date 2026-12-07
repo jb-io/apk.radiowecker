@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">รีเซ็ตการปรับแต่งสำหรับธีมที่ใช้งานเป็นค่าเริ่มต้น</string>
     <string name="reset_to_defaults">Reset to defaults</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">ที่อยู่</string>
+    <string name="rest_api_address_none">ไม่มีการเชื่อมต่อเครือข่าย</string>
+    <string name="rest_api_documentation">เอกสาร API</string>
+    <string name="rest_api_error">เซิร์ฟเวอร์ไม่ทำงาน: %1$s</string>
+    <string name="rest_api_local_only">เครือข่ายท้องถิ่นเท่านั้น</string>
+    <string name="rest_api_local_only_summary">ปฏิเสธไคลเอนต์ที่อยู่นอกเครือข่ายท้องถิ่น นี่ไม่ใช่การยืนยันตัวตน!</string>
+    <string name="rest_api_permission_missing">ไม่มีสิทธิ์สำหรับอุปกรณ์ใกล้เคียง อุปกรณ์อื่นไม่สามารถเชื่อมต่อได้</string>
+    <string name="rest_api_port">พอร์ต</string>
+    <string name="rest_api_port_invalid">พอร์ตไม่ถูกต้อง ใช้ตัวเลขระหว่าง 1024 ถึง 65535</string>
+    <string name="rest_api_summary">อ่านและตั้งค่าการปลุกผ่านเครือข่ายท้องถิ่น เช่น จาก Home Assistant ไม่มีการยืนยันตัวตน!</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>

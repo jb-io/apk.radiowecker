@@ -34,7 +34,8 @@ import de.jbio.radiowecker.radiostreamapi.LocalNetworkAddress;
 
 /**
  * Handles the ACCESS_LOCAL_NETWORK runtime permission (Android 17+), which is required to
- * play radio streams hosted in the local network. Requests are only made from activities;
+ * play radio streams hosted in the local network and to accept connections from it (REST
+ * API). Requests are only made from activities;
  * services rely on the regular stream failure handling (e.g. the alarm tone fallback).
  */
 public final class LocalNetworkPermission {
@@ -51,6 +52,18 @@ public final class LocalNetworkPermission {
     public static boolean isRequiredFor(@NonNull Context context, @Nullable String streamUrl) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.CINNAMON_BUN) return false;
         if (!LocalNetworkAddress.isLocalUrl(streamUrl)) return false;
+        return ContextCompat.checkSelfPermission(
+                context, Manifest.permission.ACCESS_LOCAL_NETWORK
+        ) != PackageManager.PERMISSION_GRANTED;
+    }
+
+    /**
+     * @return true if the permission is required (Android 17+) but not granted. Used for
+     * features that talk to arbitrary local hosts, e.g. the REST API server, which needs it
+     * to accept incoming connections from the local network.
+     */
+    public static boolean isMissing(@NonNull Context context) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.CINNAMON_BUN) return false;
         return ContextCompat.checkSelfPermission(
                 context, Manifest.permission.ACCESS_LOCAL_NETWORK
         ) != PackageManager.PERMISSION_GRANTED;

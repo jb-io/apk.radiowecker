@@ -63,6 +63,7 @@ import de.jbio.radiowecker.events.OnNewLightSensorValue;
 import de.jbio.radiowecker.events.OnPowerConnectionChanged;
 import de.jbio.radiowecker.events.OnRadioStreamStarted;
 import de.jbio.radiowecker.events.OnRadioStreamStopped;
+import de.jbio.radiowecker.integrations.IntegrationService;
 import de.jbio.radiowecker.models.BatteryValue;
 import de.jbio.radiowecker.models.SimpleTime;
 import de.jbio.radiowecker.models.TimeRange;
@@ -408,6 +409,7 @@ public class NightDreamActivity extends AppCompatActivity
             AudioManage.activateDnDMode(true, mySettings.activateDoNotDisturbAllowPriority);
         }
         ScreenWatcherService.conditionallyStart(this, mySettings);
+        IntegrationService.update(this);
 
         scheduleShutdown();
         nReceiver = registerNotificationReceiver();

@@ -43,7 +43,7 @@ public final class LocalNetworkAddress {
     }
 
     @Nullable
-    static String extractHost(@Nullable String url) {
+    public static String extractHost(@Nullable String url) {
         if (Utility.isEmpty(url)) return null;
         String rest = url.trim();
         int schemeEnd = rest.indexOf("://");
@@ -69,7 +69,7 @@ public final class LocalNetworkAddress {
         return rest.isEmpty() ? null : rest.toLowerCase(Locale.ROOT);
     }
 
-    static boolean isLocalHost(@Nullable String host) {
+    public static boolean isLocalHost(@Nullable String host) {
         if (Utility.isEmpty(host)) return false;
         if (host.endsWith(".")) {
             host = host.substring(0, host.length() - 1);

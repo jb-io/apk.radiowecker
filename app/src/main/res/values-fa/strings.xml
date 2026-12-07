@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">تنظیم مجدد</string>
     <string name="reset_theme_defaults_summary">بازنشانی سفارشی‌سازی‌های تم فعال به حالت پیش‌فرض.</string>
     <string name="reset_to_defaults">برگشت به حالت اولیه</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">نشانی</string>
+    <string name="rest_api_address_none">اتصال شبکه وجود ندارد</string>
+    <string name="rest_api_documentation">مستندات API</string>
+    <string name="rest_api_error">سرور اجرا نمی‌شود: %1$s</string>
+    <string name="rest_api_local_only">فقط شبکه محلی</string>
+    <string name="rest_api_local_only_summary">رد کلاینت‌های خارج از شبکه محلی. این احراز هویت نیست!</string>
+    <string name="rest_api_permission_missing">مجوز دستگاه‌های نزدیک وجود ندارد. دستگاه‌های دیگر نمی‌توانند متصل شوند.</string>
+    <string name="rest_api_port">پورت</string>
+    <string name="rest_api_port_invalid">پورت نامعتبر است. عددی بین 1024 و 65535 وارد کنید.</string>
+    <string name="rest_api_summary">خواندن و تنظیم زنگ‌ها از طریق شبکه محلی، مثلاً از Home Assistant. بدون احراز هویت!</string>
     <string name="rss">نشانگر RSS</string>
     <string name="rss_charset">رمزگذاری کاراکتر</string>
     <string name="rss_data_error">خطایی رخ داد. هیچ داده ای در دسترس نیست.</string>

@@ -29,6 +29,7 @@ public class Config {
 
     public final static int NOTIFICATION_ID_DISMISS_ALARMS = 1338;
     public final static int NOTIFICATION_ID_FOREGROUND_SERVICES = 1339;
+    public final static int NOTIFICATION_ID_INTEGRATIONS = 1340;
     public final static String NOTIFICATION_CHANNEL_ID_ALARMS = "de.jbio.radiowecker.notification_channel_alarms";
     public final static String NOTIFICATION_CHANNEL_ID_RADIO = "de.jbio.radiowecker.notification_channel_radio";
     public final static String NOTIFICATION_CHANNEL_ID_SERVICES = "de.jbio.radiowecker.notification_channel_services";

@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">reiniciar</string>
     <string name="reset_theme_defaults_summary">Redefinir as personalizações do tema ativo para o padrão.</string>
     <string name="reset_to_defaults">Redefinir para valores padrão</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">Endereço</string>
+    <string name="rest_api_address_none">Sem conexão de rede</string>
+    <string name="rest_api_documentation">Documentação da API</string>
+    <string name="rest_api_error">O servidor não está em execução: %1$s</string>
+    <string name="rest_api_local_only">Somente rede local</string>
+    <string name="rest_api_local_only_summary">Rejeitar clientes fora da rede local. Isso não é uma autenticação!</string>
+    <string name="rest_api_permission_missing">Falta a permissão para dispositivos próximos. Outros dispositivos não conseguem se conectar.</string>
+    <string name="rest_api_port">Porta</string>
+    <string name="rest_api_port_invalid">Porta inválida. Use um número entre 1024 e 65535.</string>
+    <string name="rest_api_summary">Leia e configure alarmes pela rede local, por exemplo, a partir do Home Assistant. Sem autenticação!</string>
     <string name="rss">Indicador RSS</string>
     <string name="rss_charset">codificação de caracteres</string>
     <string name="rss_data_error">Ocorreu um erro. Não há dados disponíveis.</string>

@@ -309,6 +309,17 @@ simply follow these steps
     <string name="reset">сброс</string>
     <string name="reset_theme_defaults_summary">Сбросить настройки активной темы по умолчанию.</string>
     <string name="reset_to_defaults">Сброс настроек</string>
+    <string name="rest_api">REST API</string>
+    <string name="rest_api_address">Адрес</string>
+    <string name="rest_api_address_none">Нет подключения к сети</string>
+    <string name="rest_api_documentation">Документация API</string>
+    <string name="rest_api_error">Сервер не запущен: %1$s</string>
+    <string name="rest_api_local_only">Только локальная сеть</string>
+    <string name="rest_api_local_only_summary">Отклонять клиентов вне локальной сети. Это не аутентификация!</string>
+    <string name="rest_api_permission_missing">Отсутствует разрешение на доступ к устройствам поблизости. Другие устройства не могут подключиться.</string>
+    <string name="rest_api_port">Порт</string>
+    <string name="rest_api_port_invalid">Недопустимый порт. Используйте число от 1024 до 65535.</string>
+    <string name="rest_api_summary">Чтение и настройка будильников через локальную сеть, например из Home Assistant. Без аутентификации!</string>
     <string name="rss">RSS лента</string>
     <string name="rss_charset">кодировка символов</string>
     <string name="rss_data_error">Произошла ошибка. Данные недоступны.</string>

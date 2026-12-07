@@ -67,6 +67,7 @@ import de.jbio.radiowecker.models.ThemePreset;
 import de.jbio.radiowecker.repositories.ThemePresetManager;
 import de.jbio.radiowecker.receivers.PowerConnectionReceiver;
 import de.jbio.radiowecker.receivers.WakeUpReceiver;
+import de.jbio.radiowecker.restapi.RestApiPreferences;
 import de.jbio.radiowecker.services.ImageCopyService;
 import de.jbio.radiowecker.services.ScreenWatcherService;
 import de.jbio.radiowecker.ui.ClockLayout;
@@ -507,6 +508,10 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
                 case "webhooks":
                     setPreferencesFromResource(R.xml.preferences_webhooks, rootKey);
                     WebhookPreferences.setup(this);
+                    break;
+                case "restApi":
+                    setPreferencesFromResource(R.xml.preferences_rest_api, rootKey);
+                    RestApiPreferences.setup(this);
                     break;
                 case "help":
                     setPreferencesFromResource(R.xml.preferences_help_feedback, rootKey);
