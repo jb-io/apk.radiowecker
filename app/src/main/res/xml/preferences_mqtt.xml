@@ -1,0 +1,145 @@
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:key="mqtt"
+    app:fragment="de.jbio.radiowecker.PreferencesFragment"
+    app:title="@string/mqtt">
+
+    <SwitchPreferenceCompat
+        app:defaultValue="false"
+        app:iconSpaceReserved="false"
+        app:key="mqttEnabled"
+        app:summary="@string/mqtt_summary"
+        app:title="@string/mqtt" />
+
+    <Preference
+        app:iconSpaceReserved="false"
+        app:key="mqttStatus"
+        app:selectable="false"
+        app:title="@string/mqtt_status" />
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/mqtt_broker">
+
+        <EditTextPreference
+            app:dialogTitle="@string/mqtt_host"
+            app:iconSpaceReserved="false"
+            app:key="mqttHost"
+            app:title="@string/mqtt_host"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            app:defaultValue="1883"
+            app:dialogTitle="@string/mqtt_port"
+            app:iconSpaceReserved="false"
+            app:key="mqttPort"
+            app:title="@string/mqtt_port"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            app:defaultValue="false"
+            app:iconSpaceReserved="false"
+            app:key="mqttTls"
+            app:summary="@string/mqtt_tls_summary"
+            app:title="@string/mqtt_tls" />
+
+        <EditTextPreference
+            app:dialogTitle="@string/mqtt_username"
+            app:iconSpaceReserved="false"
+            app:key="mqttUsername"
+            app:title="@string/mqtt_username"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            app:dialogTitle="@string/mqtt_password"
+            app:iconSpaceReserved="false"
+            app:key="mqttPassword"
+            app:persistent="false"
+            app:title="@string/mqtt_password" />
+
+        <EditTextPreference
+            app:dialogTitle="@string/mqtt_client_id"
+            app:iconSpaceReserved="false"
+            app:key="mqttClientId"
+            app:title="@string/mqtt_client_id"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/mqtt_topics">
+
+        <EditTextPreference
+            app:dialogTitle="@string/mqtt_base_topic"
+            app:iconSpaceReserved="false"
+            app:key="mqttBaseTopic"
+            app:title="@string/mqtt_base_topic"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            app:defaultValue="300"
+            app:dialogMessage="@string/mqtt_interval_summary"
+            app:dialogTitle="@string/mqtt_interval"
+            app:iconSpaceReserved="false"
+            app:key="mqttInterval"
+            app:title="@string/mqtt_interval"
+            app:useSimpleSummaryProvider="true" />
+
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:iconSpaceReserved="false"
+            app:key="mqttSingleTopics"
+            app:summary="@string/mqtt_single_topics_summary"
+            app:title="@string/mqtt_single_topics" />
+
+        <EditTextPreference
+            app:defaultValue="20"
+            app:dialogMessage="@string/mqtt_charge_limits_summary"
+            app:dialogTitle="@string/mqtt_charge_lower"
+            app:iconSpaceReserved="false"
+            app:key="mqttChargeLower"
+            app:title="@string/mqtt_charge_lower"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            app:defaultValue="80"
+            app:dialogMessage="@string/mqtt_charge_limits_summary"
+            app:dialogTitle="@string/mqtt_charge_upper"
+            app:iconSpaceReserved="false"
+            app:key="mqttChargeUpper"
+            app:title="@string/mqtt_charge_upper"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/mqtt_home_assistant">
+
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:iconSpaceReserved="false"
+            app:key="mqttDiscovery"
+            app:summary="@string/mqtt_discovery_summary"
+            app:title="@string/mqtt_discovery" />
+
+        <EditTextPreference
+            app:defaultValue="homeassistant"
+            app:dependency="mqttDiscovery"
+            app:dialogTitle="@string/mqtt_discovery_prefix"
+            app:iconSpaceReserved="false"
+            app:key="mqttDiscoveryPrefix"
+            app:title="@string/mqtt_discovery_prefix"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+    <Preference
+        app:iconSpaceReserved="false"
+        app:key="mqttDocumentation"
+        app:title="@string/mqtt_documentation">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="https://github.com/jb-io/apk.radiowecker/blob/master/docs/mqtt.md" />
+    </Preference>
+
+</PreferenceScreen>

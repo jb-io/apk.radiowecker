@@ -33,6 +33,8 @@ Quellcode: <https://github.com/jb-io/apk.radiowecker>
 - Keine Bewertungsaufforderung und keine Links zur Bewertung im Google Play Store
 - Webhooks: Wecker-Ereignisse können konfigurierbare URLs aufrufen (siehe unten)
 - REST API: Wecker lassen sich über das lokale Netzwerk lesen und einstellen (siehe unten)
+- MQTT: Wecker, Wecker-Ereignisse und Gerätestatus per MQTT, Steuerung der Wecker und
+  Home-Assistant-Discovery (siehe unten)
 
 Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der Git-Historie.
 
@@ -99,6 +101,30 @@ Endpunkte: `/api/v1/status`, `/api/v1/radio-stations`, `/api/v1/alarms[/{id}]`
 `Content-Type: application/json` (schützt vor Webseiten im Browser). Ab Android 17 wird die
 Berechtigung für Geräte in der Nähe (lokales Netzwerk) benötigt, um Verbindungen anzunehmen.
 Vollständige Beschreibung: [`docs/rest-api.md`](docs/rest-api.md).
+
+## MQTT
+
+Unter *Einstellungen → MQTT* verbindet sich die App mit einem MQTT-Broker (MQTT 3.1.1,
+optional TLS und Benutzer/Passwort). Der Client läuft im selben Vordergrunddienst wie die
+REST API und verbindet sich bei Verbindungsabbruch automatisch neu (exponentielles Backoff,
+sofort bei neuem Netzwerk).
+
+| Topic                         | Inhalt                                                            |
+|-------------------------------|-------------------------------------------------------------------|
+| `<basis>/availability`        | `online` / `offline` (retained, Last Will)                        |
+| `<basis>/state`               | Gerätestatus als JSON: Akku, Display, Stromquelle, Uptime, Ladeempfehlung, Radio, nächster Wecker (retained) |
+| `<basis>/<feld>`              | Einzelwerte des Status (optional, retained)                         |
+| `<basis>/alarms[/<id>]`       | Wecker im Format der REST API (retained)                            |
+| `<basis>/event`               | Wecker-Ereignisse im Webhook-Format                                 |
+| `<basis>/cmd/...`             | Befehle: `alarms/create`, `alarms/<id>/set` (JSON oder `ON`/`OFF`), `alarms/<id>/delete`, `alarm/stop`, `alarm/snooze`, `refresh` |
+| `<basis>/cmd_result`          | Ergebnis jedes Befehls                                              |
+
+Basis-Topic standardmäßig `radiowecker/<modell>`. Statusfelder und Topic-Aufbau entsprechen
+der App *Device Info MQTT*. Mit Home-Assistant-Discovery (Standard: an) erscheinen u.a. ein
+Schalter pro Wecker, „Nächster Wecker", Stopp-/Schlummer-Tasten, Radio- und Akku-Sensoren.
+Das Passwort wird unverschlüsselt im privaten App-Speicher abgelegt (nicht im
+Einstellungsexport und nicht in Android-Backups). Vollständige Beschreibung:
+[`docs/mqtt.md`](docs/mqtt.md).
 
 ## Bauen
 

@@ -65,8 +65,11 @@ public final class RestApiController implements HttpHandler {
     private final RestApiBackend backend;
     private final Supplier<ZoneId> zoneIdSupplier;
     private final Router router = new Router();
-    /** Serializes read-modify-write cycles of alarms. */
-    private final Object writeLock = new Object();
+    /**
+     * Serializes read-modify-write cycles of alarms. Static because the REST API server and
+     * the MQTT client use separate controller instances.
+     */
+    private static final Object WRITE_LOCK = new Object();
 
     /**
      * @param zoneIdSupplier provides the current time zone, which may change at runtime.
@@ -244,7 +247,7 @@ public final class RestApiController implements HttpHandler {
 
     private HttpResponse createAlarm(HttpRequest request) throws HttpException {
         AlarmPatch patch = alarmJson().parse(parseJsonObject(request), AlarmJson.Mode.CREATE);
-        synchronized (writeLock) {
+        synchronized (WRITE_LOCK) {
             validateStation(patch);
             patch.completeWithDefaults(backend.getAlarmDefaults());
             SimpleTime alarm = new SimpleTime();
@@ -261,7 +264,7 @@ public final class RestApiController implements HttpHandler {
 
     private HttpResponse replaceAlarm(long id, HttpRequest request) throws HttpException {
         AlarmPatch patch = alarmJson().parse(parseJsonObject(request), AlarmJson.Mode.REPLACE);
-        synchronized (writeLock) {
+        synchronized (WRITE_LOCK) {
             SimpleTime existing = requireAlarm(id);
             validateStation(patch);
             patch.completeWithDefaults(backend.getAlarmDefaults());
@@ -276,7 +279,7 @@ public final class RestApiController implements HttpHandler {
 
     private HttpResponse patchAlarm(long id, HttpRequest request) throws HttpException {
         AlarmPatch patch = alarmJson().parse(parseJsonObject(request), AlarmJson.Mode.PATCH);
-        synchronized (writeLock) {
+        synchronized (WRITE_LOCK) {
             SimpleTime alarm = requireAlarm(id);
             validateStation(patch);
             patch.applyTo(alarm);
@@ -291,7 +294,7 @@ public final class RestApiController implements HttpHandler {
     }
 
     private HttpResponse deleteAlarm(long id) throws HttpException {
-        synchronized (writeLock) {
+        synchronized (WRITE_LOCK) {
             if (!backend.deleteAlarm(id)) {
                 throw new HttpException(HttpStatus.NOT_FOUND, "Alarm not found");
             }

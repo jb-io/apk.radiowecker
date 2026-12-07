@@ -50,16 +50,18 @@ import de.jbio.radiowecker.Config;
 import de.jbio.radiowecker.PreferencesActivity;
 import de.jbio.radiowecker.R;
 import de.jbio.radiowecker.Utility;
+import de.jbio.radiowecker.mqtt.MqttComponent;
+import de.jbio.radiowecker.mqtt.MqttSettings;
 import de.jbio.radiowecker.restapi.RestApiComponent;
 import de.jbio.radiowecker.restapi.RestApiSettings;
 
 /**
- * Permanent foreground service hosting all enabled {@link IntegrationComponent}s (currently
- * the REST API; designed so that further integrations such as MQTT run in the same service
- * and share its single, low-importance notification).
+ * Permanent foreground service hosting all enabled {@link IntegrationComponent}s (REST API
+ * and MQTT), which share its single, low-importance notification.
  * <p>
  * The service runs while at least one component is enabled. It holds no wake lock: incoming
- * connections wake up the device by themselves, and the device is usually charging.
+ * connections and messages wake up the device by themselves, and the device is usually
+ * charging.
  */
 public class IntegrationService extends Service {
 
@@ -90,7 +92,7 @@ public class IntegrationService extends Service {
     }
 
     private static boolean isAnyEnabled(Context context) {
-        return RestApiSettings.isEnabled(context);
+        return RestApiSettings.isEnabled(context) || MqttSettings.isEnabled(context);
     }
 
     @Override
@@ -104,11 +106,12 @@ public class IntegrationService extends Service {
             return thread;
         });
         Utility.createNotificationChannels(this);
-        if (!startForegroundCompat(buildNotification(getString(R.string.rest_api)))) {
+        if (!startForegroundCompat(buildNotification(getString(R.string.app_name)))) {
             stopSelf();
             return;
         }
         components.add(new RestApiComponent(this));
+        components.add(new MqttComponent(this, this::scheduleNotificationUpdate));
         registerNetworkCallback();
     }
 
@@ -236,7 +239,8 @@ public class IntegrationService extends Service {
     }
 
     /**
-     * The device addresses shown in the notification change with the network.
+     * The device addresses shown in the notification change with the network, and the MQTT
+     * client reconnects as soon as a network is available.
      */
     private void registerNetworkCallback() {
         ConnectivityManager cm = getSystemService(ConnectivityManager.class);
@@ -244,6 +248,7 @@ public class IntegrationService extends Service {
         networkCallback = new ConnectivityManager.NetworkCallback() {
             @Override
             public void onAvailable(@NonNull Network network) {
+                execute(IntegrationService.this::notifyNetworkAvailable);
                 scheduleNotificationUpdate();
             }
 
@@ -277,6 +282,17 @@ public class IntegrationService extends Service {
             Log.w(TAG, "Network callback was not registered", e);
         }
         networkCallback = null;
+    }
+
+    /** Runs on the worker thread. */
+    private void notifyNetworkAvailable() {
+        for (IntegrationComponent component : components) {
+            try {
+                component.onNetworkAvailable();
+            } catch (RuntimeException e) {
+                Log.e(TAG, "Failed to notify " + component.getClass().getSimpleName(), e);
+            }
+        }
     }
 
     private void scheduleNotificationUpdate() {

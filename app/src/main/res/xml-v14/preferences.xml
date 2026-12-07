@@ -82,6 +82,12 @@
         app:title="@string/rest_api"/>
 
     <Preference
+        app:icon="@drawable/ic_mqtt"
+        app:key="mqtt"
+        app:fragment="de.jbio.radiowecker.PreferencesFragment"
+        app:title="@string/mqtt"/>
+
+    <Preference
         app:icon="@drawable/ic_help"
         app:key="help"
         app:fragment="de.jbio.radiowecker.PreferencesFragment"

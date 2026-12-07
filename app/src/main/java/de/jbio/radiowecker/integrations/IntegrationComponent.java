@@ -21,7 +21,7 @@ package de.jbio.radiowecker.integrations;
 import androidx.annotation.Nullable;
 
 /**
- * A long-running integration (REST API, later MQTT, ...) hosted by
+ * A long-running integration (REST API, MQTT) hosted by
  * {@link IntegrationService}. All methods are called on the service's single worker thread,
  * so implementations may block (e.g. bind sockets, read preferences).
  */
@@ -41,6 +41,12 @@ public interface IntegrationComponent {
      * Stops the component and releases all resources. Must be idempotent.
      */
     void stop();
+
+    /**
+     * Called when a network became the default network, e.g. to reconnect immediately.
+     */
+    default void onNetworkAvailable() {
+    }
 
     /**
      * @return one line for the foreground notification, null for none.

@@ -64,6 +64,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import de.jbio.radiowecker.models.CopyImagesDataHolder;
 import de.jbio.radiowecker.models.ParticleEffect;
 import de.jbio.radiowecker.models.ThemePreset;
+import de.jbio.radiowecker.mqtt.MqttPreferences;
 import de.jbio.radiowecker.repositories.ThemePresetManager;
 import de.jbio.radiowecker.receivers.PowerConnectionReceiver;
 import de.jbio.radiowecker.receivers.WakeUpReceiver;
@@ -512,6 +513,10 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
                 case "restApi":
                     setPreferencesFromResource(R.xml.preferences_rest_api, rootKey);
                     RestApiPreferences.setup(this);
+                    break;
+                case "mqtt":
+                    setPreferencesFromResource(R.xml.preferences_mqtt, rootKey);
+                    MqttPreferences.setup(this);
                     break;
                 case "help":
                     setPreferencesFromResource(R.xml.preferences_help_feedback, rootKey);

@@ -55,6 +55,12 @@ android {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
+    packagingOptions {
+        resources {
+            // duplicate metadata files of the Netty modules used by the HiveMQ MQTT client
+            excludes += ["META-INF/INDEX.LIST", "META-INF/io.netty.versions.properties"]
+        }
+    }
     buildFeatures {
         buildConfig = true
         dataBinding = true
@@ -90,6 +96,7 @@ dependencies {
     implementation 'com.android.volley:volley:1.2.1'
     implementation 'com.github.firebirdberlin:android-preferences:36.0.5'
     implementation 'com.github.firebirdberlin:tab-digit:v36.0.3'
+    implementation 'com.hivemq:hivemq-mqtt-client:1.4.2'
     implementation 'com.github.martin-stone:hsv-alpha-color-picker-android:3.1.0'
     implementation 'com.kizitonwose.calendar:view:2.10.1'
     coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'

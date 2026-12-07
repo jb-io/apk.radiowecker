@@ -48,11 +48,11 @@ import de.jbio.radiowecker.services.AlarmNotificationService;
  * reschedule via {@link WakeUpReceiver#schedule}, which also updates notifications and
  * widgets. Stop and snooze send the same broadcasts as the alarm notification buttons.
  */
-final class AndroidRestApiBackend implements RestApiBackend {
+public final class AndroidRestApiBackend implements RestApiBackend {
 
     private final Context context;
 
-    AndroidRestApiBackend(@NonNull Context context) {
+    public AndroidRestApiBackend(@NonNull Context context) {
         this.context = context.getApplicationContext();
     }
 

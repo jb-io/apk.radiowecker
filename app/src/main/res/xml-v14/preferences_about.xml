@@ -239,6 +239,16 @@ vi - Phong Nguyen"/>
         </Preference>
         <Preference
             app:iconSpaceReserved="false"
+            app:key="about_hivemq_mqtt_client"
+            app:summary="by HiveMQ (Apache License 2.0)"
+            app:title="HiveMQ MQTT Client">
+            <intent
+                android:action="android.intent.action.VIEW"
+                android:data="https://github.com/hivemq/hivemq-mqtt-client"
+                />
+        </Preference>
+        <Preference
+            app:iconSpaceReserved="false"
             app:key="about_adp_delightful_view"
             app:summary="by Alex Lockwood"
             app:title="Android Design Patterns animated icons">
