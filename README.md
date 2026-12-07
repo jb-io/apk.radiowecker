@@ -4,6 +4,8 @@
 
 Android-Radiowecker: Uhr, Bildschirmschoner und Internetradio mit Weckfunktion.
 
+Quellcode: <https://github.com/jb-io/apk.radiowecker>
+
 > **Fork-Hinweis:** Radiowecker ist ein Fork von
 > **[Nightdream](https://github.com/firebirdberlin/nightdream)** (Night Clock) von
 > Stefan Fruhner ([firebirdberlin](https://github.com/firebirdberlin)).

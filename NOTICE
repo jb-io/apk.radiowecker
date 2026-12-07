@@ -1,5 +1,6 @@
 Radiowecker
 Copyright (C) 2026 The Radiowecker contributors
+Source: https://github.com/jb-io/apk.radiowecker
 
 This program is a modified version of "Nightdream" (Night Clock)
 Copyright (C) 2013-2026 Stefan Fruhner and the Nightdream contributors
@@ -11,6 +12,7 @@ Modifications (2026-12-07 and later):
 - Changed the Java package and application id from
   com.firebirdberlin.nightdream to de.jbio.radiowecker.
 - Replaced the launcher icon.
+- Source code link in the app points to this fork.
 - See the git history for all further changes.
 
 This program is free software: you can redistribute it and/or modify
