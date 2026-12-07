@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Trava o dispositivo</string>
     <string name="useDeviceLockDescription">O recurso de bloqueio de tela precisa da permissão de administrador do dispositivo. Para desinstalar o aplicativo, desative esse recurso.</string>
     <string name="useDeviceLockExplanation">Bloqueia o dispositivo enquanto o relógio noturno está ativo.</string>
+    <string name="webhook_alarm_changed">Alarme alterado</string>
+    <string name="webhook_alarm_expired">Alarme expirado</string>
+    <string name="webhook_alarm_snoozed">Alarme adiado</string>
+    <string name="webhook_alarm_started">Alarme iniciado</string>
+    <string name="webhook_alarm_stopped">Alarme parado</string>
+    <string name="webhook_event_urls">URLs de eventos (vazio = desativado)</string>
+    <string name="webhook_method">Método HTTP</string>
+    <string name="webhook_test">Enviar evento de teste</string>
+    <string name="webhook_test_none">Nenhuma URL de webhook configurada.</string>
+    <string name="webhook_test_result">Teste de webhook: %1$d de %2$d com sucesso</string>
+    <string name="webhook_test_summary">Envia um evento de teste para todas as URLs configuradas.</string>
+    <string name="webhook_url_invalid">URL inválida. Apenas endereços http:// e https:// são permitidos.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">Chamar URLs em eventos de alarme, por ex. para Home Assistant ou Node-RED.</string>
     <string name="weekdays">dias úteis</string>
     <string name="width">largura</string>
 </resources>

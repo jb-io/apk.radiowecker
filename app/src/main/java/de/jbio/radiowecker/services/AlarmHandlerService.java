@@ -27,9 +27,13 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
 
+import androidx.annotation.Nullable;
+
 import de.jbio.radiowecker.Config;
 import de.jbio.radiowecker.Settings;
 import de.jbio.radiowecker.Utility;
+import de.jbio.radiowecker.alarmevents.AlarmEvent;
+import de.jbio.radiowecker.alarmevents.AlarmEvents;
 import de.jbio.radiowecker.events.AppEventBus;
 import de.jbio.radiowecker.events.OnAlarmDeleted;
 import de.jbio.radiowecker.events.OnAlarmStarted;
@@ -41,7 +45,7 @@ import java.util.Calendar;
 
 
 public class AlarmHandlerService extends BroadcastReceiver {
-    private static final String TAG = "AlarmHandlerService";
+    private static final String TAG = AlarmHandlerService.class.getSimpleName();
     private static final String ACTION_SKIP_ALARM = "de.jbio.radiowecker.ACTION_SKIP_ALARM";
     private static final String ACTION_STOP_ALARM = "de.jbio.radiowecker.ACTION_STOP_ALARM";
     private static final String ACTION_SNOOZE_ALARM = "de.jbio.radiowecker.ACTION_SNOOZE_ALARM";
@@ -74,15 +78,15 @@ public class AlarmHandlerService extends BroadcastReceiver {
             }
             AlarmService.startAlarm(context, alarmTime);
         }
-
+        AlarmEvents.alarmStarted(context, alarmTime);
     }
 
     public static void stop(Context context) {
-        AlarmHandlerService.stopAlarm(context, true, false);
+        AlarmHandlerService.stopAlarm(context, true, false, AlarmEvent.Type.ALARM_STOPPED);
     }
 
     public static void stop(Context context, boolean keepRadio) {
-        AlarmHandlerService.stopAlarm(context, true, keepRadio);
+        AlarmHandlerService.stopAlarm(context, true, keepRadio, AlarmEvent.Type.ALARM_STOPPED);
     }
 
     public static void snooze(final Context context) {
@@ -93,7 +97,7 @@ public class AlarmHandlerService extends BroadcastReceiver {
         SimpleTime currentAlarm = getCurrentlyActiveAlarm();
         if (currentAlarm != null
                 && currentAlarm.numAutoSnoozeCycles == Settings.getAutoSnoozeCycles(context)) {
-            stopAlarm(context);
+            stopAlarm(context, true, false, AlarmEvent.Type.ALARM_EXPIRED);
         } else {
             snoozeAlarm(context, true);
         }
@@ -131,16 +135,17 @@ public class AlarmHandlerService extends BroadcastReceiver {
         return (event != null) ? event.entry : null;
     }
 
-    private static void stopAlarm(Context context) {
-        stopAlarm(context, true, false);
-    }
-
     public static void stopAlarm(Context context, boolean reschedule) {
-        stopAlarm(context, reschedule, false);
+        stopAlarm(context, reschedule, false, null);
     }
 
-    private static void stopAlarm(Context context, boolean reschedule, boolean keepRadio) {
+    /**
+     * @param stopEvent the event to publish if a running alarm was stopped, null for none.
+     */
+    private static void stopAlarm(Context context, boolean reschedule, boolean keepRadio,
+                                  @Nullable AlarmEvent.Type stopEvent) {
         boolean isRunning = alarmIsRunning();
+        SimpleTime activeAlarm = getCurrentlyActiveAlarm();
         if (isRunning) {
             AlarmService.stop(context);
         }
@@ -170,6 +175,12 @@ public class AlarmHandlerService extends BroadcastReceiver {
         }
 
         AppEventBus.publish(new OnAlarmStopped());
+
+        if (isRunning && stopEvent == AlarmEvent.Type.ALARM_EXPIRED) {
+            AlarmEvents.alarmExpired(context, activeAlarm);
+        } else if (isRunning && stopEvent == AlarmEvent.Type.ALARM_STOPPED) {
+            AlarmEvents.alarmStopped(context, activeAlarm);
+        }
     }
 
     public static void skipAlarm(Context context, SimpleTime time) {
@@ -197,6 +208,7 @@ public class AlarmHandlerService extends BroadcastReceiver {
                 ? currentAlarm.numAutoSnoozeCycles + 1
                 : 0;
         SqliteIntentService.snooze(context, time);
+        AlarmEvents.alarmSnoozed(context, currentAlarm, isAutoSnooze);
     }
 
     @Override
@@ -205,7 +217,7 @@ public class AlarmHandlerService extends BroadcastReceiver {
         String action = intent.getAction();
 
         if (ACTION_STOP_ALARM.equals(action)) {
-            stopAlarm(context);
+            stopAlarm(context, true, false, AlarmEvent.Type.ALARM_STOPPED);
         } else if (ACTION_SKIP_ALARM.equals(action)) {
             Bundle bundle = intent.getExtras();
             if (bundle != null) {

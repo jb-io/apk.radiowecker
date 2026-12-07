@@ -1,0 +1,76 @@
+<PreferenceScreen
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:key="webhooks"
+    app:fragment="de.jbio.radiowecker.PreferencesFragment"
+    app:title="@string/webhooks">
+
+    <SwitchPreferenceCompat
+        app:defaultValue="false"
+        app:iconSpaceReserved="false"
+        app:key="webhooksEnabled"
+        app:summary="@string/webhooks_summary"
+        app:title="@string/webhooks" />
+
+    <ListPreference
+        app:defaultValue="POST"
+        app:dependency="webhooksEnabled"
+        app:entries="@array/webhookMethods"
+        app:entryValues="@array/webhookMethods"
+        app:iconSpaceReserved="false"
+        app:key="webhookMethod"
+        app:title="@string/webhook_method"
+        app:useSimpleSummaryProvider="true" />
+
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:title="@string/webhook_event_urls">
+
+        <EditTextPreference
+            app:dependency="webhooksEnabled"
+            app:dialogTitle="@string/webhook_alarm_changed"
+            app:iconSpaceReserved="false"
+            app:key="webhookUrl_alarm_changed"
+            app:title="@string/webhook_alarm_changed"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            app:dependency="webhooksEnabled"
+            app:dialogTitle="@string/webhook_alarm_started"
+            app:iconSpaceReserved="false"
+            app:key="webhookUrl_alarm_started"
+            app:title="@string/webhook_alarm_started"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            app:dependency="webhooksEnabled"
+            app:dialogTitle="@string/webhook_alarm_stopped"
+            app:iconSpaceReserved="false"
+            app:key="webhookUrl_alarm_stopped"
+            app:title="@string/webhook_alarm_stopped"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            app:dependency="webhooksEnabled"
+            app:dialogTitle="@string/webhook_alarm_snoozed"
+            app:iconSpaceReserved="false"
+            app:key="webhookUrl_alarm_snoozed"
+            app:title="@string/webhook_alarm_snoozed"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            app:dependency="webhooksEnabled"
+            app:dialogTitle="@string/webhook_alarm_expired"
+            app:iconSpaceReserved="false"
+            app:key="webhookUrl_alarm_expired"
+            app:title="@string/webhook_alarm_expired"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+    <Preference
+        app:dependency="webhooksEnabled"
+        app:iconSpaceReserved="false"
+        app:key="webhookTest"
+        app:summary="@string/webhook_test_summary"
+        app:title="@string/webhook_test" />
+
+</PreferenceScreen>

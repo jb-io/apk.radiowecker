@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Blocca dispositivo</string>
     <string name="useDeviceLockDescription">La funzione di blocco schermo richiede privilegi amministrativi. Per disinstallare questa app per favore disabilitare questa funzione</string>
     <string name="useDeviceLockExplanation">Blocca il dispositivo mentre l\'app è attiva. Per disinstallare l\'app, si prega di revocare questa autorizzazione.</string>
+    <string name="webhook_alarm_changed">Sveglia modificata</string>
+    <string name="webhook_alarm_expired">Sveglia scaduta</string>
+    <string name="webhook_alarm_snoozed">Sveglia posposta</string>
+    <string name="webhook_alarm_started">Sveglia avviata</string>
+    <string name="webhook_alarm_stopped">Sveglia fermata</string>
+    <string name="webhook_event_urls">URL degli eventi (vuoto = disattivato)</string>
+    <string name="webhook_method">Metodo HTTP</string>
+    <string name="webhook_test">Invia evento di prova</string>
+    <string name="webhook_test_none">Nessun URL webhook configurato.</string>
+    <string name="webhook_test_result">Test webhook: %1$d di %2$d riusciti</string>
+    <string name="webhook_test_summary">Invia un evento di prova a tutti gli URL configurati.</string>
+    <string name="webhook_url_invalid">URL non valido. Sono consentiti solo indirizzi http:// e https://.</string>
+    <string name="webhooks">Webhook</string>
+    <string name="webhooks_summary">Richiama URL agli eventi della sveglia, ad es. per Home Assistant o Node-RED.</string>
     <string name="weekdays">Giorni della settimana</string>
     <string name="width">Larghezza</string>
 </resources>

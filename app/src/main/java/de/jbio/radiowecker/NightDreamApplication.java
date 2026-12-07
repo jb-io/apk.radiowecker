@@ -24,6 +24,8 @@ import android.content.Context;
 import android.content.res.Configuration;
 import android.util.Log;
 
+import de.jbio.radiowecker.alarmevents.AlarmEventDispatcher;
+import de.jbio.radiowecker.webhooks.WebhookSink;
 import de.jbio.radiowecker.widget.ClockWidgetProvider;
 
 /**
@@ -32,11 +34,12 @@ import de.jbio.radiowecker.widget.ClockWidgetProvider;
  */
 public class NightDreamApplication extends Application {
 
-    private static final String TAG = "NightDreamApplication";
+    private static final String TAG = NightDreamApplication.class.getSimpleName();
 
     @Override
     public void onCreate() {
         super.onCreate();
+        AlarmEventDispatcher.getInstance().addSink(new WebhookSink(this));
     }
 
     @Override

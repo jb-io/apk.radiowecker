@@ -420,6 +420,20 @@ simply follow these steps
     <string name="useDeviceLock">Lock device</string>
     <string name="useDeviceLockDescription">The screen lock feature needs the device administrator permission. In order to uninstall the app please disable this feature.</string>
     <string name="useDeviceLockExplanation">Lock the device while the app is active. In order to uninstall the app please revoke this permission.</string>
+    <string name="webhook_alarm_changed">Weker diganti</string>
+    <string name="webhook_alarm_expired">Weker kadaluwarsa</string>
+    <string name="webhook_alarm_snoozed">Weker ditundha</string>
+    <string name="webhook_alarm_started">Weker diwiwiti</string>
+    <string name="webhook_alarm_stopped">Weker dipungkasi</string>
+    <string name="webhook_event_urls">URL acara (kosong = dipateni)</string>
+    <string name="webhook_method">Metode HTTP</string>
+    <string name="webhook_test">Kirim acara uji</string>
+    <string name="webhook_test_none">Ora ana URL webhook sing disetel.</string>
+    <string name="webhook_test_result">Uji webhook: %1$d saka %2$d kasil</string>
+    <string name="webhook_test_summary">Ngirim acara uji menyang kabeh URL sing disetel.</string>
+    <string name="webhook_url_invalid">URL ora valid. Mung alamat http:// lan https:// sing diidini.</string>
+    <string name="webhooks">Webhook</string>
+    <string name="webhooks_summary">Nyeluk URL nalika ana acara weker, contone kanggo Home Assistant utawa Node-RED.</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

@@ -70,6 +70,7 @@ import de.jbio.radiowecker.NightDreamActivity;
 import de.jbio.radiowecker.R;
 import de.jbio.radiowecker.Settings;
 import de.jbio.radiowecker.Utility;
+import de.jbio.radiowecker.alarmevents.AlarmEvents;
 import de.jbio.radiowecker.events.AppEventBus;
 import de.jbio.radiowecker.events.OnRadioStreamMetadataUpdated;
 import de.jbio.radiowecker.events.OnRadioStreamReadyForPlayback;
@@ -296,6 +297,11 @@ public class RadioStreamService extends Service implements HttpStatusCheckTask.A
             handler.removeCallbacks(fadeOut);
             handler.removeCallbacks(startSleep);
             handler.post(fadeOut);
+            if (streamingMode == StreamingMode.ALARM) {
+                AlarmEvents.alarmExpired(
+                        getApplicationContext(), AlarmHandlerService.getCurrentlyActiveAlarm()
+                );
+            }
         }
     };
 
@@ -358,6 +364,7 @@ public class RadioStreamService extends Service implements HttpStatusCheckTask.A
                     break;
                 case ACTION_STOP:
                     Log.d(TAG, "stopself");
+                    reportAlarmStoppedByUser();
                     stopSelf();
                     break;
                 case ACTION_SWITCH_TO_RADIO_MODE:
@@ -918,6 +925,7 @@ public class RadioStreamService extends Service implements HttpStatusCheckTask.A
             handleMediaButtonIntent(intent);
             if (AudioManager.ACTION_AUDIO_BECOMING_NOISY.equals(intent.getAction())) {
                 Log.d(TAG, "stopself");
+                reportAlarmStoppedByUser();
                 stopSelf();
             }
         }
@@ -955,9 +963,22 @@ public class RadioStreamService extends Service implements HttpStatusCheckTask.A
                 skipToPreviousStation();
                 break;
             case KeyEvent.KEYCODE_MEDIA_STOP:
+                reportAlarmStoppedByUser();
                 stopSelf();
                 break;
         }
+    }
+
+    /**
+     * A radio alarm stopped directly in this service (notification, media stop button,
+     * headphones unplugged) bypasses AlarmHandlerService, so report the stop here.
+     * AlarmEvents drops a second stop event if AlarmHandlerService stops it as well.
+     */
+    private void reportAlarmStoppedByUser() {
+        if (streamingMode != StreamingMode.ALARM) return;
+        AlarmEvents.alarmStopped(
+                getApplicationContext(), AlarmHandlerService.getCurrentlyActiveAlarm()
+        );
     }
 
     private static PendingIntent buildMediaButtonPendingIntent(Context context, int playerCommand) {

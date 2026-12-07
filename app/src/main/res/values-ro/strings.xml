@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Blocați dispozitivul</string>
     <string name="useDeviceLockDescription">Funcția de blocare a ecranului necesită permisiunea administratorului dispozitivului. Pentru a dezinstala aplicația, dezactivați această funcție.</string>
     <string name="useDeviceLockExplanation">Blocați dispozitivul în timp ce aplicația este activă. Pentru a dezinstala aplicația, vă rugăm să revocați această permisiune.</string>
+    <string name="webhook_alarm_changed">Alarmă modificată</string>
+    <string name="webhook_alarm_expired">Alarmă expirată</string>
+    <string name="webhook_alarm_snoozed">Alarmă amânată</string>
+    <string name="webhook_alarm_started">Alarmă pornită</string>
+    <string name="webhook_alarm_stopped">Alarmă oprită</string>
+    <string name="webhook_event_urls">URL-uri pentru evenimente (gol = dezactivat)</string>
+    <string name="webhook_method">Metodă HTTP</string>
+    <string name="webhook_test">Trimite eveniment de test</string>
+    <string name="webhook_test_none">Nu este configurat niciun URL de webhook.</string>
+    <string name="webhook_test_result">Test webhook: %1$d din %2$d reușite</string>
+    <string name="webhook_test_summary">Trimite un eveniment de test la toate URL-urile configurate.</string>
+    <string name="webhook_url_invalid">URL invalid. Sunt permise doar adrese http:// și https://.</string>
+    <string name="webhooks">Webhook-uri</string>
+    <string name="webhooks_summary">Apelează URL-uri la evenimentele alarmei, de ex. pentru Home Assistant sau Node-RED.</string>
     <string name="weekdays">zilele lucrătoare</string>
     <string name="width">Lăţime</string>
 </resources>

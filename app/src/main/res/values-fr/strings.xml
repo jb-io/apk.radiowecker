@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Verrouiller l\'appareil</string>
     <string name="useDeviceLockDescription">Le verrouillage de l\'écran nécessite les droits administrateur. Désactiver cette fonctionnalité pour désinstaller l\'application</string>
     <string name="useDeviceLockExplanation">Verrouille l\'appareil quand l\'applicaiton est active. Révoquer cette permission pour désinstaller l\'application</string>
+    <string name="webhook_alarm_changed">Alarme modifiée</string>
+    <string name="webhook_alarm_expired">Alarme expirée</string>
+    <string name="webhook_alarm_snoozed">Alarme en pause</string>
+    <string name="webhook_alarm_started">Alarme démarrée</string>
+    <string name="webhook_alarm_stopped">Alarme arrêtée</string>
+    <string name="webhook_event_urls">URL des événements (vide = désactivé)</string>
+    <string name="webhook_method">Méthode HTTP</string>
+    <string name="webhook_test">Envoyer un événement de test</string>
+    <string name="webhook_test_none">Aucune URL de webhook configurée.</string>
+    <string name="webhook_test_result">Test webhook : %1$d sur %2$d réussi(s)</string>
+    <string name="webhook_test_summary">Envoie un événement de test à toutes les URL configurées.</string>
+    <string name="webhook_url_invalid">URL invalide. Seules les adresses http:// et https:// sont autorisées.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">Appeler des URL lors des événements d\'alarme, p. ex. pour Home Assistant ou Node-RED.</string>
     <string name="weekdays">jours de la semaine</string>
     <string name="width">Largeur</string>
 </resources>

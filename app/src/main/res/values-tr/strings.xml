@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Cihazı kilitle</string>
     <string name="useDeviceLockDescription">Ekran kilit özelliği için yönetici izni gerekmektedir. Uygulamayı kaldırmadan önce bu özelliği devre dışı bırakmanız gerekmektedir.</string>
     <string name="useDeviceLockExplanation">Uygulama aktifken cihazı kilitle. Uygulamayı kaldırabilmek için bu izni kaldırmanız gerekllidir</string>
+    <string name="webhook_alarm_changed">Alarm değiştirildi</string>
+    <string name="webhook_alarm_expired">Alarm süresi doldu</string>
+    <string name="webhook_alarm_snoozed">Alarm ertelendi</string>
+    <string name="webhook_alarm_started">Alarm başladı</string>
+    <string name="webhook_alarm_stopped">Alarm durduruldu</string>
+    <string name="webhook_event_urls">Olay URL\'leri (boş = devre dışı)</string>
+    <string name="webhook_method">HTTP yöntemi</string>
+    <string name="webhook_test">Test olayı gönder</string>
+    <string name="webhook_test_none">Yapılandırılmış webhook URL\'si yok.</string>
+    <string name="webhook_test_result">Webhook testi: %2$d isteğin %1$d tanesi başarılı</string>
+    <string name="webhook_test_summary">Yapılandırılmış tüm URL\'lere bir test olayı gönderir.</string>
+    <string name="webhook_url_invalid">Geçersiz URL. Yalnızca http:// ve https:// adreslerine izin verilir.</string>
+    <string name="webhooks">Webhook\'lar</string>
+    <string name="webhooks_summary">Alarm olaylarında URL\'leri çağırır, ör. Home Assistant veya Node-RED için.</string>
     <string name="weekdays">hafta içi</string>
     <string name="width">Genişlik</string>
 </resources>

@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">قفل دستگاه</string>
     <string name="useDeviceLockDescription">ویژگی قفل صفحه به اجازه سرپرست دستگاه نیاز دارد. به منظور حذف برنامه لطفا این ویژگی را غیرفعال کنید.</string>
     <string name="useDeviceLockExplanation">وقتی برنامه فعال است دستگاه را قفل کنید. به منظور حذف برنامه لطفا این مجوز را لغو کنید.</string>
+    <string name="webhook_alarm_changed">زنگ تغییر کرد</string>
+    <string name="webhook_alarm_expired">زنگ منقضی شد</string>
+    <string name="webhook_alarm_snoozed">زنگ به تعویق افتاد</string>
+    <string name="webhook_alarm_started">زنگ شروع شد</string>
+    <string name="webhook_alarm_stopped">زنگ متوقف شد</string>
+    <string name="webhook_event_urls">نشانی‌های URL رویدادها (خالی = غیرفعال)</string>
+    <string name="webhook_method">روش HTTP</string>
+    <string name="webhook_test">ارسال رویداد آزمایشی</string>
+    <string name="webhook_test_none">هیچ نشانی URL وب‌هوک تنظیم نشده است.</string>
+    <string name="webhook_test_result">آزمایش وب‌هوک: %1$d از %2$d موفق</string>
+    <string name="webhook_test_summary">یک رویداد آزمایشی به همه نشانی‌های URL تنظیم‌شده ارسال می‌کند.</string>
+    <string name="webhook_url_invalid">نشانی URL نامعتبر است. فقط نشانی‌های http:// و https:// مجاز هستند.</string>
+    <string name="webhooks">وب‌هوک‌ها</string>
+    <string name="webhooks_summary">فراخوانی نشانی‌های URL در رویدادهای زنگ، مثلاً برای Home Assistant یا Node-RED.</string>
     <string name="weekdays">روزهای هفته</string>
     <string name="width">عرض</string>
 </resources>

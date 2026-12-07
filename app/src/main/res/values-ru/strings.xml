@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Заблокировать устройство</string>
     <string name="useDeviceLockDescription">Функция блокировки экрана требует разрешения администратора устройства. Чтобы удалить приложение, отключите эту функцию.</string>
     <string name="useDeviceLockExplanation">Заблокируйте устройство, пока приложение активно. Чтобы удалить приложение, отмените это разрешение.</string>
+    <string name="webhook_alarm_changed">Будильник изменён</string>
+    <string name="webhook_alarm_expired">Будильник истёк</string>
+    <string name="webhook_alarm_snoozed">Будильник отложен</string>
+    <string name="webhook_alarm_started">Будильник сработал</string>
+    <string name="webhook_alarm_stopped">Будильник остановлен</string>
+    <string name="webhook_event_urls">URL событий (пусто = отключено)</string>
+    <string name="webhook_method">Метод HTTP</string>
+    <string name="webhook_test">Отправить тестовое событие</string>
+    <string name="webhook_test_none">URL вебхука не настроен.</string>
+    <string name="webhook_test_result">Тест вебхука: успешно %1$d из %2$d</string>
+    <string name="webhook_test_summary">Отправляет тестовое событие на все настроенные URL.</string>
+    <string name="webhook_url_invalid">Неверный URL. Разрешены только адреса http:// и https://.</string>
+    <string name="webhooks">Вебхуки</string>
+    <string name="webhooks_summary">Вызывать URL при событиях будильника, например для Home Assistant или Node-RED.</string>
     <string name="weekdays">Дни недели</string>
     <string name="width">Ширина</string>
 </resources>

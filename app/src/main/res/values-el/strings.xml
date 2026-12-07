@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Κλείδωμα συσκευής</string>
     <string name="useDeviceLockDescription">Για να γίνει απεγκατάσταση παρακαλούμε απενεργοποιήστε τα δικαιώματα διαχειριστή συσκευής για την συγκεκριμένη εφαρμογή</string>
     <string name="useDeviceLockExplanation">Για να γίνει απεγκατάσταση πρέπει να απενεργοποιηθεί το δικαίωμα για το κλειδωμα της συσκευής </string>
+    <string name="webhook_alarm_changed">Η αφύπνιση άλλαξε</string>
+    <string name="webhook_alarm_expired">Η αφύπνιση έληξε</string>
+    <string name="webhook_alarm_snoozed">Η αφύπνιση σε αναβολή</string>
+    <string name="webhook_alarm_started">Η αφύπνιση ξεκίνησε</string>
+    <string name="webhook_alarm_stopped">Η αφύπνιση σταμάτησε</string>
+    <string name="webhook_event_urls">URL συμβάντων (κενό = απενεργοποιημένο)</string>
+    <string name="webhook_method">Μέθοδος HTTP</string>
+    <string name="webhook_test">Αποστολή δοκιμαστικού συμβάντος</string>
+    <string name="webhook_test_none">Δεν έχει οριστεί URL webhook.</string>
+    <string name="webhook_test_result">Δοκιμή webhook: %1$d από %2$d επιτυχή</string>
+    <string name="webhook_test_summary">Στέλνει ένα δοκιμαστικό συμβάν σε όλα τα ορισμένα URL.</string>
+    <string name="webhook_url_invalid">Μη έγκυρο URL. Επιτρέπονται μόνο διευθύνσεις http:// και https://.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">Κλήση URL σε συμβάντα αφύπνισης, π.χ. για Home Assistant ή Node-RED.</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

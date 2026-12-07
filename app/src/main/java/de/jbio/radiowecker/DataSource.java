@@ -24,6 +24,8 @@ import android.database.Cursor;
 import android.database.SQLException;
 import android.database.sqlite.SQLiteDatabase;
 
+import de.jbio.radiowecker.alarmevents.AlarmEvent;
+import de.jbio.radiowecker.alarmevents.AlarmEvents;
 import de.jbio.radiowecker.events.OnAlarmEntryChanged;
 import de.jbio.radiowecker.events.OnAlarmEntryDeleted;
 import de.jbio.radiowecker.models.SimpleTime;
@@ -35,10 +37,13 @@ import java.util.List;
 
 public class DataSource {
 
+    private final Context context;
     private SQLiteDBHelper mDBHelper;
     private SQLiteDatabase db = null;
 
     public DataSource(Context context) {
+        Context appContext = context.getApplicationContext();
+        this.context = (appContext != null) ? appContext : context;
         mDBHelper = new SQLiteDBHelper(context);
     }
 
@@ -75,6 +80,9 @@ public class DataSource {
         ContentValues values = toContentValues(time);
         long new_id = db.insert(SQLiteDBHelper.AlarmEntry.TABLE_NAME, null, values);
         time.id = new_id;
+        if (new_id != -1L) {
+            AlarmEvents.alarmChanged(context, time, AlarmEvent.Change.CREATED);
+        }
         return time;
     }
 
@@ -87,9 +95,14 @@ public class DataSource {
         String selection = SQLiteDBHelper.AlarmEntry._ID + " = ?";
         String[] selectionArgs = {String.valueOf(time.id)};
 
-        db.update(SQLiteDBHelper.AlarmEntry.TABLE_NAME, values, selection, selectionArgs);
+        int rows = db.update(
+                SQLiteDBHelper.AlarmEntry.TABLE_NAME, values, selection, selectionArgs
+        );
         if (raise_event) {
             AppEventBus.publish(new OnAlarmEntryChanged(time));
+        }
+        if (rows > 0) {
+            AlarmEvents.alarmChanged(context, time, AlarmEvent.Change.UPDATED);
         }
         return time;
     }
@@ -121,8 +134,11 @@ public class DataSource {
         String selection = SQLiteDBHelper.AlarmEntry._ID + " = ?";
         String[] selectionArgs = {String.valueOf(time.id)};
 
-        db.delete(SQLiteDBHelper.AlarmEntry.TABLE_NAME, selection, selectionArgs);
+        int rows = db.delete(SQLiteDBHelper.AlarmEntry.TABLE_NAME, selection, selectionArgs);
         AppEventBus.publish(new OnAlarmEntryDeleted(time));
+        if (rows > 0) {
+            AlarmEvents.alarmChanged(context, time, AlarmEvent.Change.DELETED);
+        }
     }
 
     public void updateNextEventAfter(long alarmTimeId, long nextEventAfter) {
@@ -138,6 +154,7 @@ public class DataSource {
         SimpleTime time = getAlarmEntry(alarmTimeId);
         if (time != null) {
             AppEventBus.publish(new OnAlarmEntryChanged(time));
+            AlarmEvents.alarmChanged(context, time, AlarmEvent.Change.UPDATED);
         }
     }
 

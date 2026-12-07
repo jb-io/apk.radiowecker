@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Gerät sperren</string>
     <string name="useDeviceLockDescription">Diese Funktion benötigt die Berechtigung als Geräteadministrator. Falls Sie die App deinstallieren möchten, muss diese Funktion deaktiviert werden.</string>
     <string name="useDeviceLockExplanation">Gerät sperren während die Nachtuhr aktiv ist. Falls Sie die App deinstallieren möchten, muss diese Berechtigung zuvor entzogen werden.</string>
+    <string name="webhook_alarm_changed">Wecker geändert</string>
+    <string name="webhook_alarm_expired">Wecker abgelaufen</string>
+    <string name="webhook_alarm_snoozed">Wecker schlummert</string>
+    <string name="webhook_alarm_started">Wecker gestartet</string>
+    <string name="webhook_alarm_stopped">Wecker beendet</string>
+    <string name="webhook_event_urls">Ereignis-URLs (leer = deaktiviert)</string>
+    <string name="webhook_method">HTTP-Methode</string>
+    <string name="webhook_test">Testereignis senden</string>
+    <string name="webhook_test_none">Keine Webhook-URL konfiguriert.</string>
+    <string name="webhook_test_result">Webhook-Test: %1$d von %2$d erfolgreich</string>
+    <string name="webhook_test_summary">Sendet ein Testereignis an alle konfigurierten URLs.</string>
+    <string name="webhook_url_invalid">Ungültige URL. Nur http:// und https:// Adressen sind erlaubt.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">URLs bei Wecker-Ereignissen aufrufen, z.B. für Home Assistant oder Node-RED.</string>
     <string name="weekdays">Wochentage</string>
     <string name="width">Breite</string>
 </resources>

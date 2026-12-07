@@ -31,6 +31,7 @@ Quellcode: <https://github.com/jb-io/apk.radiowecker>
 - AVM-FRITZ!Box-Smart-Home-Anbindung entfernt; die Berechtigung für das lokale Netzwerk wird
   jetzt beim Abspielen eines Radiosenders im lokalen Netzwerk angefragt
 - Keine Bewertungsaufforderung und keine Links zur Bewertung im Google Play Store
+- Webhooks: Wecker-Ereignisse können konfigurierbare URLs aufrufen (siehe unten)
 
 Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der Git-Historie.
 
@@ -40,6 +41,41 @@ Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der G
 - Bildschirmschoner (Daydream)
 - Wecker mit Internetradio-Sendern als Weckton
 - Widgets, Benachrichtigungen, Akkustatus
+
+## Webhooks
+
+Unter *Einstellungen → Webhooks* lässt sich pro Wecker-Ereignis eine URL hinterlegen
+(leer = aus), z.B. für Home Assistant oder Node-RED:
+
+| Ereignis        | Auslöser                                                       |
+|-----------------|----------------------------------------------------------------|
+| `alarm_changed` | Wecker angelegt, geändert, (de)aktiviert oder gelöscht         |
+| `alarm_started` | Wecker beginnt zu klingeln                                     |
+| `alarm_stopped` | Wecker vom Nutzer beendet                                      |
+| `alarm_snoozed` | Schlummern (manuell oder automatisch nach dem Klingel-Timeout) |
+| `alarm_expired` | Wecker endet ohne Nutzeraktion (letzter Schlummerzyklus erreicht bzw. Radio-Timeout) |
+
+Methode `POST` (Standard) sendet einen JSON-Body, `GET` hängt die wichtigsten Felder als
+Query-Parameter an. Beispiel:
+
+```json
+{
+  "event": "alarm_started",
+  "timestamp": "2026-12-07T06:30:00.123+01:00",
+  "timestampMillis": 1796621400123,
+  "test": false,
+  "alarm": {
+    "id": 3, "name": "Arbeit", "time": "06:30", "hour": 6, "minute": 30, "second": 0,
+    "enabled": true, "recurring": true, "days": ["MONDAY", "TUESDAY"], "vibrate": false,
+    "radioStationIndex": 1, "radioStationName": "Radio Eins", "autoSnoozeCount": 0
+  }
+}
+```
+
+Vollständige Beschreibung des Formats: [`docs/webhooks.md`](docs/webhooks.md).
+Webhooks werden „fire and forget" gesendet (5 s Timeout, 1 Wiederholung) und beeinflussen
+den Wecker nicht. Ziele im lokalen Netzwerk benötigen ab Android 17 die Berechtigung für das
+lokale Netzwerk; sie wird beim Speichern einer lokalen URL angefragt.
 
 ## Bauen
 

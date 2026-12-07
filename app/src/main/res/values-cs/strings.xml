@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Zamknout zařízení</string>
     <string name="useDeviceLockDescription">Zamykání obrazovky vyžaduje práva administrátora. Zrušte toto nastavení, abyste mohli odinstalovat aplikaci.</string>
     <string name="useDeviceLockExplanation">Zamknout zařízení, zatímco je aplikace aktivní. Zrušte toto nastavení, abyste mohli odinstalovat.</string>
+    <string name="webhook_alarm_changed">Budík změněn</string>
+    <string name="webhook_alarm_expired">Budík vypršel</string>
+    <string name="webhook_alarm_snoozed">Budík odložen</string>
+    <string name="webhook_alarm_started">Budík spuštěn</string>
+    <string name="webhook_alarm_stopped">Budík zastaven</string>
+    <string name="webhook_event_urls">URL událostí (prázdné = vypnuto)</string>
+    <string name="webhook_method">Metoda HTTP</string>
+    <string name="webhook_test">Odeslat testovací událost</string>
+    <string name="webhook_test_none">Není nastavena žádná URL webhooku.</string>
+    <string name="webhook_test_result">Test webhooku: %1$d z %2$d úspěšně</string>
+    <string name="webhook_test_summary">Odešle testovací událost na všechny nastavené URL.</string>
+    <string name="webhook_url_invalid">Neplatná URL. Povoleny jsou pouze adresy http:// a https://.</string>
+    <string name="webhooks">Webhooky</string>
+    <string name="webhooks_summary">Volat URL při událostech budíku, např. pro Home Assistant nebo Node-RED.</string>
     <string name="weekdays">všední dny</string>
     <string name="width">Šířka</string>
 </resources>

@@ -428,6 +428,20 @@ simply follow these steps
     <string name="useDeviceLock">Lock device</string>
     <string name="useDeviceLockDescription">The screen lock feature needs the device administrator permission. In order to uninstall the app please disable this feature.</string>
     <string name="useDeviceLockExplanation">Lock the device while the app is active. In order to uninstall the app please revoke this permission.</string>
+    <string name="webhook_alarm_changed">Alarm changed</string>
+    <string name="webhook_alarm_expired">Alarm expired</string>
+    <string name="webhook_alarm_snoozed">Alarm snoozed</string>
+    <string name="webhook_alarm_started">Alarm started</string>
+    <string name="webhook_alarm_stopped">Alarm stopped</string>
+    <string name="webhook_event_urls">Event URLs (empty = disabled)</string>
+    <string name="webhook_method">HTTP method</string>
+    <string name="webhook_test">Send test event</string>
+    <string name="webhook_test_none">No webhook URL configured.</string>
+    <string name="webhook_test_result">Successful webhook calls: %1$d/%2$d</string>
+    <string name="webhook_test_summary">Sends a test event to every configured URL.</string>
+    <string name="webhook_url_invalid">Invalid URL. Only http:// and https:// addresses are allowed.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">Call URLs on alarm events, e.g. for Home Assistant or Node-RED.</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

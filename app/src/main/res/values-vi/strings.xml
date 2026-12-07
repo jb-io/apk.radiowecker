@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Lock device</string>
     <string name="useDeviceLockDescription">The screen lock feature needs the device administrator permission. In order to uninstall the app please disable this feature.</string>
     <string name="useDeviceLockExplanation">Lock the device while the app is active. In order to uninstall the app please revoke this permission.</string>
+    <string name="webhook_alarm_changed">Báo thức đã thay đổi</string>
+    <string name="webhook_alarm_expired">Báo thức đã hết hạn</string>
+    <string name="webhook_alarm_snoozed">Báo thức đã tạm hoãn</string>
+    <string name="webhook_alarm_started">Báo thức đã bắt đầu</string>
+    <string name="webhook_alarm_stopped">Báo thức đã dừng</string>
+    <string name="webhook_event_urls">URL sự kiện (để trống = tắt)</string>
+    <string name="webhook_method">Phương thức HTTP</string>
+    <string name="webhook_test">Gửi sự kiện thử</string>
+    <string name="webhook_test_none">Chưa cấu hình URL webhook.</string>
+    <string name="webhook_test_result">Thử webhook: %1$d/%2$d thành công</string>
+    <string name="webhook_test_summary">Gửi một sự kiện thử đến tất cả URL đã cấu hình.</string>
+    <string name="webhook_url_invalid">URL không hợp lệ. Chỉ cho phép địa chỉ http:// và https://.</string>
+    <string name="webhooks">Webhook</string>
+    <string name="webhooks_summary">Gọi URL khi có sự kiện báo thức, ví dụ cho Home Assistant hoặc Node-RED.</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

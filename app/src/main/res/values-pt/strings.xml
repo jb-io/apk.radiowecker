@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Bloquear dispositivo.</string>
     <string name="useDeviceLockDescription">O recurso de bloqueio de ecrã automático precisa da premissão do administrador do dispositivo. Para desinstalar a aplicação, destive este recurso.</string>
     <string name="useDeviceLockExplanation">Bloquear o dispositivo enquanto Nigth Clock estiver ativo. Para desintalar a aplicação revoge esta premissão.</string>
+    <string name="webhook_alarm_changed">Alarme alterado</string>
+    <string name="webhook_alarm_expired">Alarme expirado</string>
+    <string name="webhook_alarm_snoozed">Alarme adiado</string>
+    <string name="webhook_alarm_started">Alarme iniciado</string>
+    <string name="webhook_alarm_stopped">Alarme parado</string>
+    <string name="webhook_event_urls">URLs de eventos (vazio = desativado)</string>
+    <string name="webhook_method">Método HTTP</string>
+    <string name="webhook_test">Enviar evento de teste</string>
+    <string name="webhook_test_none">Nenhum URL de webhook configurado.</string>
+    <string name="webhook_test_result">Teste de webhook: %1$d de %2$d com sucesso</string>
+    <string name="webhook_test_summary">Envia um evento de teste para todos os URLs configurados.</string>
+    <string name="webhook_url_invalid">URL inválido. Apenas endereços http:// e https:// são permitidos.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">Chamar URLs em eventos de alarme, p. ex. para Home Assistant ou Node-RED.</string>
     <string name="weekdays">dias da semana</string>
     <string name="width">largura</string>
 </resources>

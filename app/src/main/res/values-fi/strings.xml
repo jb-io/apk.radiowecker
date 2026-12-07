@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Lock device</string>
     <string name="useDeviceLockDescription">The screen lock feature needs the device administrator permission. In order to uninstall the app please disable this feature.</string>
     <string name="useDeviceLockExplanation">Lock the device while the app is active. In order to uninstall the app please revoke this permission.</string>
+    <string name="webhook_alarm_changed">Hälytys muutettu</string>
+    <string name="webhook_alarm_expired">Hälytys vanhentui</string>
+    <string name="webhook_alarm_snoozed">Hälytys torkutettu</string>
+    <string name="webhook_alarm_started">Hälytys alkoi</string>
+    <string name="webhook_alarm_stopped">Hälytys pysäytetty</string>
+    <string name="webhook_event_urls">Tapahtumien URL-osoitteet (tyhjä = pois käytöstä)</string>
+    <string name="webhook_method">HTTP-menetelmä</string>
+    <string name="webhook_test">Lähetä testitapahtuma</string>
+    <string name="webhook_test_none">Webhook-URL-osoitetta ei ole määritetty.</string>
+    <string name="webhook_test_result">Webhook-testi: %1$d/%2$d onnistui</string>
+    <string name="webhook_test_summary">Lähettää testitapahtuman kaikkiin määritettyihin URL-osoitteisiin.</string>
+    <string name="webhook_url_invalid">Virheellinen URL. Vain http:// ja https:// osoitteet ovat sallittuja.</string>
+    <string name="webhooks">Webhookit</string>
+    <string name="webhooks_summary">Kutsu URL-osoitteita hälytystapahtumissa, esim. Home Assistantia tai Node-REDiä varten.</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

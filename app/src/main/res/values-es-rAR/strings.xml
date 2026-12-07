@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Bloquear dispositivo</string>
     <string name="useDeviceLockDescription">La opción Bloquear Pantalla requiere permisos de administrador. Desactivar en caso de querer desinstalar la aplicación.</string>
     <string name="useDeviceLockExplanation">Bloquear el dispositivo mientras la aplicación en uso. Desactivar en caso de querer desinstalar la aplicación.</string>
+    <string name="webhook_alarm_changed">Alarma modificada</string>
+    <string name="webhook_alarm_expired">Alarma expirada</string>
+    <string name="webhook_alarm_snoozed">Alarma aplazada</string>
+    <string name="webhook_alarm_started">Alarma iniciada</string>
+    <string name="webhook_alarm_stopped">Alarma detenida</string>
+    <string name="webhook_event_urls">URL de eventos (vacío = desactivado)</string>
+    <string name="webhook_method">Método HTTP</string>
+    <string name="webhook_test">Enviar evento de prueba</string>
+    <string name="webhook_test_none">No hay ninguna URL de webhook configurada.</string>
+    <string name="webhook_test_result">Prueba de webhook: %1$d de %2$d correctos</string>
+    <string name="webhook_test_summary">Envía un evento de prueba a todas las URL configuradas.</string>
+    <string name="webhook_url_invalid">URL no válida. Solo se permiten direcciones http:// y https://.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">Llamar a URL en eventos de alarma, p. ej. para Home Assistant o Node-RED.</string>
     <string name="weekdays">a diario</string>
     <string name="width">Grosor</string>
 </resources>

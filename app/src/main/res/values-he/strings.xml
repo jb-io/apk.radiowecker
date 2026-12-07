@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">נעילת המכשיר</string>
     <string name="useDeviceLockDescription">The screen lock feature needs the device administrator permission. In order to uninstall the app please disable this feature.</string>
     <string name="useDeviceLockExplanation">נעל את המכשיר בזמן ששעון הלילה פעיל</string>
+    <string name="webhook_alarm_changed">השעון המעורר שונה</string>
+    <string name="webhook_alarm_expired">השעון המעורר פג</string>
+    <string name="webhook_alarm_snoozed">השעון המעורר נדחה</string>
+    <string name="webhook_alarm_started">השעון המעורר התחיל</string>
+    <string name="webhook_alarm_stopped">השעון המעורר נעצר</string>
+    <string name="webhook_event_urls">כתובות URL לאירועים (ריק = מושבת)</string>
+    <string name="webhook_method">שיטת HTTP</string>
+    <string name="webhook_test">שלח אירוע בדיקה</string>
+    <string name="webhook_test_none">לא הוגדרה כתובת URL ל-Webhook.</string>
+    <string name="webhook_test_result">בדיקת Webhook: %1$d מתוך %2$d הצליחו</string>
+    <string name="webhook_test_summary">שולח אירוע בדיקה לכל כתובות ה-URL שהוגדרו.</string>
+    <string name="webhook_url_invalid">כתובת URL לא חוקית. מותרות רק כתובות http:// ו-https://.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">קריאה לכתובות URL באירועי השעון המעורר, למשל עבור Home Assistant או Node-RED.</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

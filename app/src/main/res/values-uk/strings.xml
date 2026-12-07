@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Блокувати пристрій</string>
     <string name="useDeviceLockDescription">Функція блокування екрану потребує дозволів адміністратора пристрою. Перед видаленням, будь-ласка, вимкніть цю функцію.</string>
     <string name="useDeviceLockExplanation">Блокувати пристрій, коли увімкнено «Нічний годинник».</string>
+    <string name="webhook_alarm_changed">Будильник змінено</string>
+    <string name="webhook_alarm_expired">Будильник минув</string>
+    <string name="webhook_alarm_snoozed">Будильник відкладено</string>
+    <string name="webhook_alarm_started">Будильник спрацював</string>
+    <string name="webhook_alarm_stopped">Будильник зупинено</string>
+    <string name="webhook_event_urls">URL подій (порожньо = вимкнено)</string>
+    <string name="webhook_method">Метод HTTP</string>
+    <string name="webhook_test">Надіслати тестову подію</string>
+    <string name="webhook_test_none">URL вебхука не налаштовано.</string>
+    <string name="webhook_test_result">Тест вебхука: успішно %1$d з %2$d</string>
+    <string name="webhook_test_summary">Надсилає тестову подію на всі налаштовані URL.</string>
+    <string name="webhook_url_invalid">Недійсний URL. Дозволено лише адреси http:// та https://.</string>
+    <string name="webhooks">Вебхуки</string>
+    <string name="webhooks_summary">Викликати URL під час подій будильника, наприклад для Home Assistant або Node-RED.</string>
     <string name="weekdays">будні</string>
     <string name="width">Ширина</string>
 </resources>

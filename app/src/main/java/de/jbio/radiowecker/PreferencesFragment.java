@@ -73,6 +73,7 @@ import de.jbio.radiowecker.ui.ClockLayout;
 import de.jbio.radiowecker.ui.ClockLayoutPreviewPreference;
 import de.jbio.radiowecker.util.DevicePolicyWrapper;
 import de.jbio.radiowecker.viewmodels.RSSViewModel;
+import de.jbio.radiowecker.webhooks.WebhookPreferences;
 import de.jbio.radiowecker.widget.ClockWidgetProvider;
 import com.google.android.material.snackbar.Snackbar;
 import com.rarepebble.colorpicker.ColorPreference;
@@ -502,6 +503,10 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
                             showNotificationPreference.setEnabled(true);
                         }
                     }
+                    break;
+                case "webhooks":
+                    setPreferencesFromResource(R.xml.preferences_webhooks, rootKey);
+                    WebhookPreferences.setup(this);
                     break;
                 case "help":
                     setPreferencesFromResource(R.xml.preferences_help_feedback, rootKey);

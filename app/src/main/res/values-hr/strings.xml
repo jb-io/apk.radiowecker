@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Lock device</string>
     <string name="useDeviceLockDescription">The screen lock feature needs the device administrator permission. In order to uninstall the app please disable this feature.</string>
     <string name="useDeviceLockExplanation">Lock the device while the app is active. In order to uninstall the app please revoke this permission.</string>
+    <string name="webhook_alarm_changed">Alarm promijenjen</string>
+    <string name="webhook_alarm_expired">Alarm istekao</string>
+    <string name="webhook_alarm_snoozed">Alarm odgođen</string>
+    <string name="webhook_alarm_started">Alarm pokrenut</string>
+    <string name="webhook_alarm_stopped">Alarm zaustavljen</string>
+    <string name="webhook_event_urls">URL-ovi događaja (prazno = isključeno)</string>
+    <string name="webhook_method">HTTP metoda</string>
+    <string name="webhook_test">Pošalji testni događaj</string>
+    <string name="webhook_test_none">Nije postavljen URL webhooka.</string>
+    <string name="webhook_test_result">Test webhooka: %1$d od %2$d uspješno</string>
+    <string name="webhook_test_summary">Šalje testni događaj na sve postavljene URL-ove.</string>
+    <string name="webhook_url_invalid">Neispravan URL. Dopuštene su samo adrese http:// i https://.</string>
+    <string name="webhooks">Webhookovi</string>
+    <string name="webhooks_summary">Pozovi URL-ove pri događajima alarma, npr. za Home Assistant ili Node-RED.</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

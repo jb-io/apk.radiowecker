@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Mugikorra blokeatu</string>
     <string name="useDeviceLockDescription">Pantaila blokeatzeko funtzioak administradore baimena behar du. Aplikazioa desintalatu ahal izateko, mesedez aukera hau desaktibatu.</string>
     <string name="useDeviceLockExplanation">Mugikorra blokeatu aplikazioa martxan ari denean. Aplikazioa desinstalatu ahal izateko aukera hau desaktibatu.</string>
+    <string name="webhook_alarm_changed">Alarma aldatuta</string>
+    <string name="webhook_alarm_expired">Alarma iraungita</string>
+    <string name="webhook_alarm_snoozed">Alarma atzeratuta</string>
+    <string name="webhook_alarm_started">Alarma hasita</string>
+    <string name="webhook_alarm_stopped">Alarma geldituta</string>
+    <string name="webhook_event_urls">Gertaeren URLak (hutsik = desgaituta)</string>
+    <string name="webhook_method">HTTP metodoa</string>
+    <string name="webhook_test">Bidali proba-gertaera</string>
+    <string name="webhook_test_none">Ez dago webhook URLrik konfiguratuta.</string>
+    <string name="webhook_test_result">Webhook proba: %1$d / %2$d ondo</string>
+    <string name="webhook_test_summary">Proba-gertaera bat bidaltzen du konfiguratutako URL guztietara.</string>
+    <string name="webhook_url_invalid">URL baliogabea. http:// eta https:// helbideak soilik onartzen dira.</string>
+    <string name="webhooks">Webhookak</string>
+    <string name="webhooks_summary">Deitu URLei alarma-gertaeretan, adib. Home Assistant edo Node-RED-erako.</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

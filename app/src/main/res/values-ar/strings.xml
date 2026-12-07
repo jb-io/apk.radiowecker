@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">قفل الجهاز</string>
     <string name="useDeviceLockDescription">تحتاج ميزة قفل الشاشة إلى إذن مسؤول الجهاز.  لإلغاء تثبيت التطبيق ، يرجى تعطيل هذه الميزة</string>
     <string name="useDeviceLockExplanation">قم بإغلاق الجهاز أثناء تنشيط التطبيق.  لإلغاء تثبيت التطبيق ، يرجى إلغاء هذا الإذن</string>
+    <string name="webhook_alarm_changed">تم تغيير المنبه</string>
+    <string name="webhook_alarm_expired">انتهت مهلة المنبه</string>
+    <string name="webhook_alarm_snoozed">تم تأجيل المنبه</string>
+    <string name="webhook_alarm_started">بدأ المنبه</string>
+    <string name="webhook_alarm_stopped">تم إيقاف المنبه</string>
+    <string name="webhook_event_urls">عناوين URL للأحداث (فارغ = معطل)</string>
+    <string name="webhook_method">طريقة HTTP</string>
+    <string name="webhook_test">إرسال حدث تجريبي</string>
+    <string name="webhook_test_none">لم يتم إعداد عنوان URL للويب هوك.</string>
+    <string name="webhook_test_result">اختبار الويب هوك: نجح %1$d من %2$d</string>
+    <string name="webhook_test_summary">يرسل حدثًا تجريبيًا إلى جميع عناوين URL المُعدّة.</string>
+    <string name="webhook_url_invalid">عنوان URL غير صالح. يُسمح فقط بعناوين http:// و https://.</string>
+    <string name="webhooks">الويب هوك</string>
+    <string name="webhooks_summary">استدعاء عناوين URL عند أحداث المنبه، مثلًا لـ Home Assistant أو Node-RED.</string>
     <string name="weekdays">أيام الأسبوع</string>
     <string name="width">عرض</string>
 </resources>

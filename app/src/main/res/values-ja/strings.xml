@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">ロック解除</string>
     <string name="useDeviceLockDescription">画面機能にはデバイス管理者権限が必要です。アプリをアンインストールするには、この機能を無効にしてください。</string>
     <string name="useDeviceLockExplanation">Lock the device while the app is active. In order to uninstall the app please revoke this permission.</string>
+    <string name="webhook_alarm_changed">アラーム変更</string>
+    <string name="webhook_alarm_expired">アラーム期限切れ</string>
+    <string name="webhook_alarm_snoozed">アラームスヌーズ</string>
+    <string name="webhook_alarm_started">アラーム開始</string>
+    <string name="webhook_alarm_stopped">アラーム停止</string>
+    <string name="webhook_event_urls">イベントURL（空欄 = 無効）</string>
+    <string name="webhook_method">HTTPメソッド</string>
+    <string name="webhook_test">テストイベントを送信</string>
+    <string name="webhook_test_none">Webhook URLが設定されていません。</string>
+    <string name="webhook_test_result">Webhookテスト: %2$d件中%1$d件成功</string>
+    <string name="webhook_test_summary">設定されたすべてのURLにテストイベントを送信します。</string>
+    <string name="webhook_url_invalid">無効なURLです。http:// と https:// のアドレスのみ使用できます。</string>
+    <string name="webhooks">Webhook</string>
+    <string name="webhooks_summary">アラームイベント時にURLを呼び出します（例: Home Assistant、Node-RED）。</string>
     <string name="weekdays">weekdays</string>
     <string name="width">幅</string>
 </resources>

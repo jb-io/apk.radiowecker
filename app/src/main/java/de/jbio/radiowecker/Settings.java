@@ -33,6 +33,7 @@ import android.os.Build;
 import android.text.format.DateFormat;
 import android.util.Log;
 
+import androidx.annotation.NonNull;
 import androidx.core.content.ContextCompat;
 import androidx.preference.PreferenceManager;
 
@@ -216,6 +217,11 @@ public class Settings {
         }
         return new FavoriteRadioStations();
 
+    }
+
+    @NonNull
+    public static FavoriteRadioStations getFavoriteRadioStations(@NonNull Context context) {
+        return getFavoriteRadioStations(context.getSharedPreferences(PREFS_KEY, 0));
     }
 
     public static long getSnoozeTimeMillis(Context context) {

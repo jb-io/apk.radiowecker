@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Lock device</string>
     <string name="useDeviceLockDescription">The screen lock feature needs the device administrator permission. In order to uninstall the app please disable this feature.</string>
     <string name="useDeviceLockExplanation">Lock the device while the app is active. In order to uninstall the app please revoke this permission.</string>
+    <string name="webhook_alarm_changed">เปลี่ยนการปลุกแล้ว</string>
+    <string name="webhook_alarm_expired">การปลุกหมดเวลา</string>
+    <string name="webhook_alarm_snoozed">เลื่อนการปลุกแล้ว</string>
+    <string name="webhook_alarm_started">เริ่มการปลุกแล้ว</string>
+    <string name="webhook_alarm_stopped">หยุดการปลุกแล้ว</string>
+    <string name="webhook_event_urls">URL ของเหตุการณ์ (ว่าง = ปิดใช้งาน)</string>
+    <string name="webhook_method">เมธอด HTTP</string>
+    <string name="webhook_test">ส่งเหตุการณ์ทดสอบ</string>
+    <string name="webhook_test_none">ยังไม่ได้ตั้งค่า URL ของเว็บฮุก</string>
+    <string name="webhook_test_result">ทดสอบเว็บฮุก: สำเร็จ %1$d จาก %2$d</string>
+    <string name="webhook_test_summary">ส่งเหตุการณ์ทดสอบไปยัง URL ที่ตั้งค่าไว้ทั้งหมด</string>
+    <string name="webhook_url_invalid">URL ไม่ถูกต้อง อนุญาตเฉพาะที่อยู่ http:// และ https://</string>
+    <string name="webhooks">เว็บฮุก</string>
+    <string name="webhooks_summary">เรียก URL เมื่อเกิดเหตุการณ์การปลุก เช่น สำหรับ Home Assistant หรือ Node-RED</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

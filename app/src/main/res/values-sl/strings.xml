@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Zakleni napravo</string>
     <string name="useDeviceLockDescription">Dodatek za zaklep zaslona potrebuje administratorjeve pravice. Za odstranitev aplikacije prosim onemogočite ta didatek.</string>
     <string name="useDeviceLockExplanation">Zakleni zaslon pri aktivni aplikaciji. Za odstranitev aplikacije prosim prekliči te dovoljenja. </string>
+    <string name="webhook_alarm_changed">Alarm spremenjen</string>
+    <string name="webhook_alarm_expired">Alarm potekel</string>
+    <string name="webhook_alarm_snoozed">Alarm odložen</string>
+    <string name="webhook_alarm_started">Alarm zagnan</string>
+    <string name="webhook_alarm_stopped">Alarm ustavljen</string>
+    <string name="webhook_event_urls">URL-ji dogodkov (prazno = onemogočeno)</string>
+    <string name="webhook_method">Metoda HTTP</string>
+    <string name="webhook_test">Pošlji preizkusni dogodek</string>
+    <string name="webhook_test_none">URL za webhook ni nastavljen.</string>
+    <string name="webhook_test_result">Preizkus webhooka: %1$d od %2$d uspešno</string>
+    <string name="webhook_test_summary">Pošlje preizkusni dogodek na vse nastavljene URL-je.</string>
+    <string name="webhook_url_invalid">Neveljaven URL. Dovoljeni so samo naslovi http:// in https://.</string>
+    <string name="webhooks">Webhooki</string>
+    <string name="webhooks_summary">Kliči URL-je ob dogodkih alarma, npr. za Home Assistant ali Node-RED.</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

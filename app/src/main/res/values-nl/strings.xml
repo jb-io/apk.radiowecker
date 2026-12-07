@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Apparaat vergrendelen</string>
     <string name="useDeviceLockDescription">De vergrendel-optie heeft administrator-machtigingen nodig. Schakel deze optie uit voordat je de app verwijdert.</string>
     <string name="useDeviceLockExplanation">Apparaat vergrendelen terwijl de app draait. Trek deze machtiging in voordat je de app verwijdert.</string>
+    <string name="webhook_alarm_changed">Alarm gewijzigd</string>
+    <string name="webhook_alarm_expired">Alarm verlopen</string>
+    <string name="webhook_alarm_snoozed">Alarm gesluimerd</string>
+    <string name="webhook_alarm_started">Alarm gestart</string>
+    <string name="webhook_alarm_stopped">Alarm gestopt</string>
+    <string name="webhook_event_urls">Gebeurtenis-URL\'s (leeg = uitgeschakeld)</string>
+    <string name="webhook_method">HTTP-methode</string>
+    <string name="webhook_test">Testgebeurtenis verzenden</string>
+    <string name="webhook_test_none">Geen webhook-URL ingesteld.</string>
+    <string name="webhook_test_result">Webhook-test: %1$d van %2$d geslaagd</string>
+    <string name="webhook_test_summary">Verzendt een testgebeurtenis naar alle ingestelde URL\'s.</string>
+    <string name="webhook_url_invalid">Ongeldige URL. Alleen http:// en https:// adressen zijn toegestaan.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">URL\'s aanroepen bij alarmgebeurtenissen, bijv. voor Home Assistant of Node-RED.</string>
     <string name="weekdays">Dagen van de week</string>
     <string name="width">Breedte</string>
 </resources>

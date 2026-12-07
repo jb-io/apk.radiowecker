@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">鎖定裝置</string>
     <string name="useDeviceLockDescription">螢幕鎖定功能需要裝置管理員權限，請先停用功能再解除安裝。</string>
     <string name="useDeviceLockExplanation">應用程式正在執行，請先取消所有權限再進行解除安裝。</string>
+    <string name="webhook_alarm_changed">鬧鐘已變更</string>
+    <string name="webhook_alarm_expired">鬧鐘已逾時</string>
+    <string name="webhook_alarm_snoozed">鬧鐘已貪睡</string>
+    <string name="webhook_alarm_started">鬧鐘已開始</string>
+    <string name="webhook_alarm_stopped">鬧鐘已停止</string>
+    <string name="webhook_event_urls">事件網址（留空 = 停用）</string>
+    <string name="webhook_method">HTTP 方法</string>
+    <string name="webhook_test">傳送測試事件</string>
+    <string name="webhook_test_none">未設定 Webhook 網址。</string>
+    <string name="webhook_test_result">Webhook 測試：%2$d 個中 %1$d 個成功</string>
+    <string name="webhook_test_summary">向所有已設定的網址傳送測試事件。</string>
+    <string name="webhook_url_invalid">網址無效。僅允許 http:// 與 https:// 位址。</string>
+    <string name="webhooks">Webhook</string>
+    <string name="webhooks_summary">在鬧鐘事件發生時呼叫網址，例如用於 Home Assistant 或 Node-RED。</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

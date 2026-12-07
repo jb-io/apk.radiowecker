@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Lås enhet</string>
     <string name="useDeviceLockDescription">Funktionen för skärmlås kräver tillstånd för enhetsadministration. Deaktivera tillstånd för att kunna avinstallera appen.</string>
     <string name="useDeviceLockExplanation">Lås enheten när appen är aktiverad. För att kunna avinstallera appen, deaktivera tillståndet.</string>
+    <string name="webhook_alarm_changed">Larm ändrat</string>
+    <string name="webhook_alarm_expired">Larm har gått ut</string>
+    <string name="webhook_alarm_snoozed">Larm snoozat</string>
+    <string name="webhook_alarm_started">Larm startat</string>
+    <string name="webhook_alarm_stopped">Larm stoppat</string>
+    <string name="webhook_event_urls">Händelse-URL:er (tom = inaktiverad)</string>
+    <string name="webhook_method">HTTP-metod</string>
+    <string name="webhook_test">Skicka testhändelse</string>
+    <string name="webhook_test_none">Ingen webhook-URL konfigurerad.</string>
+    <string name="webhook_test_result">Webhook-test: %1$d av %2$d lyckades</string>
+    <string name="webhook_test_summary">Skickar en testhändelse till alla konfigurerade URL:er.</string>
+    <string name="webhook_url_invalid">Ogiltig URL. Endast http:// och https:// adresser är tillåtna.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">Anropa URL:er vid larmhändelser, t.ex. för Home Assistant eller Node-RED.</string>
     <string name="weekdays">Veckodagar</string>
     <string name="width">Bredd</string>
 </resources>

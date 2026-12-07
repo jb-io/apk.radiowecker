@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Lock device</string>
     <string name="useDeviceLockDescription">The screen lock feature needs the device administrator permission. In order to uninstall the app please disable this feature.</string>
     <string name="useDeviceLockExplanation">Lock the device while the app is active. In order to uninstall the app please revoke this permission.</string>
+    <string name="webhook_alarm_changed">알람 변경됨</string>
+    <string name="webhook_alarm_expired">알람 만료됨</string>
+    <string name="webhook_alarm_snoozed">알람 다시 울림 설정됨</string>
+    <string name="webhook_alarm_started">알람 시작됨</string>
+    <string name="webhook_alarm_stopped">알람 중지됨</string>
+    <string name="webhook_event_urls">이벤트 URL (비워두면 사용 안 함)</string>
+    <string name="webhook_method">HTTP 메서드</string>
+    <string name="webhook_test">테스트 이벤트 보내기</string>
+    <string name="webhook_test_none">설정된 웹훅 URL이 없습니다.</string>
+    <string name="webhook_test_result">웹훅 테스트: %2$d개 중 %1$d개 성공</string>
+    <string name="webhook_test_summary">설정된 모든 URL로 테스트 이벤트를 보냅니다.</string>
+    <string name="webhook_url_invalid">잘못된 URL입니다. http:// 및 https:// 주소만 허용됩니다.</string>
+    <string name="webhooks">웹훅</string>
+    <string name="webhooks_summary">알람 이벤트 발생 시 URL을 호출합니다(예: Home Assistant 또는 Node-RED).</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

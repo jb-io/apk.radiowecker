@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Lås enheden</string>
     <string name="useDeviceLockDescription">\'Lås skræm\' funktionen skal bruge administrator privilegier for at kunne afinstallere appen. Slå denne funktion fra</string>
     <string name="useDeviceLockExplanation">Lås enheden mens appen er aktiv. For at kunne afinstallere appen skal denne tilladelse fjernes</string>
+    <string name="webhook_alarm_changed">Alarm ændret</string>
+    <string name="webhook_alarm_expired">Alarm udløbet</string>
+    <string name="webhook_alarm_snoozed">Alarm udsat</string>
+    <string name="webhook_alarm_started">Alarm startet</string>
+    <string name="webhook_alarm_stopped">Alarm stoppet</string>
+    <string name="webhook_event_urls">Hændelses-URL\'er (tom = deaktiveret)</string>
+    <string name="webhook_method">HTTP-metode</string>
+    <string name="webhook_test">Send testhændelse</string>
+    <string name="webhook_test_none">Ingen webhook-URL konfigureret.</string>
+    <string name="webhook_test_result">Webhook-test: %1$d af %2$d lykkedes</string>
+    <string name="webhook_test_summary">Sender en testhændelse til alle konfigurerede URL\'er.</string>
+    <string name="webhook_url_invalid">Ugyldig URL. Kun http:// og https:// adresser er tilladt.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">Kald URL\'er ved alarmhændelser, f.eks. til Home Assistant eller Node-RED.</string>
     <string name="weekdays">Ugedage</string>
     <string name="width">med</string>
 </resources>

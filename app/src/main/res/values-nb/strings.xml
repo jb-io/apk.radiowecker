@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Bruk enhetenslås</string>
     <string name="useDeviceLockDescription">Denne skjermlåsegenskapen trenger administrasjonssprivilegier. Skru av privilegiet for å kunne avinnstallere appen.</string>
     <string name="useDeviceLockExplanation">Enheten låses mens appen kjører. For å avinnstallere den, må denne egenskapen skrus av.</string>
+    <string name="webhook_alarm_changed">Alarm endret</string>
+    <string name="webhook_alarm_expired">Alarm utløpt</string>
+    <string name="webhook_alarm_snoozed">Alarm slumret</string>
+    <string name="webhook_alarm_started">Alarm startet</string>
+    <string name="webhook_alarm_stopped">Alarm stoppet</string>
+    <string name="webhook_event_urls">Hendelses-URL-er (tom = deaktivert)</string>
+    <string name="webhook_method">HTTP-metode</string>
+    <string name="webhook_test">Send testhendelse</string>
+    <string name="webhook_test_none">Ingen webhook-URL konfigurert.</string>
+    <string name="webhook_test_result">Webhook-test: %1$d av %2$d vellykket</string>
+    <string name="webhook_test_summary">Sender en testhendelse til alle konfigurerte URL-er.</string>
+    <string name="webhook_url_invalid">Ugyldig URL. Bare http:// og https:// adresser er tillatt.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">Kall URL-er ved alarmhendelser, f.eks. for Home Assistant eller Node-RED.</string>
     <string name="weekdays">Ukedager</string>
     <string name="width">Bredde</string>
 </resources>

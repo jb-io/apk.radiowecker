@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Lezárja a készüléket</string>
     <string name="useDeviceLockDescription">A képernyőzár funkciónak szüksége van az eszköz rendszergazdájának engedélyére. Az alkalmazás eltávolításához kérjük, kapcsolja ki ezt a funkciót.</string>
     <string name="useDeviceLockExplanation">Zárja le az eszközt, amíg az alkalmazás aktív. Az alkalmazás eltávolításához kérjük, vonja vissza ezt az engedélyt.</string>
+    <string name="webhook_alarm_changed">Ébresztő módosítva</string>
+    <string name="webhook_alarm_expired">Ébresztő lejárt</string>
+    <string name="webhook_alarm_snoozed">Ébresztő szundiztatva</string>
+    <string name="webhook_alarm_started">Ébresztő elindult</string>
+    <string name="webhook_alarm_stopped">Ébresztő leállítva</string>
+    <string name="webhook_event_urls">Esemény URL-ek (üres = kikapcsolva)</string>
+    <string name="webhook_method">HTTP-metódus</string>
+    <string name="webhook_test">Tesztesemény küldése</string>
+    <string name="webhook_test_none">Nincs beállítva webhook URL.</string>
+    <string name="webhook_test_result">Webhook teszt: %1$d/%2$d sikeres</string>
+    <string name="webhook_test_summary">Tesztesemény küldése az összes beállított URL-re.</string>
+    <string name="webhook_url_invalid">Érvénytelen URL. Csak http:// és https:// címek engedélyezettek.</string>
+    <string name="webhooks">Webhookok</string>
+    <string name="webhooks_summary">URL-ek hívása ébresztési eseményeknél, pl. Home Assistant vagy Node-RED számára.</string>
     <string name="weekdays">hétköznapok</string>
     <string name="width">Szélesség</string>
 </resources>

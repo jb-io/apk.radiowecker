@@ -421,6 +421,20 @@ simply follow these steps
     <string name="useDeviceLock">Bloqueja el dispositiu</string>
     <string name="useDeviceLockDescription">La funció de bloqueig de pantalla necessita el permís de l\'administrador del dispositiu. Per desinstal·lar l\'aplicació, desactiveu aquesta funció.</string>
     <string name="useDeviceLockExplanation">Bloqueja el dispositiu mentre l\'aplicació està activa. Per desinstal·lar l\'aplicació, revoca aquest permís.</string>
+    <string name="webhook_alarm_changed">Alarma modificada</string>
+    <string name="webhook_alarm_expired">Alarma caducada</string>
+    <string name="webhook_alarm_snoozed">Alarma posposada</string>
+    <string name="webhook_alarm_started">Alarma iniciada</string>
+    <string name="webhook_alarm_stopped">Alarma aturada</string>
+    <string name="webhook_event_urls">URL d\'esdeveniments (buit = desactivat)</string>
+    <string name="webhook_method">Mètode HTTP</string>
+    <string name="webhook_test">Envia un esdeveniment de prova</string>
+    <string name="webhook_test_none">No hi ha cap URL de webhook configurat.</string>
+    <string name="webhook_test_result">Prova de webhook: %1$d de %2$d correctes</string>
+    <string name="webhook_test_summary">Envia un esdeveniment de prova a tots els URL configurats.</string>
+    <string name="webhook_url_invalid">URL no vàlid. Només es permeten adreces http:// i https://.</string>
+    <string name="webhooks">Webhooks</string>
+    <string name="webhooks_summary">Crida URL en esdeveniments d\'alarma, p. ex. per a Home Assistant o Node-RED.</string>
     <string name="weekdays">dies laborables</string>
     <string name="width">Amplada</string>
 </resources>
