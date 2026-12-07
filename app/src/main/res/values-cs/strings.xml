@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Opravu chcete obnovit výchozí nastavení?</string>
     <string name="confirm_reset_question_layout">Opravdu chcete obnovit výchozí nastavení tohoto rozložení?</string>
     <string name="contribute">Přispět</string>
-    <string name="contribute_beta_channel">Získávat testovací verze</string>
     <string name="contribute_source_code">Zdrojový kód</string>
     <string name="contribute_translation">Překlady</string>
     <string name="copy_images">Zpracování obrázku %1$d z %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Služba naslouchání oznámením</string>
     <string name="notification_channel_desc_alarms">Oznámení zobrazené při budíku</string>
     <string name="notification_channel_desc_copy_images">Oznámení indikující běžící službu pro kopírování obrázků</string>
-    <string name="notification_channel_desc_devmsg">Zprávy o aplikaci</string>
     <string name="notification_channel_desc_radio">Oznámení zobrazené při přehrávání internetového rádia</string>
     <string name="notification_channel_desc_services">Oznámení o běžící službě</string>
     <string name="notification_channel_name_alarms">Budíky</string>
     <string name="notification_channel_name_copy_images">Kopírování obrázků</string>
-    <string name="notification_channel_name_devmsg">Zprávy</string>
     <string name="notification_channel_name_radio">Rádio</string>
     <string name="notification_channel_name_services">Služby</string>
     <string name="notification_importance_default">výchozí</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Radiová vysílání</string>
     <string name="radio_stream_activate_wifi">Zapnout WiFi.</string>
     <string name="radio_stream_activate_wifi_desc">Je-li zapnuto, WiFi se aktivuje několik minut před zahájením přehrávání streamu.</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">Oprávnění k přístupu do místní sítě bylo zamítnuto. Budík místo této rádiové stanice přehraje tón budíku.</string>
     <string name="radio_stream_failure">Selhání příjmu rádia</string>
     <string name="radio_stream_keep_running">Nechat rádio hrát</string>
     <string name="radio_stream_keep_running_summary">Po zastavení budíku pokračovat v přehrávání rádiového streamu.</string>
+    <string name="radio_stream_local_network_permission_denied">Oprávnění k přístupu do místní sítě bylo zamítnuto. Rádiové stanice ve vaší místní síti nelze přehrát.</string>
     <string name="radio_stream_manual_edit">Upravit rozhlasovou stanici</string>
     <string name="radio_stream_manual_input_description">Název stanice</string>
     <string name="radio_stream_manual_input_hint">Přidat stanici ručně</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Je-li zapnuto, budíky budou přehrávat webové rádiové streamy pouze při navázaném připojení WiFi.</string>
     <string name="radio_stream_search">Hledání</string>
     <string name="radio_stream_unreachable_url">URL není dostupné.</string>
-    <string name="rate">Ohodnotit tuto aplikaci</string>
-    <string name="rate_summary">Rádi bychom věděli, zda se vám naše aplikace líbí</string>
     <string name="recommend">Doporučit aplikaci</string>
     <string name="recommend_app_desc">Vyber aplikaci pro sdílení vašeho doporučení.</string>
     <string name="recommend_app_subject">Rád bych vám doporučil tuto aplikaci pro zobrazení hodin v noci.</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">resetovat</string>
     <string name="reset_theme_defaults_summary">Obnovit přizpůsobení aktivního tématu na výchozí.</string>
     <string name="reset_to_defaults">Obnovit výchozí nastavení</string>
-    <string name="review_request">Prosím, ohodnoťte tuto aplikaci. Děkuji!</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">kódování znaků</string>
     <string name="rss_data_error">Došlo k chybě. Žádná data nejsou k dispozici.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">oříznout okraje</string>
     <string name="slideshow_center_inside">přidat okraje</string>
     <string name="slideshow_style">Styl</string>
-    <string name="smart_home">Chytrá domácnost</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Hostitel</string>
-    <string name="smart_home_avm_host_summary">Adresa vaší Fritz!Box, např. http://fritz.box</string>
-    <string name="smart_home_avm_password">Heslo</string>
-    <string name="smart_home_avm_username">Uživatelské jméno</string>
-    <string name="smart_home_permission_denied">Povolení pro přístup k místní síti bylo zamítnuto. Nelze se připojit k Fritz!Box.</string>
     <string name="snoozeAfter">Automatické odložení po</string>
     <string name="snoozeCycles">Cykly automatického odložení před automatickým zastavením</string>
     <string name="snoozeTime">Doba odložení budíku</string>

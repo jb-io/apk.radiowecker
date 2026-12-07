@@ -1,6 +1,6 @@
 /*
- * NightDream
- * Copyright (C) 2026 Stefan Fruhner
+ * Radiowecker
+ * Copyright (C) 2026 The Radiowecker contributors
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -16,20 +16,13 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package de.jbio.radiowecker.AvmAhaApi.models;
+package de.jbio.radiowecker.events;
 
-import org.junit.Assert;
-import org.junit.Test;
+public class OnLocalNetworkPermissionResult {
 
-public class AvmCredentialsTest {
+    public final boolean granted;
 
-    @Test
-    public void testGetSecretFormat() {
-        AvmCredentials creds = new AvmCredentials("192.168.178.1", "admin", "password123");
-        String secret = creds.getSecret("12345678");
-
-        Assert.assertNotNull(secret);
-        Assert.assertTrue(secret.startsWith("12345678-"));
-        Assert.assertEquals(41, secret.length());
+    public OnLocalNetworkPermissionResult(boolean granted) {
+        this.granted = granted;
     }
 }

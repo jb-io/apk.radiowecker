@@ -40,7 +40,10 @@ import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
+import android.widget.Toast;
 
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.app.AppCompatDelegate;
@@ -54,6 +57,7 @@ import de.jbio.radiowecker.services.AlarmNotificationService;
 import de.jbio.radiowecker.services.SqliteIntentService;
 import de.jbio.radiowecker.ui.AlarmClockLayout;
 import de.jbio.radiowecker.radiostreamapi.models.FavoriteRadioStations;
+import de.jbio.radiowecker.radiostreamapi.models.RadioStation;
 import com.google.android.material.snackbar.Snackbar;
 
 import de.jbio.radiowecker.events.AppEventBus;
@@ -81,6 +85,15 @@ public class SetAlarmClockActivity extends AppCompatActivity {
     private List<SimpleTime> entries = null;
     private FavoriteRadioStations radioStations = null;
     private static Context context = null;
+    private final ActivityResultLauncher<String> localNetworkPermissionLauncher =
+            registerForActivityResult(new ActivityResultContracts.RequestPermission(), granted -> {
+                if (granted) return;
+                Toast.makeText(
+                        this,
+                        R.string.radio_stream_alarm_local_network_permission_denied,
+                        Toast.LENGTH_LONG
+                ).show();
+            });
 
     public static void start(Context context) {
         Intent intent = new Intent(context, SetAlarmClockActivity.class);
@@ -372,6 +385,18 @@ public class SetAlarmClockActivity extends AppCompatActivity {
 
         }
         showDatePicker(nextEventAfter, entry.id);
+    }
+
+    /**
+     * Alarms play radio streams from a service, which cannot ask for permissions. Thus the
+     * local network permission is requested when a local station is assigned to an alarm.
+     */
+    public void requestLocalNetworkPermissionIfNeeded(int radioStationIndex) {
+        if (radioStations == null) return;
+        RadioStation station = radioStations.get(radioStationIndex);
+        if (station == null) return;
+        if (!LocalNetworkPermission.isRequiredFor(this, station.stream)) return;
+        LocalNetworkPermission.request(localNetworkPermissionLauncher);
     }
 
     public void onEntryStateChanged(SimpleTime entry) {

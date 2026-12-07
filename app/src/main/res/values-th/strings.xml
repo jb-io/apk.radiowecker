@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">คุณแน่ใจว่าจะรีเซ็ตการตั้งค่าใหม่หรือไม่</string>
     <string name="confirm_reset_question_layout">คุณต้องการรีเซ็ตเค้าโครงนี้เป็นค่าเริ่มต้นหรือไม่</string>
     <string name="contribute">ความช่วยเหลือ</string>
-    <string name="contribute_beta_channel">รับรุ่นเบต้า</string>
     <string name="contribute_source_code">ซอสโค้ด</string>
     <string name="contribute_translation">การแปลภาษา</string>
     <string name="copy_images">กำลังประมวลผลรูปภาพ %1$d จาก %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Notification listener service</string>
     <string name="notification_channel_desc_alarms">Notification showing up during alarms</string>
     <string name="notification_channel_desc_copy_images">การแจ้งเตือนที่บ่งชี้ถึงการให้บริการการคัดลอกรูปภาพ</string>
-    <string name="notification_channel_desc_devmsg">Messages concerning the app</string>
     <string name="notification_channel_desc_radio">การแจ้งเตือนปรากฏขึ้นในขณะที่วิทยุเว็บกำลังเล่น</string>
     <string name="notification_channel_desc_services">Notification indicating running services</string>
     <string name="notification_channel_name_alarms">สัญญาณเตือน</string>
     <string name="notification_channel_name_copy_images">คัดลอกรูปภาพ</string>
-    <string name="notification_channel_name_devmsg">ข้อความ</string>
     <string name="notification_channel_name_radio">วิทยุ</string>
     <string name="notification_channel_name_services">Services</string>
     <string name="notification_importance_default">ค่าเริ่มต้น</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Radio streams</string>
     <string name="radio_stream_activate_wifi">enable WiFi</string>
     <string name="radio_stream_activate_wifi_desc">If on, WiFi will be activated a few minutes before the stream starts to play.</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">การอนุญาตให้เข้าถึงเครือข่ายภายในถูกปฏิเสธ การปลุกจะเล่นเสียงปลุกแทนสถานีวิทยุนี้</string>
     <string name="radio_stream_failure">Radio stream failure</string>
     <string name="radio_stream_keep_running">เปิดวิทยุค้างไว้</string>
     <string name="radio_stream_keep_running_summary">เล่นวิทยุต่อเนื่องหลังจากหยุดนาฬิกาปลุกแล้ว</string>
+    <string name="radio_stream_local_network_permission_denied">การอนุญาตให้เข้าถึงเครือข่ายภายในถูกปฏิเสธ ไม่สามารถเล่นสถานีวิทยุในเครือข่ายภายในของคุณได้</string>
     <string name="radio_stream_manual_edit">Edit radio station</string>
     <string name="radio_stream_manual_input_description">Station name</string>
     <string name="radio_stream_manual_input_hint">Add a station manually</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">If on, alarms will play web radio streams only with an established WiFi connection.</string>
     <string name="radio_stream_search">Search</string>
     <string name="radio_stream_unreachable_url">The URL is not reachable.</string>
-    <string name="rate">Rate this app</string>
-    <string name="rate_summary">We would like to know if you like our app</string>
     <string name="recommend">Recommend app</string>
     <string name="recommend_app_desc">Choose an app to share your recommendation.</string>
     <string name="recommend_app_subject">I would like to recommend this night clock app to you.</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">รีเซ็ตการปรับแต่งสำหรับธีมที่ใช้งานเป็นค่าเริ่มต้น</string>
     <string name="reset_to_defaults">Reset to defaults</string>
-    <string name="review_request">Please rate this application. Thanks !</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">crop borders</string>
     <string name="slideshow_center_inside">add borders</string>
     <string name="slideshow_style">Style</string>
-    <string name="smart_home">Smart Home</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Host</string>
-    <string name="smart_home_avm_host_summary">Address of your Fritz!Box, e.g. http://fritz.box</string>
-    <string name="smart_home_avm_password">Password</string>
-    <string name="smart_home_avm_username">Username</string>
-    <string name="smart_home_permission_denied">Permission for local network access denied. Cannot connect to Fritz!Box.</string>
     <string name="snoozeAfter">Auto snooze after</string>
     <string name="snoozeCycles">Auto snooze cycles before auto stop</string>
     <string name="snoozeTime">Snooze time</string>

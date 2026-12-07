@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">本当にすべての設定をリセットしますか？</string>
     <string name="confirm_reset_question_layout">本当にすべての配置を初期状態にリセットしますか？</string>
     <string name="contribute">謝辞</string>
-    <string name="contribute_beta_channel">ベータバージョンを取得する</string>
     <string name="contribute_source_code">ソースコード</string>
     <string name="contribute_translation">翻訳</string>
     <string name="copy_images">Processing image %1$d of %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Notification listener service</string>
     <string name="notification_channel_desc_alarms">アラーム中も通知を表示する</string>
     <string name="notification_channel_desc_copy_images">Notification indicating running service for copy images</string>
-    <string name="notification_channel_desc_devmsg">アプリに関するメッセージ</string>
     <string name="notification_channel_desc_radio">Notification showing up while web radio is playing</string>
     <string name="notification_channel_desc_services">Notification indicating running services</string>
     <string name="notification_channel_name_alarms">アラーム</string>
     <string name="notification_channel_name_copy_images">Copy images</string>
-    <string name="notification_channel_name_devmsg">Messages</string>
     <string name="notification_channel_name_radio">ラジオ</string>
     <string name="notification_channel_name_services">Services</string>
     <string name="notification_importance_default">default</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">ラジオストリーム</string>
     <string name="radio_stream_activate_wifi">Wi-Fi</string>
     <string name="radio_stream_activate_wifi_desc">ストリーム再生のために、数分前にWiFiをオンにする</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">ローカルネットワークへのアクセス許可が拒否されました。アラームはこのラジオ局の代わりにアラーム音を鳴らします。</string>
     <string name="radio_stream_failure">ラジオのストリーミングに失敗</string>
     <string name="radio_stream_keep_running">ラジオを再生し続ける</string>
     <string name="radio_stream_keep_running_summary">アラームを停止した後もラジオのストリーミング再生を継続します。</string>
+    <string name="radio_stream_local_network_permission_denied">ローカルネットワークへのアクセス許可が拒否されました。ローカルネットワーク内のラジオ局は再生できません。</string>
     <string name="radio_stream_manual_edit">Edit radio station</string>
     <string name="radio_stream_manual_input_description">ラジオ局名</string>
     <string name="radio_stream_manual_input_hint">ラジオ局を手動で追加</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">If on, alarms will play web radio streams only with an established WiFi connection.</string>
     <string name="radio_stream_search">ラジオ局の検索</string>
     <string name="radio_stream_unreachable_url">The URL is not reachable.</string>
-    <string name="rate">Rate this app</string>
-    <string name="rate_summary">We would like to know if you like our app</string>
     <string name="recommend">アプリを薦める</string>
     <string name="recommend_app_desc">おすすめを共有するアプリを選択する</string>
     <string name="recommend_app_subject">私はあなたにこの夜の時計のアプリをお勧めしたいと思います</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">アクティブなテーマのカスタマイズをデフォルトに戻す。</string>
     <string name="reset_to_defaults">初期設定にリセット</string>
-    <string name="review_request">このアプリケーションを評価してください。ありがとう！</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">crop borders</string>
     <string name="slideshow_center_inside">add borders</string>
     <string name="slideshow_style">Style</string>
-    <string name="smart_home">Smart Home</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Host</string>
-    <string name="smart_home_avm_host_summary">Address of your Fritz!Box, e.g. http://fritz.box</string>
-    <string name="smart_home_avm_password">Password</string>
-    <string name="smart_home_avm_username">Username</string>
-    <string name="smart_home_permission_denied">Permission for local network access denied. Cannot connect to Fritz!Box.</string>
     <string name="snoozeAfter">Auto snooze after</string>
     <string name="snoozeCycles">Auto snooze cycles before auto stop</string>
     <string name="snoozeTime">スヌーズの間隔</string>

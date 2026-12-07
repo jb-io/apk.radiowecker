@@ -770,19 +770,6 @@ public class Utility {
             notificationManager.createNotificationChannel(channelRadio);
         }
 
-        NotificationChannel channelMessages = notificationManager.getNotificationChannel(Config.NOTIFICATION_CHANNEL_ID_DEVMSG);
-        if (channelMessages == null) {
-            channelMessages = prepareNotificationChannel(
-                    context,
-                    Config.NOTIFICATION_CHANNEL_ID_DEVMSG,
-                    R.string.notification_channel_name_devmsg,
-                    R.string.notification_channel_desc_devmsg,
-                    NotificationManager.IMPORTANCE_LOW
-            );
-            channelMessages.setShowBadge(true);
-            notificationManager.createNotificationChannel(channelMessages);
-        }
-
         NotificationChannel channelServices = notificationManager.getNotificationChannel(Config.NOTIFICATION_CHANNEL_ID_SERVICES);
         if (channelServices == null) {
             channelServices = prepareNotificationChannel(

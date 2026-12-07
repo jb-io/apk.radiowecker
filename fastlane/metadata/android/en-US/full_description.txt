@@ -13,9 +13,6 @@ Use as a screensaver on Android 4.2+. The screen can turn off at night and react
 <b>Alarms &amp; Radio</b><br/>
 Set quick alarms with a swipe. Listen to internet radio stations and use them for your alarm. The app can manage Wi-Fi for uninterrupted streaming.
 <br/><br/>
-<b>Smart Home Integration</b><br/>
-Connect to your AVM smart home environment.
-<br/><br/>
 <b>Battery Status</b><br/>
 See the estimated time until fully charged.
 <br/><br/>

@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">هل تريد حقاً إعادة ضبط جميع الإعدادات؟ </string>
     <string name="confirm_reset_question_layout">هل تريد حقًا إعادة تعيين هذا التنسيق إلى الإعدادات الافتراضية؟</string>
     <string name="contribute">مساهمة</string>
-    <string name="contribute_beta_channel">الحصول على الإصدارات التجريبية</string>
     <string name="contribute_source_code">شفرة المصدر</string>
     <string name="contribute_translation">ترجمة</string>
     <string name="copy_images">معالجة الصورة %1$d من %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">خدمة إستماع الإشعارات</string>
     <string name="notification_channel_desc_alarms">ظهور الإشعارات أثناء التنبيه</string>
     <string name="notification_channel_desc_copy_images">إشعار يشير إلى تشغيل خدمة نسخ الصور</string>
-    <string name="notification_channel_desc_devmsg">رسائل متعلقة بالتطبيق</string>
     <string name="notification_channel_desc_radio">ظهور الإشعارات أثناء تشغيل الراديو</string>
     <string name="notification_channel_desc_services">خدمات تشغيل إشارات الإشعارات</string>
     <string name="notification_channel_name_alarms">تنبيهات</string>
     <string name="notification_channel_name_copy_images">نسخ الصور</string>
-    <string name="notification_channel_name_devmsg">رسائل</string>
     <string name="notification_channel_name_radio">راديو</string>
     <string name="notification_channel_name_services">خدمات</string>
     <string name="notification_importance_default">إفتراضي</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">موجات الراديو</string>
     <string name="radio_stream_activate_wifi">تمكين الواي فاي</string>
     <string name="radio_stream_activate_wifi_desc">في حالة التسغيل. سيتم تفعيل الواي فاي قبل دقائق من بدء البث</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">تم رفض إذن الوصول إلى الشبكة المحلية. سيشغّل المنبه نغمة التنبيه بدلاً من محطة الراديو هذه.</string>
     <string name="radio_stream_failure">فشل موجة الراديو</string>
     <string name="radio_stream_keep_running">استمرار تشغيل الراديو</string>
     <string name="radio_stream_keep_running_summary">استمر في تشغيل بث الراديو بعد إيقاف التنبيه.</string>
+    <string name="radio_stream_local_network_permission_denied">تم رفض إذن الوصول إلى الشبكة المحلية. لا يمكن تشغيل محطات الراديو الموجودة في شبكتك المحلية.</string>
     <string name="radio_stream_manual_edit">تعديل محطة الراديو</string>
     <string name="radio_stream_manual_input_description">إسم المحطة</string>
     <string name="radio_stream_manual_input_hint">إضافة محطة يدوياً</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">في حالة التشغيل، ستقوم الإنذارات بتشغيل موجات راديو الإنترنت فقط من خلال اتصال واي فاي ثابت</string>
     <string name="radio_stream_search">بحث</string>
     <string name="radio_stream_unreachable_url">الرابط لا يمكن الوصول إليه</string>
-    <string name="rate">قيم هذا التطبيق</string>
-    <string name="rate_summary">نود أن نعرف إذا كنت ترغب في التطبيق لدينا</string>
     <string name="recommend">توصية بالتطبيق</string>
     <string name="recommend_app_desc">إختر تطبيق لمشاركة توصيتك</string>
     <string name="recommend_app_subject">أحب أن أوصيك بتطبيق الساعة الليلية هذا</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">إعادة ضبط</string>
     <string name="reset_theme_defaults_summary">إعادة تعيين تخصيصات السمة النشطة إلى الافتراضية.</string>
     <string name="reset_to_defaults">إعادة الضبط الافتراضي</string>
-    <string name="review_request">من فضلك قيّم هذا التطبيق، شكراً</string>
     <string name="rss">شريط آر إس إس</string>
     <string name="rss_charset">ترميز الأحرف</string>
     <string name="rss_data_error">حدث خطأ. لا توجد بيانات متاحة.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">حدود المحاصيل</string>
     <string name="slideshow_center_inside">إضافة الحدود</string>
     <string name="slideshow_style">أسلوب</string>
-    <string name="smart_home">المنزل الذكي</string>
-    <string name="smart_home_avm">AVM فريتز! بوكس</string>
-    <string name="smart_home_avm_host">يستضيف</string>
-    <string name="smart_home_avm_host_summary">عنوان صندوق فريتز الخاص بك، على سبيل المثال: http://fritz.box</string>
-    <string name="smart_home_avm_password">كلمة المرور</string>
-    <string name="smart_home_avm_username">اسم المستخدم</string>
-    <string name="smart_home_permission_denied">تم رفض إذن الوصول إلى الشبكة المحلية. لا يمكن الاتصال بـ Fritz!Box.</string>
     <string name="snoozeAfter">قيلولة بعد الظهر التلقائي بعد</string>
     <string name="snoozeCycles">دورات الغفوة التلقائية قبل التوقف التلقائي</string>
     <string name="snoozeTime">وقت الغفوة</string>

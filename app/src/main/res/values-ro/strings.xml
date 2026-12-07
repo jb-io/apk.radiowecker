@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Ești sigur ca vrei sa revii la setările inițiale?</string>
     <string name="confirm_reset_question_layout">Chiar doriți să resetați acest aspect la valorile implicite?</string>
     <string name="contribute">Contribuie</string>
-    <string name="contribute_beta_channel">Obțineți versiuni beta</string>
     <string name="contribute_source_code">Cod sursă</string>
     <string name="contribute_translation">Traducere</string>
     <string name="copy_images">Se procesează imaginea %1$d din %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Serviciu de ascultare a notificărilor</string>
     <string name="notification_channel_desc_alarms">Notificare care apare în timpul alarmelor</string>
     <string name="notification_channel_desc_copy_images">Notificare care indică rularea serviciului pentru copierea imaginilor</string>
-    <string name="notification_channel_desc_devmsg">Mesaje referitoare la aplicație</string>
     <string name="notification_channel_desc_radio">Notificarea se afișează în timp ce se redă radioul web</string>
     <string name="notification_channel_desc_services">Notificare care indică serviciile care rulează</string>
     <string name="notification_channel_name_alarms">Alarme</string>
     <string name="notification_channel_name_copy_images">Copiați imagini</string>
-    <string name="notification_channel_name_devmsg">Mesaje</string>
     <string name="notification_channel_name_radio">Radio</string>
     <string name="notification_channel_name_services">Servicii</string>
     <string name="notification_importance_default">implicit</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Canale radio</string>
     <string name="radio_stream_activate_wifi">activați WiFi</string>
     <string name="radio_stream_activate_wifi_desc">Dacă este activat, WiFi va fi activat cu câteva minute înainte ca fluxul să înceapă să fie redat.</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">Permisiunea de acces la rețeaua locală a fost refuzată. Alarma va reda tonul de alarmă în locul acestui post de radio.</string>
     <string name="radio_stream_failure">Eșecul fluxului radio</string>
     <string name="radio_stream_keep_running">Păstrați radioul pornit</string>
     <string name="radio_stream_keep_running_summary">Continuați redarea fluxului radio după ce alarma a fost oprită.</string>
+    <string name="radio_stream_local_network_permission_denied">Permisiunea de acces la rețeaua locală a fost refuzată. Posturile de radio din rețeaua locală nu pot fi redate.</string>
     <string name="radio_stream_manual_edit">Editați postul de radio</string>
     <string name="radio_stream_manual_input_description">Numele stației</string>
     <string name="radio_stream_manual_input_hint">Adăugați o stație manual</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Dacă sunt activate, alarmele vor reda fluxuri radio web numai cu o conexiune WiFi stabilită.</string>
     <string name="radio_stream_search">Cautare</string>
     <string name="radio_stream_unreachable_url">Adresa URL nu este accesibilă.</string>
-    <string name="rate">Evaluează această aplicație</string>
-    <string name="rate_summary">Am dori să știm dacă vă place aplicația noastră</string>
     <string name="recommend">Recomanda aplicația</string>
     <string name="recommend_app_desc">Alege o aplicație pentru a face share la recomandare</string>
     <string name="recommend_app_subject">Vreau sa iti recomand aceasta aplicație de ceas de noapte</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">resetare</string>
     <string name="reset_theme_defaults_summary">Resetează personalizările pentru tema activă la cele implicite.</string>
     <string name="reset_to_defaults">Revenire la setările inițiale</string>
-    <string name="review_request">Te rog da nota aplicației. Merci!</string>
     <string name="rss">Ticker RSS</string>
     <string name="rss_charset">codificarea caracterelor</string>
     <string name="rss_data_error">A apărut o eroare. Nu există date disponibile.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">marginile de cultură</string>
     <string name="slideshow_center_inside">adăugați chenaruri</string>
     <string name="slideshow_style">Stil</string>
-    <string name="smart_home">Casă inteligentă</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Gazdă</string>
-    <string name="smart_home_avm_host_summary">Adresa Fritz!Box-ului dvs., de ex. http://fritz.box</string>
-    <string name="smart_home_avm_password">Parolă</string>
-    <string name="smart_home_avm_username">Nume de utilizator</string>
-    <string name="smart_home_permission_denied">Permisiunea pentru accesul la rețeaua locală a fost refuzată. Nu se poate conecta la Fritz!Box.</string>
     <string name="snoozeAfter">Amânare automată după</string>
     <string name="snoozeCycles">Ciclurile de amânare automată înainte de oprirea automată</string>
     <string name="snoozeTime">Timpul de amânare</string>

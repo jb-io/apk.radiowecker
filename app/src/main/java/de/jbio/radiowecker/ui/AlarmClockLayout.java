@@ -283,7 +283,9 @@ public class AlarmClockLayout extends LinearLayout {
                         textViewRadio.setText(name);
                         alarmClockEntry.radioStationIndex = index - 1;
                         if (context instanceof SetAlarmClockActivity) {
-                            ((SetAlarmClockActivity) context).onEntryStateChanged(alarmClockEntry);
+                            SetAlarmClockActivity activity = (SetAlarmClockActivity) context;
+                            activity.onEntryStateChanged(alarmClockEntry);
+                            activity.requestLocalNetworkPermissionIfNeeded(index - 1);
                         }
                     }
             );

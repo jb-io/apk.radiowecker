@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Ви дійсно бажаєте скинути налаштування?</string>
     <string name="confirm_reset_question_layout">Ви дійсно бажаєте скинути вигляд?</string>
     <string name="contribute">Долучайтеся</string>
-    <string name="contribute_beta_channel">Отримати тестові версії програми</string>
     <string name="contribute_source_code">Програмний код</string>
     <string name="contribute_translation">Переклад</string>
     <string name="copy_images">Обробка зображення %1$d з %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Служба прослуховування сповіщень</string>
     <string name="notification_channel_desc_alarms">Сповіщення, що з’являється під час будильників</string>
     <string name="notification_channel_desc_copy_images">Сповіщення, що вказує на запущену службу копіювання зображень</string>
-    <string name="notification_channel_desc_devmsg">Повідомлення стосовно програми</string>
     <string name="notification_channel_desc_radio">Сповіщення, що з’являється під час відтворення веб-радіо</string>
     <string name="notification_channel_desc_services">Сповіщення, що вказує на запущені служби</string>
     <string name="notification_channel_name_alarms">Будильники</string>
     <string name="notification_channel_name_copy_images">Копіювання зображень</string>
-    <string name="notification_channel_name_devmsg">Повідомлення</string>
     <string name="notification_channel_name_radio">Радіо</string>
     <string name="notification_channel_name_services">Служби</string>
     <string name="notification_importance_default">за замовчуванням</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Радіопотоки</string>
     <string name="radio_stream_activate_wifi">увімкнути WiFi</string>
     <string name="radio_stream_activate_wifi_desc">Якщо увімкнено, WiFi буде активовано за кілька хвилин до початку відтворення потоку.</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">Доступ до локальної мережі заборонено. Замість цієї радіостанції будильник відтворить сигнал будильника.</string>
     <string name="radio_stream_failure">Помилка радіопотоку</string>
     <string name="radio_stream_keep_running">Не вимикати радіо</string>
     <string name="radio_stream_keep_running_summary">Продовжити відтворення радіопотоку після вимкнення будильника.</string>
+    <string name="radio_stream_local_network_permission_denied">Доступ до локальної мережі заборонено. Радіостанції з вашої локальної мережі неможливо відтворити.</string>
     <string name="radio_stream_manual_edit">Редагувати радіостанцію</string>
     <string name="radio_stream_manual_input_description">Назва станції</string>
     <string name="radio_stream_manual_input_hint">Додати станцію вручну</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Якщо увімкнено, будильники відтворюватимуть веб-радіопотоки лише за встановленого з’єднання WiFi.</string>
     <string name="radio_stream_search">Пошук</string>
     <string name="radio_stream_unreachable_url">Посилання не працює.</string>
-    <string name="rate">Оцінити програму</string>
-    <string name="rate_summary">Ми хотіли б знати, чи подобається вам наша програма</string>
     <string name="recommend">Рекомендувати додаток</string>
     <string name="recommend_app_desc">Оберіть додаток, через який бажаєте поділитися рекомендацією.</string>
     <string name="recommend_app_subject">Рекомендую тобі цей нічний годинник.</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">скидання</string>
     <string name="reset_theme_defaults_summary">Скинути налаштування активної теми за замовчуванням.</string>
     <string name="reset_to_defaults">Скинути налаштування</string>
-    <string name="review_request">Будь ласка, оцініть цей додаток. Дякуємо!</string>
     <string name="rss">RSS стрічка</string>
     <string name="rss_charset">кодування символів</string>
     <string name="rss_data_error">Сталася помилка. Дані недоступні.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">обрізати краї</string>
     <string name="slideshow_center_inside">додати краї</string>
     <string name="slideshow_style">Стиль</string>
-    <string name="smart_home">Розумний дім</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Хост</string>
-    <string name="smart_home_avm_host_summary">Адреса вашого Fritz!Box, наприклад http://fritz.box</string>
-    <string name="smart_home_avm_password">Пароль</string>
-    <string name="smart_home_avm_username">Ім’я користувача</string>
-    <string name="smart_home_permission_denied">Доступ до локальної мережі відхилено. Не вдається підключитися до Fritz!Box.</string>
     <string name="snoozeAfter">Автоповтор через</string>
     <string name="snoozeCycles">Цикли автоповтору до автозупинки</string>
     <string name="snoozeTime">Час до повторного сигналу</string>

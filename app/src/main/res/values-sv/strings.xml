@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Vill du verkligen återställa inställningarna?</string>
     <string name="confirm_reset_question_layout">Vill du verkligen återställa utseende till orginal?</string>
     <string name="contribute">Bidra</string>
-    <string name="contribute_beta_channel">Erhåll betaversioner</string>
     <string name="contribute_source_code">Källkod</string>
     <string name="contribute_translation">Översättning</string>
     <string name="copy_images">Bearbetar bild %1$d av %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Tjänst för meddelande</string>
     <string name="notification_channel_desc_alarms">Meddelanden visas vid alarm</string>
     <string name="notification_channel_desc_copy_images">Meddelande som indikerar att tjänsten för kopiering av bilder körs</string>
-    <string name="notification_channel_desc_devmsg">Meddelande rörande app</string>
     <string name="notification_channel_desc_radio">Meddelanden visas när webbradio används</string>
     <string name="notification_channel_desc_services">Meddelanden som visar aktiva tjänster</string>
     <string name="notification_channel_name_alarms">Alarm</string>
     <string name="notification_channel_name_copy_images">Kopiera bilder</string>
-    <string name="notification_channel_name_devmsg">Meddelanden</string>
     <string name="notification_channel_name_radio">Radio</string>
     <string name="notification_channel_name_services">Tjänster</string>
     <string name="notification_importance_default">förvald</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Radioströmmar</string>
     <string name="radio_stream_activate_wifi">Aktivera WiFi</string>
     <string name="radio_stream_activate_wifi_desc">Om aktiv, WiFi kommer att aktiveras någon minut före en radioström börjar spela</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">Behörighet för åtkomst till lokalt nätverk nekades. Larmet spelar larmsignalen i stället för den här radiostationen.</string>
     <string name="radio_stream_failure">Strömning till radio ur funktion</string>
     <string name="radio_stream_keep_running">Låt radion spela</string>
     <string name="radio_stream_keep_running_summary">Fortsätt spela radiostrømmen efter att larmet har stoppats.</string>
+    <string name="radio_stream_local_network_permission_denied">Behörighet för åtkomst till lokalt nätverk nekades. Radiostationer i ditt lokala nätverk kan inte spelas upp.</string>
     <string name="radio_stream_manual_edit">Ställ in radiostation</string>
     <string name="radio_stream_manual_input_description">Stationsnamn</string>
     <string name="radio_stream_manual_input_hint">Lägg till en station manuellt</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Om Aktiv, alarm spelar webbradioström endast med ansluten WiFi</string>
     <string name="radio_stream_search">Sök</string>
     <string name="radio_stream_unreachable_url">URL ej nåbar</string>
-    <string name="rate">Ge omdöme om denna app</string>
-    <string name="rate_summary">vi vill veta om du gillar vår app</string>
     <string name="recommend">Rekommendera app</string>
     <string name="recommend_app_desc">Välj app för att dela din rekommendation.</string>
     <string name="recommend_app_subject">Jag rekommenderar den här nattklocksappen till dig.</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">återställa</string>
     <string name="reset_theme_defaults_summary">Återställ anpassningar för det aktiva temat till standard.</string>
     <string name="reset_to_defaults">Återställ grundinställningar</string>
-    <string name="review_request">Var vänlig att betygsätta den här appen. Tack!</string>
     <string name="rss">RSS-ticker</string>
     <string name="rss_charset">teckenkodning</string>
     <string name="rss_data_error">Ett fel uppstod. Inga data tillgängliga.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">Ta bort kanter</string>
     <string name="slideshow_center_inside">Lägg till kanter</string>
     <string name="slideshow_style">Stil</string>
-    <string name="smart_home">Smart hem</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Värd</string>
-    <string name="smart_home_avm_host_summary">Adress till din Fritz!Box, t.ex. http://fritz.box</string>
-    <string name="smart_home_avm_password">Lösenord</string>
-    <string name="smart_home_avm_username">Användarnamn</string>
-    <string name="smart_home_permission_denied">Behörighet för lokal nätverksåtkomst nekad. Kan inte ansluta till Fritz!Box.</string>
     <string name="snoozeAfter">Automatisk snooze efter</string>
     <string name="snoozeCycles">Auto snooze cykler före autostopp</string>
     <string name="snoozeTime">Snoozetid</string>

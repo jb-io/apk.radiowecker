@@ -28,6 +28,9 @@ Quellcode: <https://github.com/jb-io/apk.radiowecker>
   keine In-App-Bewertung; alle Funktionen sind ohne Kauf verfügbar
 - Ortsanzeige der Fotos in der Diashow entfernt (Reverse-Geocoding über OpenStreetMap
   Nominatim, Berechtigung für Medien-Standort)
+- AVM-FRITZ!Box-Smart-Home-Anbindung entfernt; die Berechtigung für das lokale Netzwerk wird
+  jetzt beim Abspielen eines Radiosenders im lokalen Netzwerk angefragt
+- Keine Bewertungsaufforderung und keine Links zur Bewertung im Google Play Store
 
 Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der Git-Historie.
 
@@ -36,7 +39,7 @@ Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der G
 - Digitale und analoge Uhr mit automatischer Helligkeit, Nachtmodus (AMOLED-schwarz)
 - Bildschirmschoner (Daydream)
 - Wecker mit Internetradio-Sendern als Weckton
-- Widgets, Benachrichtigungen, Akkustatus, AVM Smart Home
+- Widgets, Benachrichtigungen, Akkustatus
 
 ## Bauen
 

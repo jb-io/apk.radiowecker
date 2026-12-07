@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Möchten Sie wirklich alle Einstellungen zurücksetzen?</string>
     <string name="confirm_reset_question_layout">Möchten Sie dieses Layout wirklich zurücksetzen ?</string>
     <string name="contribute">Beitragen</string>
-    <string name="contribute_beta_channel">Beta-Versionen erhalten</string>
     <string name="contribute_source_code">Quellcode</string>
     <string name="contribute_translation">Übersetzungen</string>
     <string name="copy_images">Verarbeite Bild %1$d von %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Benachrichtigungsservice verwalten</string>
     <string name="notification_channel_desc_alarms">Benachrichtigung, die einen aktiven Weckalarm anzeigt.</string>
     <string name="notification_channel_desc_copy_images">Benachrichtigung über den laufenden Dienst zum Kopieren von Bildern</string>
-    <string name="notification_channel_desc_devmsg">Benachrichtigungen, die die Nachtuhr betreffen.</string>
     <string name="notification_channel_desc_radio">Benachrichtigung, die einen aktiven Radiostream anzeigt.</string>
     <string name="notification_channel_desc_services">Diese Benachrichtigung weist auf laufende Hintergrundservices hin.</string>
     <string name="notification_channel_name_alarms">Wecker</string>
     <string name="notification_channel_name_copy_images">Bilder kopieren</string>
-    <string name="notification_channel_name_devmsg">Benachrichtigungen</string>
     <string name="notification_channel_name_radio">Radio</string>
     <string name="notification_channel_name_services">Services</string>
     <string name="notification_importance_default">default</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Internetradio</string>
     <string name="radio_stream_activate_wifi">WLAN</string>
     <string name="radio_stream_activate_wifi_desc">WLAN wird einige Minuten vor dem Wecker aktiviert.</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">Berechtigung für den Zugriff auf das lokale Netzwerk verweigert. Der Wecker spielt statt dieses Radiosenders den Weckton.</string>
     <string name="radio_stream_failure">Radiostation zur Zeit nicht erreichbar.</string>
     <string name="radio_stream_keep_running">Radio anlassen</string>
     <string name="radio_stream_keep_running_summary">Den Radiostream nach dem Beenden des Alarms weiterlaufen lassen.</string>
+    <string name="radio_stream_local_network_permission_denied">Berechtigung für den Zugriff auf das lokale Netzwerk verweigert. Radiosender im lokalen Netzwerk können nicht abgespielt werden.</string>
     <string name="radio_stream_manual_edit">Sender bearbeiten</string>
     <string name="radio_stream_manual_input_description">Sendername</string>
     <string name="radio_stream_manual_input_hint">Sender hinzufügen</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Falls aktiviert, wird der Radiowecker nur mit einer WLAN-Verbindung gestartet.</string>
     <string name="radio_stream_search">Suchen</string>
     <string name="radio_stream_unreachable_url">Der Sender ist nicht erreichbar.</string>
-    <string name="rate">Bewertung abgeben</string>
-    <string name="rate_summary">Über eine Bewertung der App würden wir uns freuen.</string>
     <string name="recommend">Weiterempfehlen</string>
     <string name="recommend_app_desc">Wählen Sie eine App aus, mit der Sie Ihre Empfehlung posten möchten.</string>
     <string name="recommend_app_subject">Die App gefällt mir, schau sie dir doch auch mal an. Austesten kostet ja nichts…</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">zurücksetzen</string>
     <string name="reset_theme_defaults_summary">Anpassungen für das aktive Thema auf Standard zurücksetzen.</string>
     <string name="reset_to_defaults">Einstellungen zurücksetzen</string>
-    <string name="review_request">Bitte bewerten Sie diese App. Danke.</string>
     <string name="rss">RSS Ticker</string>
     <string name="rss_charset">Zeichenkodierung</string>
     <string name="rss_data_error">Ein Fehler ist aufgetreten. Keine Daten verfügbar.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">Bild beschneiden</string>
     <string name="slideshow_center_inside">Ränder einfügen</string>
     <string name="slideshow_style">Stil</string>
-    <string name="smart_home">Smart home</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Host</string>
-    <string name="smart_home_avm_host_summary">Addresse der Fritz!Box, z.B. http://fritz.box</string>
-    <string name="smart_home_avm_password">Passwort</string>
-    <string name="smart_home_avm_username">Username</string>
-    <string name="smart_home_permission_denied">Berechtigung für den Zugriff auf das lokale Netzwerk verweigert. Verbindung zur Fritz!Box nicht möglich.</string>
     <string name="snoozeAfter">Automatisch schlummern nach</string>
     <string name="snoozeCycles">Maximale Wiederholungen der Schlummerfunktion vor Auto-Stopp</string>
     <string name="snoozeTime">Schlummerzeit</string>

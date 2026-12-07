@@ -40,28 +40,9 @@
         app:title="@string/suggestions"
         app:summary="@string/suggestions_summary" />
 
-    <Preference
-        app:iconSpaceReserved="false"
-        app:icon="@drawable/ic_star"
-        app:title="@string/rate"
-        app:summary="@string/rate_summary">
-        <intent
-            android:action="android.intent.action.VIEW"
-            android:data="https://play.google.com/store/apps/details?id=com.firebirdberlin.nightdream" />
-    </Preference>
-
     <PreferenceCategory
         app:iconSpaceReserved="false"
         app:title="@string/contribute">
-        <Preference
-            app:iconSpaceReserved="false"
-            app:icon="@drawable/ic_googleplay"
-            app:title="@string/contribute_beta_channel">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://play.google.com/apps/testing/com.firebirdberlin.nightdream" />
-        </Preference>
-
         <Preference
             app:iconSpaceReserved="false"
             app:icon="@drawable/ic_github"

@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">آیا میخواهید همه تنطیمات را به پیشفرض برگردانید</string>
     <string name="confirm_reset_question_layout">آیا واقعاً می خواهید این طرح را به حالت پیش فرض بازنشانی کنید؟</string>
     <string name="contribute">سهیم شدن</string>
-    <string name="contribute_beta_channel">نسخه های بتا را دریافت کنید</string>
     <string name="contribute_source_code">کد منبع برنامه</string>
     <string name="contribute_translation">ترجمه</string>
     <string name="copy_images">در حال پردازش تصویر %1$d از %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">سرویس شنونده اعلان</string>
     <string name="notification_channel_desc_alarms">نمایش اعلان در هنگام آلارم</string>
     <string name="notification_channel_desc_copy_images">اعلان نشان دهنده اجرای سرویس برای کپی تصاویر</string>
-    <string name="notification_channel_desc_devmsg">پیام های مربوط به برنامه</string>
     <string name="notification_channel_desc_radio">هنگام پخش رادیو وب، اعلان نمایش داده می شود</string>
     <string name="notification_channel_desc_services">اعلانی که خدمات در حال اجرا را نشان می دهد</string>
     <string name="notification_channel_name_alarms">آلارم ها</string>
     <string name="notification_channel_name_copy_images">کپی کردن تصاویر</string>
-    <string name="notification_channel_name_devmsg">پیام ها</string>
     <string name="notification_channel_name_radio">رادیو</string>
     <string name="notification_channel_name_services">خدمات</string>
     <string name="notification_importance_default">پیش فرض</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">جریان های رادیویی</string>
     <string name="radio_stream_activate_wifi">وای فای را فعال کنید</string>
     <string name="radio_stream_activate_wifi_desc">اگر روشن باشد، چند دقیقه قبل از شروع پخش جریان، WiFi فعال می شود.</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">مجوز دسترسی به شبکه محلی رد شد. هشدار به جای این ایستگاه رادیویی، صدای زنگ هشدار را پخش می‌کند.</string>
     <string name="radio_stream_failure">خرابی جریان رادیویی</string>
     <string name="radio_stream_keep_running">رادیو را روشن نگه دارید</string>
     <string name="radio_stream_keep_running_summary">پس از توقف زنگ هشدار، به پخش جریان رادیویی ادامه دهید.</string>
+    <string name="radio_stream_local_network_permission_denied">مجوز دسترسی به شبکه محلی رد شد. ایستگاه‌های رادیویی شبکه محلی شما قابل پخش نیستند.</string>
     <string name="radio_stream_manual_edit">ویرایش ایستگاه رادیویی</string>
     <string name="radio_stream_manual_input_description">نام ایستگاه</string>
     <string name="radio_stream_manual_input_hint">یک ایستگاه را به صورت دستی اضافه کنید</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">اگر روشن باشد، آلارم‌ها فقط با اتصال WiFi برقرار شده، جریان‌های رادیویی وب را پخش می‌کنند.</string>
     <string name="radio_stream_search">جستوجو</string>
     <string name="radio_stream_unreachable_url">URL قابل دسترسی نیست.</string>
-    <string name="rate">به این برنامه امتیاز دهید</string>
-    <string name="rate_summary">مایلیم بدانیم که آیا برنامه ما را دوست دارید یا خیر</string>
     <string name="recommend">پیشنهاد برنامه</string>
     <string name="recommend_app_desc">یک برنامه را انتخاب کنید تا پیشنهاد شما را به اشتراک بگذارید</string>
     <string name="recommend_app_subject">من می خواهم این برنامه ساعت شبانه را به شما توصیه کنم.</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">تنظیم مجدد</string>
     <string name="reset_theme_defaults_summary">بازنشانی سفارشی‌سازی‌های تم فعال به حالت پیش‌فرض.</string>
     <string name="reset_to_defaults">برگشت به حالت اولیه</string>
-    <string name="review_request">لطفا به این برنامه امتیاز دهید.ممنون !</string>
     <string name="rss">نشانگر RSS</string>
     <string name="rss_charset">رمزگذاری کاراکتر</string>
     <string name="rss_data_error">خطایی رخ داد. هیچ داده ای در دسترس نیست.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">مرزهای محصول</string>
     <string name="slideshow_center_inside">مرزها را اضافه کنید</string>
     <string name="slideshow_style">سبک</string>
-    <string name="smart_home">خانه هوشمند</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">میزبان</string>
-    <string name="smart_home_avm_host_summary">آدرس Fritz!Box شما، به عنوان مثال. http://fritz.box</string>
-    <string name="smart_home_avm_password">رمز عبور</string>
-    <string name="smart_home_avm_username">نام کاربری</string>
-    <string name="smart_home_permission_denied">اجازه دسترسی به شبکه محلی رد شد. نمی توان به Fritz!Box متصل شد.</string>
     <string name="snoozeAfter">به تعویق انداختن خودکار بعد از</string>
     <string name="snoozeCycles">چرخه های تعویق خودکار قبل از توقف خودکار</string>
     <string name="snoozeTime">زمان تعویق</string>

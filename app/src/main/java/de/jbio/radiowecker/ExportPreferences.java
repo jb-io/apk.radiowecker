@@ -76,7 +76,7 @@ public class ExportPreferences {
 
         backgroundExecutor.execute(() -> {
             try {
-                JSONObject rootJson = generateBackupJson(false); // false = include smart home (encrypted)
+                JSONObject rootJson = generateBackupJson();
                 OutputStream outputStream = context.getContentResolver().openOutputStream(destinationUri);
                 if (outputStream != null) {
                     outputStream.write(rootJson.toString(2).getBytes(StandardCharsets.UTF_8));
@@ -93,7 +93,7 @@ public class ExportPreferences {
     }
 
     /**
-     * Sends debug preferences and device information via email / chooser (smart home exempted).
+     * Sends debug preferences and device information via email / chooser.
      */
     public void sendViaEmail() {
         mainExecutor.execute(() -> Toast.makeText(context, R.string.export_preferences_email, Toast.LENGTH_SHORT).show());
@@ -122,7 +122,7 @@ public class ExportPreferences {
             File newFile = new File(exportPath, exportFileName);
 
             try {
-                JSONObject rootJson = generateBackupJson(true); // true = exempt smart home settings
+                JSONObject rootJson = generateBackupJson();
                 FileOutputStream outputStream = new FileOutputStream(newFile);
                 outputStream.write(rootJson.toString(2).getBytes(StandardCharsets.UTF_8));
                 outputStream.close();
@@ -150,7 +150,7 @@ public class ExportPreferences {
         sendViaEmail();
     }
 
-    private JSONObject generateBackupJson(boolean exemptSmartHome) throws JSONException {
+    private JSONObject generateBackupJson() throws JSONException {
         JSONObject root = new JSONObject();
         root.put("version", 1);
 
@@ -184,11 +184,6 @@ public class ExportPreferences {
             for (Map.Entry<String, ?> entry : allEntries.entrySet()) {
                 String key = entry.getKey();
                 if (key == null) continue;
-
-                // Exempt smart home keys for email debug export
-                if (exemptSmartHome && key.startsWith("smart_home_")) {
-                    continue;
-                }
 
                 Object value = entry.getValue();
                 if (value == null) continue;

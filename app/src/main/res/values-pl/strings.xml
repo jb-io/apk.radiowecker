@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Czy na pewno chcesz zresetować ustawienia?</string>
     <string name="confirm_reset_question_layout">Czy na pewno chcesz zresetować ten układ do ustawień domyślnych?</string>
     <string name="contribute">Przyczyń się</string>
-    <string name="contribute_beta_channel">Zostań beta testerem</string>
     <string name="contribute_source_code">Kod źródłowy</string>
     <string name="contribute_translation">Tłumaczenie</string>
     <string name="copy_images">Przetwarzanie obrazu %1$d z %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Usługa wykrywania powiadomień</string>
     <string name="notification_channel_desc_alarms">Powiadomienia pojawiają się podczas alarmu</string>
     <string name="notification_channel_desc_copy_images">Powiadomienie wskazujące na działającą usługę kopiowania obrazów</string>
-    <string name="notification_channel_desc_devmsg">Wiadomości dotyczące aplikacji</string>
     <string name="notification_channel_desc_radio">Powiadomienia pojawiają się podczas włączonego radia</string>
     <string name="notification_channel_desc_services">Powiadomienia dotyczące aktywnych usług</string>
     <string name="notification_channel_name_alarms">Alarmy</string>
     <string name="notification_channel_name_copy_images">Kopiowanie obrazów</string>
-    <string name="notification_channel_name_devmsg">Wiadomości</string>
     <string name="notification_channel_name_radio">Radio</string>
     <string name="notification_channel_name_services">Usługi</string>
     <string name="notification_importance_default">domyślny</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Radio stream</string>
     <string name="radio_stream_activate_wifi">WiFi</string>
     <string name="radio_stream_activate_wifi_desc">Jeżeli uruchomione, WiFi uruchomi się kilka minut przed rozpoczęciem nadawania</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">Odmówiono uprawnienia dostępu do sieci lokalnej. Zamiast tej stacji radiowej budzik odtworzy dźwięk alarmu.</string>
     <string name="radio_stream_failure">Błąd strumienia radia</string>
     <string name="radio_stream_keep_running">Pozostaw radio włączone</string>
     <string name="radio_stream_keep_running_summary">Kontynuuj odtwarzanie strumienia radiowego po zatrzymaniu alarmu.</string>
+    <string name="radio_stream_local_network_permission_denied">Odmówiono uprawnienia dostępu do sieci lokalnej. Nie można odtwarzać stacji radiowych z sieci lokalnej.</string>
     <string name="radio_stream_manual_edit">Edytuj stację radiową</string>
     <string name="radio_stream_manual_input_description">Nazwa stacji</string>
     <string name="radio_stream_manual_input_hint">Dodaj stację ręcznie</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Jeśli włączone, alarmy odtwarzają radio internetowe tylko jeśli jest aktywne połączenie WiFi.</string>
     <string name="radio_stream_search">Szukaj</string>
     <string name="radio_stream_unreachable_url">URL niedostępne</string>
-    <string name="rate">Oceń tę aplikację</string>
-    <string name="rate_summary">Chcielibyśmy wiedzieć, czy podoba Ci się nasza aplikacja</string>
     <string name="recommend">Zarekomenduj</string>
     <string name="recommend_app_desc">Wybierz aplikacje do udostępnienia</string>
     <string name="recommend_app_subject">Chciałem żeby zarekomendowaleś night clock app</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">resetuj</string>
     <string name="reset_theme_defaults_summary">Przywróć domyślne dostosowania aktywnego motywu.</string>
     <string name="reset_to_defaults">Przywrócenie ustawień domyślnych</string>
-    <string name="review_request">Oceń aplikacje Dziękuje !</string>
     <string name="rss">Czytnik RSS</string>
     <string name="rss_charset">kodowanie znaków</string>
     <string name="rss_data_error">Wystąpił błąd. Brak dostępnych danych.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">przytnij krawędzie</string>
     <string name="slideshow_center_inside">dodaj krawędzie</string>
     <string name="slideshow_style">Styl</string>
-    <string name="smart_home">Smart Home</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Host</string>
-    <string name="smart_home_avm_host_summary">Adres Twojego Fritz!Box, np. http://fritz.box</string>
-    <string name="smart_home_avm_password">Hasło</string>
-    <string name="smart_home_avm_username">Nazwa użytkownika</string>
-    <string name="smart_home_permission_denied">Odmowa dostępu do sieci lokalnej. Nie można połączyć się z Fritz!Box.</string>
     <string name="snoozeAfter">Auto drzemka po</string>
     <string name="snoozeCycles">Cykle automatycznego drzemania przed zatrzymaniem</string>
     <string name="snoozeTime">Czas trwania drzemki</string>

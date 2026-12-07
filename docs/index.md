@@ -38,9 +38,6 @@ Use Nightdream as a **screensaver clock** (Daydream) on Android 4.2+. It works e
 ## Alarms & Internet Radio
 Set quick alarms with a simple swipe. Listen to your favorite internet radio stations and use them as your wake-up call. The app can manage Wi-Fi to ensure uninterrupted streaming for your **clock radio**.
 
-## Smart Home Integration
-Connect your **clock app** to your AVM smart home environment (Fritz!Box) to control lights or power outlets directly from your bedside.
-
 ## Battery Status & Notifications
 Monitor your charging status and see the estimated time until fully charged directly on your **night clock**. Nightdream can also display notifications from your favorite apps (requires notification access).
 

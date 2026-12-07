@@ -160,7 +160,6 @@ public class Settings {
     public int sleepTimeInMinutesDefaultValue = 30;
     public int unlockCount = 0;
     public long lastUnlockHintShownTime = 0L;
-    public long lastReviewRequestTime = 0L;
     public long sleepTimeInMillis = 0L; // 5 min
     public long snoozeTimeInMillis = 300000; // 5 min
     public boolean snoozeUsingVolumeButtons = false;
@@ -187,7 +186,6 @@ public class Settings {
     boolean showBatteryWarning = false;
     int batteryTimeout = 5;
     SharedPreferences settings;
-    private final CryptoManager cryptoManager;
     private int background_mode = BACKGROUND_BLACK;
     private final Context mContext;
     private boolean reactivate_screen_on_noise = false;
@@ -197,35 +195,13 @@ public class Settings {
     public Settings(Context context) {
         this.mContext = context;
         settings = context.getSharedPreferences(PREFS_KEY, 0);
-        cryptoManager = new CryptoManager();
-
         reload();
     }
 
     public Settings(SharedPreferences sharedPreferences) {
         this.mContext = null;
         settings = sharedPreferences;
-        cryptoManager = new CryptoManager();
-
         reload();
-    }
-
-    public String getString(String key) {
-        String val = settings.getString(key, null);
-        if ("smart_home_avm_password".equals(key) && val != null) {
-            String decrypted = cryptoManager.decrypt(val);
-            if (decrypted != null) {
-                return decrypted;
-            }
-            // Migration: If decryption fails, it might be plaintext.
-            // Encrypt it now for next time.
-            String encrypted = cryptoManager.encrypt(val);
-            if (encrypted != null) {
-                settings.edit().putString(key, encrypted).apply();
-            }
-            return val;
-        }
-        return val;
     }
 
     private static FavoriteRadioStations getFavoriteRadioStations(SharedPreferences preferences) {
@@ -462,7 +438,6 @@ public class Settings {
         }
         unlockCount = settings.getInt("unlockCount", 0);
         lastUnlockHintShownTime = settings.getLong("lastUnlockHintShownTime", 0L);
-        lastReviewRequestTime = settings.getLong("lastReviewRequestTime", 0L);
         persistentBatteryValueWhileCharging = settings.getBoolean("persistentBatteryValueWhileCharging", true);
         screenProtection = getScreenProtection();
         final String defaultSecondaryColorString = "#C2C2C2";
@@ -1082,13 +1057,6 @@ public class Settings {
         return new SimpleTime(nextAlarmTimeMinutes).getCalendar();
     }
 
-    public void setLastReviewRequestTime(long reviewRequestTime) {
-        lastReviewRequestTime = reviewRequestTime;
-        SharedPreferences.Editor prefEditor = settings.edit();
-        prefEditor.putLong("lastReviewRequestTime", lastReviewRequestTime);
-        prefEditor.apply();
-    }
-
     public boolean shallShowUnlockHint() {
         if (unlockCount < 3) {
             return true;
@@ -1278,7 +1246,6 @@ public class Settings {
     public void clear() {
         SharedPreferences.Editor prefEditor = settings.edit();
         prefEditor.clear();
-        prefEditor.putLong("lastReviewRequestTime", lastReviewRequestTime);
         prefEditor.apply();
     }
 

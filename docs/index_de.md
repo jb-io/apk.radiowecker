@@ -38,9 +38,6 @@ Verwenden Sie Nightdream als **Screensaver (Daydream)** ab Android 4.2+. Die App
 ## Wecker & Internetradio
 Stellen Sie schnelle Alarme mit einem einfachen Wisch. Hören Sie Ihre liebsten Internet-Radiosender und lassen Sie sich von ihnen wecken. Die App kann sogar das WLAN verwalten, um unterbrechungsfreies Streaming für Ihren **Radio-Wecker** zu garantieren.
 
-## Smart Home Integration
-Verbinden Sie Ihre **Uhr App** mit Ihrer AVM Smart-Home-Umgebung (Fritz!Box), um beispielsweise Lichter oder Steckdosen direkt zu steuern.
-
 ## Akku-Status & Benachrichtigungen
 Behalten Sie den Ladestatus im Auge und sehen Sie die geschätzte Zeit bis zur vollständigen Aufladung direkt auf Ihrer **Nachtuhr**. Nightdream kann zudem Benachrichtigungen Ihrer Lieblings-Apps anzeigen (erfordert Zugriffsberechtigung).
 

@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">確定要重設所有設定？</string>
     <string name="confirm_reset_question_layout">您真的想将此布局重置为默认值吗？</string>
     <string name="contribute">協助我們</string>
-    <string name="contribute_beta_channel">获取测试版</string>
     <string name="contribute_source_code">原始碼</string>
     <string name="contribute_translation">翻譯</string>
     <string name="copy_images">正在处理图像 %1$d（共 %2$d）</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">通知监听服务</string>
     <string name="notification_channel_desc_alarms">警报期间显示通知</string>
     <string name="notification_channel_desc_copy_images">指示正在运行复制图像服务的通知</string>
-    <string name="notification_channel_desc_devmsg">与应用程序相关的消息</string>
     <string name="notification_channel_desc_radio">网络广播播放时显示通知</string>
     <string name="notification_channel_desc_services">指示正在运行的服务的通知</string>
     <string name="notification_channel_name_alarms">警报</string>
     <string name="notification_channel_name_copy_images">复制图像</string>
-    <string name="notification_channel_name_devmsg">留言</string>
     <string name="notification_channel_name_radio">收音机</string>
     <string name="notification_channel_name_services">服务</string>
     <string name="notification_importance_default">默认</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">串流廣播</string>
     <string name="radio_stream_activate_wifi">启用无线网络</string>
     <string name="radio_stream_activate_wifi_desc">如果打开，WiFi 将在流开始播放前几分钟激活。</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">本地网络访问权限被拒绝。闹钟将播放闹铃声，而不是此电台。</string>
     <string name="radio_stream_failure">串流廣播失敗</string>
     <string name="radio_stream_keep_running">保持收音机运行</string>
     <string name="radio_stream_keep_running_summary">停止闹钟后继续播放收音机流。</string>
+    <string name="radio_stream_local_network_permission_denied">本地网络访问权限被拒绝。无法播放本地网络中的电台。</string>
     <string name="radio_stream_manual_edit">编辑广播电台</string>
     <string name="radio_stream_manual_input_description">電台名稱</string>
     <string name="radio_stream_manual_input_hint">手動加入電台</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">如果打开，闹钟将仅在已建立的 WiFi 连接的情况下播放网络广播流。</string>
     <string name="radio_stream_search">搜尋</string>
     <string name="radio_stream_unreachable_url">URL不可用。</string>
-    <string name="rate">评价这个应用程序</string>
-    <string name="rate_summary">我们想知道您是否喜欢我们的应用程序</string>
     <string name="recommend">推薦給別人</string>
     <string name="recommend_app_desc">選擇應用程式以分享</string>
     <string name="recommend_app_subject">推薦這個小夜鐘給你吧。</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">將當前主題的自定義重置為預設值。</string>
     <string name="reset_to_defaults">重設成預設</string>
-    <string name="review_request">請為本應用評分，謝謝！</string>
     <string name="rss">RSS 收报机</string>
     <string name="rss_charset">字符编码</string>
     <string name="rss_data_error">发生错误。无可用数据。</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">作物边框</string>
     <string name="slideshow_center_inside">add borders</string>
     <string name="slideshow_style">Style</string>
-    <string name="smart_home">Smart Home</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Host</string>
-    <string name="smart_home_avm_host_summary">您的 Fritz!Box 的地址，例如http://fritz.box</string>
-    <string name="smart_home_avm_password">密码</string>
-    <string name="smart_home_avm_username">Username</string>
-    <string name="smart_home_permission_denied">本地网络访问权限被拒绝。无法连接到 Fritz!Box。</string>
     <string name="snoozeAfter">之后自动贪睡</string>
     <string name="snoozeCycles">Auto snooze cycles before auto stop</string>
     <string name="snoozeTime">貪睡時間</string>

@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Valóban vissza akarja állítani az összes beállítást?</string>
     <string name="confirm_reset_question_layout">Biztosan vissza szeretné állítani ezt az elrendezést az alapértelmezett értékekre?</string>
     <string name="contribute">Hozzájárulás</string>
-    <string name="contribute_beta_channel">Szerezze be a béta verziót</string>
     <string name="contribute_source_code">Forráskód</string>
     <string name="contribute_translation">Fordítás</string>
     <string name="copy_images">%2$d/%1$d kép feldolgozása</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Értesítés figyelő szolgáltatás</string>
     <string name="notification_channel_desc_alarms">Riasztás közben megjelenő értesítés</string>
     <string name="notification_channel_desc_copy_images">Értesítés, amely jelzi, hogy a képmásolási szolgáltatás fut</string>
-    <string name="notification_channel_desc_devmsg">Az alkalmazással kapcsolatos üzenetek</string>
     <string name="notification_channel_desc_radio">Értesítés jelenik meg a webrádió lejátszása közben</string>
     <string name="notification_channel_desc_services">A futó szolgáltatásokról szóló értesítés</string>
     <string name="notification_channel_name_alarms">Riasztások</string>
     <string name="notification_channel_name_copy_images">Képek másolása</string>
-    <string name="notification_channel_name_devmsg">Üzenetek</string>
     <string name="notification_channel_name_radio">Rádió</string>
     <string name="notification_channel_name_services">Szolgáltatások</string>
     <string name="notification_importance_default">alapértelmezett</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Rádióadások</string>
     <string name="radio_stream_activate_wifi">engedélyezze a WiFi-t</string>
     <string name="radio_stream_activate_wifi_desc">Ha be van kapcsolva, a WiFi néhány perccel a stream lejátszása előtt aktiválódik.</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">A helyi hálózat elérésére vonatkozó engedély megtagadva. Az ébresztő ezen rádióállomás helyett az ébresztési hangot játssza le.</string>
     <string name="radio_stream_failure">Rádiósugárzás hiba</string>
     <string name="radio_stream_keep_running">Rádió bekapcsolva tartása</string>
     <string name="radio_stream_keep_running_summary">A rádióadás lejátszásának folytatása az ébresztés leállítása után.</string>
+    <string name="radio_stream_local_network_permission_denied">A helyi hálózat elérésére vonatkozó engedély megtagadva. A helyi hálózaton lévő rádióállomások nem játszhatók le.</string>
     <string name="radio_stream_manual_edit">Rádióállomás szerkesztése</string>
     <string name="radio_stream_manual_input_description">Állomás neve</string>
     <string name="radio_stream_manual_input_hint">Rádióállomás hozzáadása manuálisan</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Ha be van kapcsolva, az ébresztések csak akkor játsszák le a webrádió folyamokat, ha létrejött a WiFi kapcsolat.</string>
     <string name="radio_stream_search">Keresés</string>
     <string name="radio_stream_unreachable_url">A weboldal nem érhető el.</string>
-    <string name="rate">Értékelje ezt az alkalmazást</string>
-    <string name="rate_summary">Szeretnénk tudni, hogy tetszik-e az alkalmazásunk</string>
     <string name="recommend">Alkalmazás ajánlása</string>
     <string name="recommend_app_desc">Válasszon ki egy alkalmazást az ajánlás megosztásához.</string>
     <string name="recommend_app_subject">Szeretném javasolni neked ezt az éjszakai órát neked.</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">Az aktív téma testreszabásainak visszaállítása alapértelmezettre.</string>
     <string name="reset_to_defaults">Visszaállítás alapértelmezettre</string>
-    <string name="review_request">Kérem értékelje ezt az alkalmazást. Köszönöm!</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">karakterkódolás</string>
     <string name="rss_data_error">Hiba történt. Nincs adat.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">termésszegélyek</string>
     <string name="slideshow_center_inside">szegélyek hozzáadása</string>
     <string name="slideshow_style">Stílus</string>
-    <string name="smart_home">Okos Otthon</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Házigazda</string>
-    <string name="smart_home_avm_host_summary">Fritz!Boxod címe, pl. http://fritz.box</string>
-    <string name="smart_home_avm_password">Jelszó</string>
-    <string name="smart_home_avm_username">Felhasználónév</string>
-    <string name="smart_home_permission_denied">A helyi hálózati hozzáférés engedélye megtagadva. Nem lehet csatlakozni a Fritz!Boxhoz.</string>
     <string name="snoozeAfter">Automatikus szundi után</string>
     <string name="snoozeCycles">Az automatikus szundi ciklus az automatikus leállítás előtt</string>
     <string name="snoozeTime">Szundi idő</string>

@@ -20,6 +20,9 @@ Modifications (2026-12-07 and later):
 - Removed the photo location display in the slideshow (reverse geocoding via
   OpenStreetMap Nominatim) and the media location permission.
 - Removed the remaining purchase management code and the commons-suncalc library.
+- Removed the AVM FRITZ!Box smart home integration. The local network permission is now
+  requested when a radio station in the local network is played.
+- Removed the review request notification and the Google Play rating links.
 - See the git history for all further changes.
 
 This program is free software: you can redistribute it and/or modify

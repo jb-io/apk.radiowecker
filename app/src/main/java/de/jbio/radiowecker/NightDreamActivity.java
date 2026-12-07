@@ -54,12 +54,11 @@ import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.fragment.app.FragmentManager;
 
-import de.jbio.radiowecker.AvmAhaApi.AvmAhaRequestTask;
-import de.jbio.radiowecker.AvmAhaApi.models.AvmAhaDevice;
 import de.jbio.radiowecker.events.AppEventBus;
 import de.jbio.radiowecker.events.OnAlarmStarted;
 import de.jbio.radiowecker.events.OnAlarmStopped;
 import de.jbio.radiowecker.events.OnLightSensorValueTimeout;
+import de.jbio.radiowecker.events.OnLocalNetworkPermissionResult;
 import de.jbio.radiowecker.events.OnNewLightSensorValue;
 import de.jbio.radiowecker.events.OnPowerConnectionChanged;
 import de.jbio.radiowecker.events.OnRadioStreamStarted;
@@ -97,7 +96,6 @@ import java.util.concurrent.Executors;
 
 public class NightDreamActivity extends AppCompatActivity
         implements View.OnTouchListener,
-        AvmAhaRequestTask.AsyncResponse,
         SleepTimerDialogFragment.SleepTimerDialogListener {
     private static final int MINIMUM_APP_RUN_TIME_MILLIS = 45000;
     private NightDreamUI nightDreamUI = null;
@@ -707,22 +705,15 @@ public class NightDreamActivity extends AppCompatActivity
         setupFlashlight();
     }
 
-    public void onBulbClick(View v) {
-        if (flash == null) return;
-
-        SmartHomeActivity.start(this);
-    }
-
-    public void onAhaConnectionError(String message) {
-    }
-    public void onAhaRequestFinished() {
-        Log.d(TAG, "onAhaRequestFinished");
-    }
-    public void onAhaDeviceListReceived(List<AvmAhaDevice> deviceList) {
-        Log.d(TAG, "onAhaDeviceListReceived");
-    }
-    public void onAhaDeviceStateChanged(AvmAhaDevice device) {
-        Log.d(TAG, "onAhaDeviceStateChanged");
+    @Override
+    public void onRequestPermissionsResult(
+            int requestCode, @NonNull String[] permissions, @NonNull int[] grantResults
+    ) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults);
+        if (requestCode == LocalNetworkPermission.REQUEST_CODE) {
+            boolean granted = LocalNetworkPermission.isGranted(grantResults);
+            AppEventBus.publish(new OnLocalNetworkPermissionResult(granted));
+        }
     }
 
     @Override

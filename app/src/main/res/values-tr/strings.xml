@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Tum ayarları sıfırlamak istediğinize emin misiniz</string>
     <string name="confirm_reset_question_layout">Gerçekten bu ayarları fabrika ayarlarına döndürmek istiyor musun?</string>
     <string name="contribute">Katıl</string>
-    <string name="contribute_beta_channel">Beta sürümlerini edinin</string>
     <string name="contribute_source_code">Kaynak kodu</string>
     <string name="contribute_translation">Çeviri</string>
     <string name="copy_images">%1$d / %2$d resim işleniyor</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Bildirim dinleyici hizmeti</string>
     <string name="notification_channel_desc_alarms">Alarmlar sırasında bildirim gösteriliyor</string>
     <string name="notification_channel_desc_copy_images">Kopya görüntüler için hizmetin çalıştığını belirten bildirim</string>
-    <string name="notification_channel_desc_devmsg">Uygulamaya ilişkin mesajlar</string>
     <string name="notification_channel_desc_radio">Web radyosu çalarken bildirim gösteriliyor</string>
     <string name="notification_channel_desc_services">Çalışan hizmetleri gösteren bildirim</string>
     <string name="notification_channel_name_alarms">Alarmlar</string>
     <string name="notification_channel_name_copy_images">Resimleri kopyala</string>
-    <string name="notification_channel_name_devmsg">Mesajlar</string>
     <string name="notification_channel_name_radio">Radyo</string>
     <string name="notification_channel_name_services">Hizmetler</string>
     <string name="notification_importance_default">varsayılan</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Radyo akışları</string>
     <string name="radio_stream_activate_wifi">WiFi\'yi etkinleştir</string>
     <string name="radio_stream_activate_wifi_desc">Açıksa WiFi, yayın oynatılmaya başlamadan birkaç dakika önce etkinleştirilecektir.</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">Yerel ağ erişim izni reddedildi. Alarm, bu radyo istasyonu yerine alarm sesini çalacak.</string>
     <string name="radio_stream_failure">Radyo akış hatası</string>
     <string name="radio_stream_keep_running">Radyoyu açık tut</string>
     <string name="radio_stream_keep_running_summary">Alarm durdurulduktan sonra radyo akışını çalmaya devam et.</string>
+    <string name="radio_stream_local_network_permission_denied">Yerel ağ erişim izni reddedildi. Yerel ağınızdaki radyo istasyonları çalınamaz.</string>
     <string name="radio_stream_manual_edit">Radyo istasyonunu düzenle</string>
     <string name="radio_stream_manual_input_description">Kanal adı</string>
     <string name="radio_stream_manual_input_hint">Kanalı elle ekleyin</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Açıksa, alarmlar web radyo yayınlarını yalnızca kurulu bir Wi-Fi bağlantısıyla oynatacaktır.</string>
     <string name="radio_stream_search">Ara</string>
     <string name="radio_stream_unreachable_url">Adrese ulaşılamıyor</string>
-    <string name="rate">Bu uygulamaya puan verin</string>
-    <string name="rate_summary">Uygulamamızı beğenip beğenmediğinizi bilmek istiyoruz</string>
     <string name="recommend">Arkadaşına öner</string>
     <string name="recommend_app_desc">Önerileriniz için bir uygulama seçin</string>
     <string name="recommend_app_subject">Bu \"gece saati\" uygulamasını sana önermek istiyorum</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">sıfırlama</string>
     <string name="reset_theme_defaults_summary">Etkin tema için özelleştirmeleri varsayılana sıfırla.</string>
     <string name="reset_to_defaults">Varsayılanlara sıfırla</string>
-    <string name="review_request">Uygulamaya oy verin. Teşekkürler !</string>
     <string name="rss">RSS şeridi</string>
     <string name="rss_charset">karakter kodlaması</string>
     <string name="rss_data_error">Bir hata oluştu. Veri yok.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">mahsul sınırları</string>
     <string name="slideshow_center_inside">kenarlık ekle</string>
     <string name="slideshow_style">Stil</string>
-    <string name="smart_home">Akıllı Ev</string>
-    <string name="smart_home_avm">AVM Fritz!Kutusu</string>
-    <string name="smart_home_avm_host">Ev sahibi</string>
-    <string name="smart_home_avm_host_summary">Fritz!Box\'ınızın adresi, ör. http://fritz.box</string>
-    <string name="smart_home_avm_password">Şifre</string>
-    <string name="smart_home_avm_username">Kullanıcı adı</string>
-    <string name="smart_home_permission_denied">Yerel ağ erişimi izni reddedildi. Fritz!Box\'a bağlanılamıyor.</string>
     <string name="snoozeAfter">Şu süreden sonra otomatik erteleme</string>
     <string name="snoozeCycles">Otomatik durdurmadan önce otomatik erteleme döngüleri</string>
     <string name="snoozeTime">Erteleme süresi</string>

@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Θέλετε πραγματικά να επαναφέρετε όλες τις ρυθμίσεις </string>
     <string name="confirm_reset_question_layout">Do you really want to reset this layout to defaults ?</string>
     <string name="contribute">Συμβάλε και εσύ</string>
-    <string name="contribute_beta_channel">Get beta versions</string>
     <string name="contribute_source_code">Κύριος κώδικας</string>
     <string name="contribute_translation">Μετάφραση </string>
     <string name="copy_images">Processing image %1$d of %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Notification listener service</string>
     <string name="notification_channel_desc_alarms">Notification showing up during alarms</string>
     <string name="notification_channel_desc_copy_images">Notification indicating running service for copy images</string>
-    <string name="notification_channel_desc_devmsg">Messages concerning the app</string>
     <string name="notification_channel_desc_radio">Notification showing up while web radio is playing</string>
     <string name="notification_channel_desc_services">Notification indicating running services</string>
     <string name="notification_channel_name_alarms">Alarms</string>
     <string name="notification_channel_name_copy_images">Copy images</string>
-    <string name="notification_channel_name_devmsg">Messages</string>
     <string name="notification_channel_name_radio">Radio</string>
     <string name="notification_channel_name_services">Services</string>
     <string name="notification_importance_default">default</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Ροές</string>
     <string name="radio_stream_activate_wifi">enable WiFi</string>
     <string name="radio_stream_activate_wifi_desc">If on, WiFi will be activated a few minutes before the stream starts to play.</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">Η άδεια πρόσβασης στο τοπικό δίκτυο απορρίφθηκε. Το ξυπνητήρι θα παίξει τον ήχο αφύπνισης αντί για αυτόν τον ραδιοφωνικό σταθμό.</string>
     <string name="radio_stream_failure">Σφάλμα ροής</string>
     <string name="radio_stream_keep_running">Διατήρηση λειτουργίας ραδιοφώνου</string>
     <string name="radio_stream_keep_running_summary">Συνέχιση αναπαραγωγής της ροής ραδιοφώνου μετά τη διακοπή της ειδοποίησης.</string>
+    <string name="radio_stream_local_network_permission_denied">Η άδεια πρόσβασης στο τοπικό δίκτυο απορρίφθηκε. Οι ραδιοφωνικοί σταθμοί του τοπικού σας δικτύου δεν μπορούν να αναπαραχθούν.</string>
     <string name="radio_stream_manual_edit">Edit radio station</string>
     <string name="radio_stream_manual_input_description">Όνομα σταθμού</string>
     <string name="radio_stream_manual_input_hint">Πρόσθεση σταθμού χειροκίνητα</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">If on, alarms will play web radio streams only with an established WiFi connection.</string>
     <string name="radio_stream_search">Αναζήτηση</string>
     <string name="radio_stream_unreachable_url">Το URL δεν είναι σωστό</string>
-    <string name="rate">Rate this app</string>
-    <string name="rate_summary">We would like to know if you like our app</string>
     <string name="recommend">Συνιστώμενη εφαρμογή</string>
     <string name="recommend_app_desc">Επιλογη εφαρμογής για κοινοποίηση</string>
     <string name="recommend_app_subject">Θα ήθελα να σου προτείνω αυτη την εφαρμογή, νυχτερινό ρολόι</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">Επαναφορά προσαρμογών για το ενεργό θέμα στις προεπιλογές.</string>
     <string name="reset_to_defaults">Επαναφορά στις αρχικές ρυθμίσεις</string>
-    <string name="review_request">Παρακαλούμε αξιολογήστε μας </string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">crop borders</string>
     <string name="slideshow_center_inside">add borders</string>
     <string name="slideshow_style">Style</string>
-    <string name="smart_home">Smart Home</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Host</string>
-    <string name="smart_home_avm_host_summary">Address of your Fritz!Box, e.g. http://fritz.box</string>
-    <string name="smart_home_avm_password">Password</string>
-    <string name="smart_home_avm_username">Username</string>
-    <string name="smart_home_permission_denied">Permission for local network access denied. Cannot connect to Fritz!Box.</string>
     <string name="snoozeAfter">Auto snooze after</string>
     <string name="snoozeCycles">Auto snooze cycles before auto stop</string>
     <string name="snoozeTime">Ώρα αναβολής</string>

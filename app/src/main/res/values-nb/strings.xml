@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Tilbakestill alle innstillinger?</string>
     <string name="confirm_reset_question_layout">Vil du tilbakestille layouten til standardinnstillinger</string>
     <string name="contribute">Bidra</string>
-    <string name="contribute_beta_channel">Motta beta-versjoner</string>
     <string name="contribute_source_code">Kildekode</string>
     <string name="contribute_translation">Oversettelse</string>
     <string name="copy_images">Processing image %1$d of %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Meldingsservice</string>
     <string name="notification_channel_desc_alarms">Vis meldinger under alarmer</string>
     <string name="notification_channel_desc_copy_images">Notification indicating running service for copy images</string>
-    <string name="notification_channel_desc_devmsg">Meldinger angående programmet</string>
     <string name="notification_channel_desc_radio">Meldinger når web-radio kjører</string>
     <string name="notification_channel_desc_services">Meldinger angående tjenester</string>
     <string name="notification_channel_name_alarms">Alarmer</string>
     <string name="notification_channel_name_copy_images">Copy images</string>
-    <string name="notification_channel_name_devmsg">Beskjeder</string>
     <string name="notification_channel_name_radio">Radio</string>
     <string name="notification_channel_name_services">Tjenester</string>
     <string name="notification_importance_default">standard</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Radiostrømmer</string>
     <string name="radio_stream_activate_wifi">Aktiver WiFi</string>
     <string name="radio_stream_activate_wifi_desc">Hvis på, WiFi vil bli aktivert et par minutter før strømmingen starter.</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">Tillatelse til tilgang til lokalt nettverk ble avslått. Alarmen spiller alarmtonen i stedet for denne radiostasjonen.</string>
     <string name="radio_stream_failure">Ugyldig radiostrøm</string>
     <string name="radio_stream_keep_running">Hold radioen i gang</string>
     <string name="radio_stream_keep_running_summary">Fortsett å spille radiostrømmen efter at alarmen er stoppet.</string>
+    <string name="radio_stream_local_network_permission_denied">Tillatelse til tilgang til lokalt nettverk ble avslått. Radiostasjoner i ditt lokale nettverk kan ikke spilles av.</string>
     <string name="radio_stream_manual_edit">Rediger radiostasjon</string>
     <string name="radio_stream_manual_input_description">Navn</string>
     <string name="radio_stream_manual_input_hint">Legg til stasjon manuelt</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Hvis på, alarmer vil avspille radiostrømminger via WiFi</string>
     <string name="radio_stream_search">Søk</string>
     <string name="radio_stream_unreachable_url">URL ble ikke funnet</string>
-    <string name="rate">Rate this app</string>
-    <string name="rate_summary">We would like to know if you like our app</string>
     <string name="recommend">Anbefal appen</string>
     <string name="recommend_app_desc">Velg dn app for å dele din anbefaling for</string>
     <string name="recommend_app_subject">Jeg vil anbefale NightClock</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">Tilbakestill tilpasninger for det aktive temaet til standard.</string>
     <string name="reset_to_defaults">Tilbakestill til standard</string>
-    <string name="review_request">Venligst ratifiser klokken</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">crop borders</string>
     <string name="slideshow_center_inside">add borders</string>
     <string name="slideshow_style">Style</string>
-    <string name="smart_home">Smart Home</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Host</string>
-    <string name="smart_home_avm_host_summary">Address of your Fritz!Box, e.g. http://fritz.box</string>
-    <string name="smart_home_avm_password">Password</string>
-    <string name="smart_home_avm_username">Username</string>
-    <string name="smart_home_permission_denied">Permission for local network access denied. Cannot connect to Fritz!Box.</string>
     <string name="snoozeAfter">Auto snooze after</string>
     <string name="snoozeCycles">Auto snooze cycles before auto stop</string>
     <string name="snoozeTime">Snoozetid</string>

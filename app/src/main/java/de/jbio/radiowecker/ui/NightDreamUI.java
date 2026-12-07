@@ -21,9 +21,6 @@ package de.jbio.radiowecker.ui;
 import android.Manifest;
 import android.annotation.SuppressLint;
 import android.app.Activity;
-import android.app.Notification;
-import android.app.NotificationManager;
-import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
@@ -72,7 +69,6 @@ import android.widget.RelativeLayout;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.app.NotificationCompat;
 import androidx.core.content.ContextCompat;
 
 import de.jbio.radiowecker.Config;
@@ -105,7 +101,6 @@ import com.google.android.flexbox.FlexboxLayout;
 
 import java.io.File;
 import java.util.ArrayList;
-import java.util.Calendar;
 import java.util.Random;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -568,7 +563,6 @@ public class NightDreamUI {
 
         AudioManage = new MAudioManager(context);
 
-        checkForReviewRequest();
         clockLayoutContainer.setClockLayout(clockLayout);
     }
 
@@ -1951,58 +1945,6 @@ public class NightDreamUI {
         dimScreen(0, last_ambient, settings.getBrightnessOffset());
         return true;
     }
-
-    private void checkForReviewRequest() {
-        // ask only once
-        if (settings.lastReviewRequestTime != 0L) return;
-
-        long firstInstallTime = Utility.getFirstInstallTime(mContext);
-        Log.i(TAG, "First install time: " + firstInstallTime);
-        Calendar install_time = Calendar.getInstance();
-        install_time.setTimeInMillis(firstInstallTime);
-
-        Calendar twenty_days_ago = Calendar.getInstance();
-        int hour = twenty_days_ago.get(Calendar.HOUR_OF_DAY);
-        twenty_days_ago.add(Calendar.DATE, -20);
-
-        if (install_time.before(twenty_days_ago) && hour >= 18) {
-            sendReviewRequest();
-            settings.setLastReviewRequestTime(Calendar.getInstance().getTimeInMillis());
-        }
-    }
-
-    private void sendReviewRequest() {
-        if (!settings.hasPermission(Manifest.permission.POST_NOTIFICATIONS)) {
-            return;
-        }
-        final Uri uri = Uri.parse("market://details?id=" + mContext.getPackageName());
-        final Intent intent = new Intent(Intent.ACTION_VIEW, uri);
-        if (!mContext.getPackageManager().queryIntentActivities(intent, 0).isEmpty()) {
-            PendingIntent pIntent = Utility.getImmutableActivity(mContext, 0, intent);
-
-            // build notification
-            NotificationCompat.Builder note =
-                    Utility.buildNotification(mContext, Config.NOTIFICATION_CHANNEL_ID_DEVMSG)
-                            .setContentTitle(mContext.getString(R.string.app_name))
-                            .setContentText(mContext.getString(R.string.review_request))
-                            .setSmallIcon(R.drawable.ic_clock)
-                            .setContentIntent(pIntent)
-                            .setAutoCancel(true)
-                            .setDefaults(0);
-
-            Notification n = note.build();
-
-            NotificationManager notificationManager =
-                    (NotificationManager) mContext.getSystemService(Context.NOTIFICATION_SERVICE);
-
-            notificationManager.notify(0, n);
-
-        }
-        /* else handle your error case: the device has no way to handle market URLs */
-
-    }
-
-
 
     public void onEvent(OnNewLightSensorValue event) {
         Log.i(TAG, "onEvent(OnNewLightSensorValue) = " + event.value);

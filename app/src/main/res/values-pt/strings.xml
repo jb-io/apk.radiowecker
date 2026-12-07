@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Quer mesmo redefinir todas as configurações?</string>
     <string name="confirm_reset_question_layout">Quer mesmo redefinir esta configuração de aspeto para o pré-definido?</string>
     <string name="contribute">Contribua</string>
-    <string name="contribute_beta_channel">Ter versões beta</string>
     <string name="contribute_source_code">Código fonte</string>
     <string name="contribute_translation">Tradução</string>
     <string name="copy_images">Processing image %1$d of %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Serviço de escuta de notificações</string>
     <string name="notification_channel_desc_alarms">Notificações aparecerem durante os alarmes</string>
     <string name="notification_channel_desc_copy_images">Notification indicating running service for copy images</string>
-    <string name="notification_channel_desc_devmsg">Mensagens sobre a aplicação</string>
     <string name="notification_channel_desc_radio">Notificações a aprecer emquanto o rádio da internet está a tocar</string>
     <string name="notification_channel_desc_services">Notificações indicando os serviços ativos</string>
     <string name="notification_channel_name_alarms">Alarmes</string>
     <string name="notification_channel_name_copy_images">Copy images</string>
-    <string name="notification_channel_name_devmsg">Mensagens</string>
     <string name="notification_channel_name_radio">Rádio</string>
     <string name="notification_channel_name_services">Serviços</string>
     <string name="notification_importance_default">Pré-definido</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Rádios</string>
     <string name="radio_stream_activate_wifi">Ligar WIFI</string>
     <string name="radio_stream_activate_wifi_desc">Se ativado, o WIFI será ativado alguns minutos antes da transmição começar a tocar</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">Permissão de acesso à rede local negada. O alarme tocará o som de alarme em vez desta estação de rádio.</string>
     <string name="radio_stream_failure">Falha na reprodução de rádio</string>
     <string name="radio_stream_keep_running">Manter rádio ligada</string>
     <string name="radio_stream_keep_running_summary">Continuar a reproduzir a transmissão de rádio após o alarme ter sido interrompido.</string>
+    <string name="radio_stream_local_network_permission_denied">Permissão de acesso à rede local negada. Não é possível reproduzir estações de rádio da sua rede local.</string>
     <string name="radio_stream_manual_edit">Editar estação de rádio</string>
     <string name="radio_stream_manual_input_description">Nome da estação</string>
     <string name="radio_stream_manual_input_hint">Adicionar uma estação manualmente</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Se ativado, oa alarmes vão tocar rádio web apenas se ouver uma conexão WIFI establecida.</string>
     <string name="radio_stream_search">Busca</string>
     <string name="radio_stream_unreachable_url">O URL não está acessível.</string>
-    <string name="rate">Avalie este aplicativo</string>
-    <string name="rate_summary">Gostaríamos de saber se você gosta de nosso aplicativo</string>
     <string name="recommend">Recomende este aplicativo</string>
     <string name="recommend_app_desc">Escolha um aplicativo para partilhar sua recomendação.</string>
     <string name="recommend_app_subject">Eu gostaria de recomendar o Relógio Noturno para você.</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">reset</string>
     <string name="reset_theme_defaults_summary">Redefinir as personalizações do tema ativo para o padrão.</string>
     <string name="reset_to_defaults">Redefinir para valores padrão</string>
-    <string name="review_request">Por favor dê nota a esta aplicação. Obrigado!</string>
     <string name="rss">RSS ticker</string>
     <string name="rss_charset">character encoding</string>
     <string name="rss_data_error">An error occurred. No data available.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">fronteiras</string>
     <string name="slideshow_center_inside">Adicionar fronteiras</string>
     <string name="slideshow_style">Estilo</string>
-    <string name="smart_home">Smart Home</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Host</string>
-    <string name="smart_home_avm_host_summary">Address of your Fritz!Box, e.g. http://fritz.box</string>
-    <string name="smart_home_avm_password">Password</string>
-    <string name="smart_home_avm_username">Username</string>
-    <string name="smart_home_permission_denied">Permission for local network access denied. Cannot connect to Fritz!Box.</string>
     <string name="snoozeAfter">Suspender automaticamente após</string>
     <string name="snoozeCycles">Ciclos de snooze automático antes de parar</string>
     <string name="snoozeTime">Tempo de snooze</string>

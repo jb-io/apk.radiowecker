@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Вы уверены в сбросе всех настроек?</string>
     <string name="confirm_reset_question_layout">Вы действительно хотите сбросить этот шаблон до значений по умолчанию?</string>
     <string name="contribute">Внести свой вклад в проект</string>
-    <string name="contribute_beta_channel">Получить beta версию</string>
     <string name="contribute_source_code">Исходный код проекта</string>
     <string name="contribute_translation">Перевод</string>
     <string name="copy_images">Обработка изображения %1$d из %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Служба прослушивания уведомлений</string>
     <string name="notification_channel_desc_alarms">Уведомление показывать во время активного будильника</string>
     <string name="notification_channel_desc_copy_images">Уведомление, указывающее на работающую службу копирования изображений</string>
-    <string name="notification_channel_desc_devmsg">Сообщения, касающиеся приложения</string>
     <string name="notification_channel_desc_radio">Уведомление о работающем интернет радио</string>
     <string name="notification_channel_desc_services">Уведомление запущенных сервисов</string>
     <string name="notification_channel_name_alarms">Будильники</string>
     <string name="notification_channel_name_copy_images">Копирование изображений</string>
-    <string name="notification_channel_name_devmsg">Сообщения</string>
     <string name="notification_channel_name_radio">Радио</string>
     <string name="notification_channel_name_services">Службы</string>
     <string name="notification_importance_default">по умолчанию</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Потоковое радио</string>
     <string name="radio_stream_activate_wifi">WiFi</string>
     <string name="radio_stream_activate_wifi_desc">Когда Включено, будет активирован Вай-фай за несколько минут до начала проигрывания интернет радио</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">Доступ к локальной сети запрещён. Вместо этой радиостанции будильник воспроизведёт сигнал будильника.</string>
     <string name="radio_stream_failure">Поток неожиданно остановлен</string>
     <string name="radio_stream_keep_running">Не выключать радио</string>
     <string name="radio_stream_keep_running_summary">Продолжить воспроизведение радиопотока после выключения будильника.</string>
+    <string name="radio_stream_local_network_permission_denied">Доступ к локальной сети запрещён. Радиостанции из вашей локальной сети не могут быть воспроизведены.</string>
     <string name="radio_stream_manual_edit">Изменить радио-станцию</string>
     <string name="radio_stream_manual_input_description">Название станции</string>
     <string name="radio_stream_manual_input_hint">Добавить станцию вручную</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Если включено, будильники будут воспроизводить веб-радиопотоки только при установленном соединении WiFi.</string>
     <string name="radio_stream_search">Поиск</string>
     <string name="radio_stream_unreachable_url">URL недоступен</string>
-    <string name="rate">Оценить это приложение</string>
-    <string name="rate_summary">Мы хотели бы знать, нравится ли вам наше приложение</string>
     <string name="recommend">Рекомендовать приложение</string>
     <string name="recommend_app_desc">Выберите приложение чтобы поделиться рекомендациями</string>
     <string name="recommend_app_subject">Я хочу порекомендовать Вам это приложение-часы</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">сброс</string>
     <string name="reset_theme_defaults_summary">Сбросить настройки активной темы по умолчанию.</string>
     <string name="reset_to_defaults">Сброс настроек</string>
-    <string name="review_request">Пожалуйста, оцените это приложение. Спасибо!</string>
     <string name="rss">RSS лента</string>
     <string name="rss_charset">кодировка символов</string>
     <string name="rss_data_error">Произошла ошибка. Данные недоступны.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">Обрезать границы</string>
     <string name="slideshow_center_inside">Добавить границы</string>
     <string name="slideshow_style">Стиль</string>
-    <string name="smart_home">Умный дом</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Хост</string>
-    <string name="smart_home_avm_host_summary">Адрес вашего Fritz!Box, например http://fritz.box</string>
-    <string name="smart_home_avm_password">Пароль</string>
-    <string name="smart_home_avm_username">Имя пользователя</string>
-    <string name="smart_home_permission_denied">Доступ к локальной сети отклонен. Не удается подключиться к Fritz!Box.</string>
     <string name="snoozeAfter">Автоматическая отсрочка после</string>
     <string name="snoozeCycles">Циклы автоповтора до автостопа</string>
     <string name="snoozeTime">Время повтора</string>

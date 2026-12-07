@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Weet je zeker dat je alle instellingen wilt terugzetten?</string>
     <string name="confirm_reset_question_layout">Weet je zeker dat je de standaardwaarden van de indeling wilt herstellen?</string>
     <string name="contribute">Bijdragen</string>
-    <string name="contribute_beta_channel">Verkrijg betaversie</string>
     <string name="contribute_source_code">Broncode</string>
     <string name="contribute_translation">Vertaling</string>
     <string name="copy_images">Verwerken van afbeelding %1$d van %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Notificatie luisterdienst</string>
     <string name="notification_channel_desc_alarms">Notificatie weergave tijdens alarm</string>
     <string name="notification_channel_desc_copy_images">Melding die aangeeft dat de service voor het kopiëren van afbeeldingen actief is</string>
-    <string name="notification_channel_desc_devmsg">Berichten over deze app</string>
     <string name="notification_channel_desc_radio">Notificatie weergave tijdens afspelen van web radio</string>
     <string name="notification_channel_desc_services">Notificatie weergave voor lopende diensten</string>
     <string name="notification_channel_name_alarms">Alarmen</string>
     <string name="notification_channel_name_copy_images">Afbeeldingen kopiëren</string>
-    <string name="notification_channel_name_devmsg">Berichten</string>
     <string name="notification_channel_name_radio">Radio</string>
     <string name="notification_channel_name_services">Diensten</string>
     <string name="notification_importance_default">standaard</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Radiostreams</string>
     <string name="radio_stream_activate_wifi">Wi-Fi</string>
     <string name="radio_stream_activate_wifi_desc">Indien aan: Wi-Fi wordt enkele minuten voor het starten van de radiostream ingeschakeld.</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">Toestemming voor toegang tot het lokale netwerk geweigerd. Het alarm speelt de alarmtoon af in plaats van deze radiozender.</string>
     <string name="radio_stream_failure">Probleem met de radiostream</string>
     <string name="radio_stream_keep_running">Radio aan laten staan</string>
     <string name="radio_stream_keep_running_summary">Ga door met het afspelen van de radiostream nadat het alarm is gestopt.</string>
+    <string name="radio_stream_local_network_permission_denied">Toestemming voor toegang tot het lokale netwerk geweigerd. Radiozenders in je lokale netwerk kunnen niet worden afgespeeld.</string>
     <string name="radio_stream_manual_edit">Bewerk radiostation</string>
     <string name="radio_stream_manual_input_description">Stationsnaam</string>
     <string name="radio_stream_manual_input_hint">Handmatig een station toevoegen</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Indien aan: alarm zal streams van internetradio\'s alleen afspelen als er Wi-Fi-verbinding is</string>
     <string name="radio_stream_search">Zoeken</string>
     <string name="radio_stream_unreachable_url">De URL is niet bereikbaar.</string>
-    <string name="rate">Beoordeel deze app</string>
-    <string name="rate_summary">We willen graag weten of je onze app leuk vindt</string>
     <string name="recommend">App aanbevelen</string>
     <string name="recommend_app_desc">Kies een app om je aanbeveling mee te delen.</string>
     <string name="recommend_app_subject">Ik wil je deze nachtklok-app aanbevelen.</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">resetten</string>
     <string name="reset_theme_defaults_summary">Aanpassungen voor het actieve thema herstellen naar standaard.</string>
     <string name="reset_to_defaults">Standaardwaarden herstellen</string>
-    <string name="review_request">Beoordeel deze applicatie. Bedankt!</string>
     <string name="rss">RSS-ticker</string>
     <string name="rss_charset">tekstcodering</string>
     <string name="rss_data_error">Er is een fout opgetreden. Geen gegevens beschikbaar.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">snij randen bij</string>
     <string name="slideshow_center_inside">voeg rand toe</string>
     <string name="slideshow_style">Stijl</string>
-    <string name="smart_home">Smart Home</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Host</string>
-    <string name="smart_home_avm_host_summary">Adres van uw Fritz!Box, bijv. http://fritz.box</string>
-    <string name="smart_home_avm_password">Wachtwoord</string>
-    <string name="smart_home_avm_username">Gebruikersnaam</string>
-    <string name="smart_home_permission_denied">Toestemming voor lokale netwerktoegang geweigerd. Kan geen verbinding maken met Fritz!Box.</string>
     <string name="snoozeAfter">Auto snooze na</string>
     <string name="snoozeCycles">snoozeCycles</string>
     <string name="snoozeTime">Sluimertijd</string>

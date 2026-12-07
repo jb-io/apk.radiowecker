@@ -32,7 +32,6 @@ public class Config {
     public final static String NOTIFICATION_CHANNEL_ID_ALARMS = "de.jbio.radiowecker.notification_channel_alarms";
     public final static String NOTIFICATION_CHANNEL_ID_RADIO = "de.jbio.radiowecker.notification_channel_radio";
     public final static String NOTIFICATION_CHANNEL_ID_SERVICES = "de.jbio.radiowecker.notification_channel_services";
-    public final static String NOTIFICATION_CHANNEL_ID_DEVMSG = "de.jbio.radiowecker.notification_channel_devmsg";
 
     public final static int JOB_ID_ALARM_NOTIFICATION = 2000;
 

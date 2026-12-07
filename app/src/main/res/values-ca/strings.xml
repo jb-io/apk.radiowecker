@@ -129,7 +129,6 @@ OR
     <string name="confirm_reset_question">Realment voleu restablir tota la configuració?</string>
     <string name="confirm_reset_question_layout">Realment voleu restablir aquest disseny als valors predeterminats?</string>
     <string name="contribute">Contribuir</string>
-    <string name="contribute_beta_channel">Obteniu versions beta</string>
     <string name="contribute_source_code">Codi font</string>
     <string name="contribute_translation">Traducció</string>
     <string name="copy_images">S\'està processant la imatge %1$d de %2$d</string>
@@ -211,12 +210,10 @@ OR
     <string name="notificationListenerService">Servei d\'escolta de notificacions</string>
     <string name="notification_channel_desc_alarms">Notificació que apareix durant les alarmes</string>
     <string name="notification_channel_desc_copy_images">Notificació que indica el servei en funcionament per a còpia d\'imatges</string>
-    <string name="notification_channel_desc_devmsg">Missatges relatius a l\'aplicació</string>
     <string name="notification_channel_desc_radio">La notificació apareix mentre s\'està reproduint la ràdio web</string>
     <string name="notification_channel_desc_services">Notificació que indica serveis en funcionament</string>
     <string name="notification_channel_name_alarms">Alarmes</string>
     <string name="notification_channel_name_copy_images">Copia imatges</string>
-    <string name="notification_channel_name_devmsg">Missatges</string>
     <string name="notification_channel_name_radio">Ràdio</string>
     <string name="notification_channel_name_services">Serveis</string>
     <string name="notification_importance_default">per defecte</string>
@@ -289,9 +286,11 @@ OR
     <string name="radio_stream">Transmissions de ràdio</string>
     <string name="radio_stream_activate_wifi">habilitar el WiFi</string>
     <string name="radio_stream_activate_wifi_desc">Si està activat, el WiFi s\'activarà uns minuts abans que es comenci a reproduir la reproducció.</string>
+    <string name="radio_stream_alarm_local_network_permission_denied">S\'ha denegat el permís d\'accés a la xarxa local. L\'alarma sonarà amb el to d\'alarma en lloc d\'aquesta emissora.</string>
     <string name="radio_stream_failure">Error en el flux de ràdio</string>
     <string name="radio_stream_keep_running">Mantenir la ràdio en funcionament</string>
     <string name="radio_stream_keep_running_summary">Continuar reproduint el flux de ràdio després d\'aturar l\'alarma.</string>
+    <string name="radio_stream_local_network_permission_denied">S\'ha denegat el permís d\'accés a la xarxa local. No es poden reproduir emissores de ràdio de la teva xarxa local.</string>
     <string name="radio_stream_manual_edit">Edita l\'emissora de ràdio</string>
     <string name="radio_stream_manual_input_description">Nom de l\'estació</string>
     <string name="radio_stream_manual_input_hint">Afegiu una estació manualment</string>
@@ -305,8 +304,6 @@ OR
     <string name="radio_stream_require_wifi_desc">Si està activada, les alarmes només reproduiran emissions de ràdio web amb una connexió WiFi establerta.</string>
     <string name="radio_stream_search">Cerca</string>
     <string name="radio_stream_unreachable_url">No es pot accedir a l\'URL.</string>
-    <string name="rate">Valora aquesta aplicació</string>
-    <string name="rate_summary">Ens agradaria saber si us agrada la nostra aplicació</string>
     <string name="recommend">Recomana l\'aplicació</string>
     <string name="recommend_app_desc">Tria una aplicació per compartir la teva recomanació.</string>
     <string name="recommend_app_subject">M\'agradaria recomanar-vos aquesta aplicació de rellotge nocturn.</string>
@@ -318,7 +315,6 @@ OR
     <string name="reset">restablir</string>
     <string name="reset_theme_defaults_summary">Restableix les personalitzacions del tema actiu per defecte.</string>
     <string name="reset_to_defaults">Restableix els valors predeterminats</string>
-    <string name="review_request">Valoreu aquesta aplicació. Gràcies!</string>
     <string name="rss">Ticker RSS</string>
     <string name="rss_charset">codificació de caràcters</string>
     <string name="rss_data_error">S\'ha produït un error. No hi ha dades disponibles.</string>
@@ -371,13 +367,6 @@ OR
     <string name="slideshow_center_crop">vores de cultiu</string>
     <string name="slideshow_center_inside">afegir vores</string>
     <string name="slideshow_style">Estil</string>
-    <string name="smart_home">Casa intel·ligent</string>
-    <string name="smart_home_avm">AVM Fritz!Box</string>
-    <string name="smart_home_avm_host">Amfitrió</string>
-    <string name="smart_home_avm_host_summary">Adreça de la teva Fritz!Box, p. http://fritz.box</string>
-    <string name="smart_home_avm_password">Contrasenya</string>
-    <string name="smart_home_avm_username">Nom d\'usuari</string>
-    <string name="smart_home_permission_denied">S\'ha denegat el permís per a l\'accés a la xarxa local. No es pot connectar a Fritz!Box.</string>
     <string name="snoozeAfter">Posposa automàticament després</string>
     <string name="snoozeCycles">Els cicles de repetició automàtica abans de l\'aturada automàtica</string>
     <string name="snoozeTime">Posposa el temps</string>

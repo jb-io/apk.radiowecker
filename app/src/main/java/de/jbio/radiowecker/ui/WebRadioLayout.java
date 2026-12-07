@@ -18,6 +18,7 @@
 
 package de.jbio.radiowecker.ui;
 
+import android.app.Activity;
 import android.content.Context;
 import android.database.ContentObserver;
 import android.graphics.Color;
@@ -44,10 +45,12 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.FragmentManager;
 
+import de.jbio.radiowecker.LocalNetworkPermission;
 import de.jbio.radiowecker.R;
 import de.jbio.radiowecker.Settings;
 import de.jbio.radiowecker.Utility;
 import de.jbio.radiowecker.events.AppEventBus;
+import de.jbio.radiowecker.events.OnLocalNetworkPermissionResult;
 import de.jbio.radiowecker.events.OnRadioStreamMetadataUpdated;
 import de.jbio.radiowecker.events.OnRadioStreamReadyForPlayback;
 import de.jbio.radiowecker.events.OnRadioStreamStarted;
@@ -81,6 +84,8 @@ public class WebRadioLayout extends RelativeLayout {
             setShowConnectingHint(false);
             metaTitle = ((OnRadioStreamMetadataUpdated) event).title;
             showMetaTitle(metaTitle);
+        } else if (event instanceof OnLocalNetworkPermissionResult) {
+            onLocalNetworkPermissionResult(((OnLocalNetworkPermissionResult) event).granted);
         } else if (event instanceof OnRadioStreamStopped) {
             Log.d(TAG, "AppEventBus - OnRadioStreamStopped");
             metaTitle = null;
@@ -97,6 +102,7 @@ public class WebRadioLayout extends RelativeLayout {
     private int textColor = -1;
     private int maxNumButtons = 0;
     private Integer activeStationIndex;
+    private Integer pendingLocalStationIndex = null;
     private final OnClickListener buttonOnClickListener = new OnClickListener() {
         @Override
         public void onClick(final View v) {
@@ -361,7 +367,39 @@ public class WebRadioLayout extends RelativeLayout {
         updateButtonState();
     }
 
+    private boolean requestLocalNetworkPermissionIfNeeded(int stationIndex) {
+        RadioStation station = stations != null ? stations.get(stationIndex) : null;
+        if (station == null) return false;
+        if (!LocalNetworkPermission.isRequiredFor(context, station.stream)) return false;
+        if (!(getContext() instanceof Activity)) return false;
+        pendingLocalStationIndex = stationIndex;
+        LocalNetworkPermission.request((Activity) getContext());
+        return true;
+    }
+
+    private void onLocalNetworkPermissionResult(boolean granted) {
+        if (pendingLocalStationIndex == null) return;
+        int stationIndex = pendingLocalStationIndex;
+        pendingLocalStationIndex = null;
+        if (!granted) {
+            Toast.makeText(
+                    context,
+                    R.string.radio_stream_local_network_permission_denied,
+                    Toast.LENGTH_LONG
+            ).show();
+        }
+        // Try anyway on denial: the host check is heuristic, real failures are reported
+        // by RadioStreamService.
+        startRadioStream(stationIndex);
+        hideSystemUI();
+    }
+
     private void toggleRadioStreamState(final int radioStationIndex) {
+        if (requestLocalNetworkPermissionIfNeeded(radioStationIndex)) return;
+        startRadioStream(radioStationIndex);
+    }
+
+    private void startRadioStream(final int radioStationIndex) {
         boolean wasAlreadyPlaying = false;
         if (RadioStreamService.streamingMode == RadioStreamService.StreamingMode.RADIO) {
             RadioStreamService.stop(context);
