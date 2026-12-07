@@ -46,6 +46,7 @@ import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.widget.PopupMenu;
 import androidx.core.content.ContextCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -57,6 +58,7 @@ import androidx.fragment.app.FragmentManager;
 import de.jbio.radiowecker.events.AppEventBus;
 import de.jbio.radiowecker.events.OnAlarmStarted;
 import de.jbio.radiowecker.events.OnAlarmStopped;
+import de.jbio.radiowecker.events.OnFlashlightChanged;
 import de.jbio.radiowecker.events.OnLightSensorValueTimeout;
 import de.jbio.radiowecker.events.OnLocalNetworkPermissionResult;
 import de.jbio.radiowecker.events.OnNewLightSensorValue;
@@ -78,6 +80,7 @@ import de.jbio.radiowecker.services.RadioStreamService;
 import de.jbio.radiowecker.services.ScreenWatcherService;
 import de.jbio.radiowecker.services.SqliteIntentService;
 import de.jbio.radiowecker.ui.BottomPanelLayout;
+import de.jbio.radiowecker.ui.FlashlightMenu;
 import de.jbio.radiowecker.ui.NightDreamUI;
 import de.jbio.radiowecker.ui.SidePanel;
 import de.jbio.radiowecker.ui.SleepTimerDialogFragment;
@@ -103,6 +106,10 @@ public class NightDreamActivity extends AppCompatActivity
     private final java.util.function.Consumer<Object> eventListener = event -> {
         if (handleLightSensorEvent(event)) return;
         if (handleRadioEvent(event)) return;
+        if (event instanceof OnFlashlightChanged) {
+            setupFlashlight();
+            return;
+        }
         handleAlarmEvent(event);
     };
 
@@ -204,6 +211,7 @@ public class NightDreamActivity extends AppCompatActivity
         }
     };
     private FlashlightProvider flash = null;
+    private PopupMenu flashlightMenu = null;
     private final Runnable setScreenOff = new Runnable() {
         @Override
         public void run() {
@@ -265,6 +273,7 @@ public class NightDreamActivity extends AppCompatActivity
         bottomPanelLayout = findViewById(R.id.bottomPanel);
         sidePanelLeft = findViewById(R.id.side_menu_left);
         sidePanelRight = findViewById(R.id.side_menu_right);
+        findViewById(R.id.flashlight_icon).setOnLongClickListener(this::onTorchLongClick);
 
         View topPanel = findViewById(R.id.topPanel);
         ViewCompat.setOnApplyWindowInsetsListener(topPanel, (v, insets) -> {
@@ -531,6 +540,10 @@ public class NightDreamActivity extends AppCompatActivity
         Log.i(TAG, "onStop()");
 
         nightDreamUI.onStop();
+        if (flashlightMenu != null) {
+            flashlightMenu.dismiss();
+            flashlightMenu = null;
+        }
         AppEventBus.removeListener(eventListener);
     }
 
@@ -705,6 +718,12 @@ public class NightDreamActivity extends AppCompatActivity
 
         flash.toggleFlashlight();
         setupFlashlight();
+    }
+
+    private boolean onTorchLongClick(View v) {
+        if (flash == null) return false;
+        flashlightMenu = FlashlightMenu.show(v, flash, this::setupFlashlight);
+        return true;
     }
 
     @Override

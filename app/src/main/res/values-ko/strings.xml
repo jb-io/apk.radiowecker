@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">Send app info via email</string>
     <string name="export_preferences_file">Export settings to file</string>
     <string name="flashlight">Flashlight</string>
+    <string name="flashlight_brightness">손전등 밝기</string>
+    <string name="flashlight_brightness_unsupported">이 기기에서는 지원되지 않습니다(Android 13 및 밝기 조절 가능한 플래시 필요)</string>
+    <string name="flashlight_long_press_hint">손전등 아이콘을 길게 누르면 일정 시간 동안 켤 수 있습니다.</string>
+    <string name="flashlight_menu_off">끄기</string>
+    <string name="flashlight_menu_on">켜기</string>
+    <string name="flashlight_menu_on_for">%1$d분 동안 켜기</string>
+    <string name="flashlight_timer_long">긴 타이머(분)</string>
+    <string name="flashlight_timer_short">짧은 타이머(분)</string>
+    <string name="flashlight_turns_off_in">%1$d분 후 손전등이 꺼집니다</string>
     <string name="frequently_asked_questions">frequently asked questions</string>
     <string name="hand_shape_arc">Arc</string>
     <string name="hand_shape_bar">Bar</string>

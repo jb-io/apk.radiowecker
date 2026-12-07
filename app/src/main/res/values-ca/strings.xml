@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">Envia informació de l\'aplicació per correu electrònic</string>
     <string name="export_preferences_file">Exporta la configuració al fitxer</string>
     <string name="flashlight">Llanterna</string>
+    <string name="flashlight_brightness">Brillantor de la llanterna</string>
+    <string name="flashlight_brightness_unsupported">No compatible amb aquest dispositiu (requereix Android 13 i un flaix regulable)</string>
+    <string name="flashlight_long_press_hint">Mantén premuda la icona de la llanterna per encendre-la durant un temps limitat.</string>
+    <string name="flashlight_menu_off">Apagada</string>
+    <string name="flashlight_menu_on">Encesa</string>
+    <string name="flashlight_menu_on_for">Encesa durant %1$d min</string>
+    <string name="flashlight_timer_long">Temporitzador llarg (min)</string>
+    <string name="flashlight_timer_short">Temporitzador curt (min)</string>
+    <string name="flashlight_turns_off_in">La llanterna s\'apagarà d\'aquí a %1$d min</string>
     <string name="frequently_asked_questions">preguntes freqüents</string>
     <string name="hand_shape_arc">Arc</string>
     <string name="hand_shape_bar">Bar</string>

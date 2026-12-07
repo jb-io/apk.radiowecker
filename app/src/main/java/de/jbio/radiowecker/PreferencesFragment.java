@@ -474,6 +474,7 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
                     break;
                 case "behaviour":
                     setPreferencesFromResource(R.xml.preferences_behaviour, rootKey);
+                    FlashlightPreferences.setup(this);
                     break;
                 case "nightmode":
                     setPreferencesFromResource(R.xml.preferences_nightmode, rootKey);

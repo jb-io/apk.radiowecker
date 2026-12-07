@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">Pošaljite podatke o aplikaciji e-poštom</string>
     <string name="export_preferences_file">Izvezi postavke u datoteku</string>
     <string name="flashlight">Svjetiljka</string>
+    <string name="flashlight_brightness">Svjetlina svjetiljke</string>
+    <string name="flashlight_brightness_unsupported">Nije podržano na ovom uređaju (potrebni su Android 13 i bljeskalica s prigušivanjem)</string>
+    <string name="flashlight_long_press_hint">Dugo pritisnite ikonu svjetiljke da biste je uključili na ograničeno vrijeme.</string>
+    <string name="flashlight_menu_off">Isključeno</string>
+    <string name="flashlight_menu_on">Uključeno</string>
+    <string name="flashlight_menu_on_for">Uključeno %1$d min</string>
+    <string name="flashlight_timer_long">Dugi mjerač vremena (min)</string>
+    <string name="flashlight_timer_short">Kratki mjerač vremena (min)</string>
+    <string name="flashlight_turns_off_in">Svjetiljka se gasi za %1$d min</string>
     <string name="frequently_asked_questions">često postavljana pitanja</string>
     <string name="hand_shape_arc">Luk</string>
     <string name="hand_shape_bar">Bar</string>

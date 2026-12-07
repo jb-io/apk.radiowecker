@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">إرسال معلومات التطبيق عبر البريد الإلكتروني</string>
     <string name="export_preferences_file">إعدادات التصدير إلى الملف</string>
     <string name="flashlight">مصباح يدوي</string>
+    <string name="flashlight_brightness">سطوع المصباح</string>
+    <string name="flashlight_brightness_unsupported">غير مدعوم على هذا الجهاز (يتطلب Android 13 وفلاشًا قابلًا للتعتيم)</string>
+    <string name="flashlight_long_press_hint">اضغط مطولاً على أيقونة المصباح لتشغيله لفترة محدودة.</string>
+    <string name="flashlight_menu_off">إيقاف</string>
+    <string name="flashlight_menu_on">تشغيل</string>
+    <string name="flashlight_menu_on_for">تشغيل لمدة %1$d دقيقة</string>
+    <string name="flashlight_timer_long">مؤقت طويل (دقيقة)</string>
+    <string name="flashlight_timer_short">مؤقت قصير (دقيقة)</string>
+    <string name="flashlight_turns_off_in">سينطفئ المصباح بعد %1$d دقيقة</string>
     <string name="frequently_asked_questions">الأسئلة المتداولة</string>
     <string name="hand_shape_arc">قوس</string>
     <string name="hand_shape_bar">شريط</string>

@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">Wyślij informacje o aplikacji e-mailem</string>
     <string name="export_preferences_file">Eksportuj ustawienia do pliku</string>
     <string name="flashlight">Latarka</string>
+    <string name="flashlight_brightness">Jasność latarki</string>
+    <string name="flashlight_brightness_unsupported">Nieobsługiwane na tym urządzeniu (wymaga Androida 13 i ściemnialnej lampy błyskowej)</string>
+    <string name="flashlight_long_press_hint">Przytrzymaj ikonę latarki, aby włączyć ją na ograniczony czas.</string>
+    <string name="flashlight_menu_off">Wył.</string>
+    <string name="flashlight_menu_on">Wł.</string>
+    <string name="flashlight_menu_on_for">Wł. na %1$d min</string>
+    <string name="flashlight_timer_long">Długi minutnik (min)</string>
+    <string name="flashlight_timer_short">Krótki minutnik (min)</string>
+    <string name="flashlight_turns_off_in">Latarka wyłączy się za %1$d min</string>
     <string name="frequently_asked_questions">często zadawane pytania</string>
     <string name="hand_shape_arc">Łuk</string>
     <string name="hand_shape_bar">Pasek</string>

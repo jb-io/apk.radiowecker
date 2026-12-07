@@ -159,6 +159,15 @@ simply follow these steps
     <string name="export_preferences_email">Send app info via email</string>
     <string name="export_preferences_file">Export settings to file</string>
     <string name="flashlight">Flashlight</string>
+    <string name="flashlight_brightness">Flashlight brightness</string>
+    <string name="flashlight_brightness_unsupported">Not supported on this device (requires Android 13 and a dimmable flash)</string>
+    <string name="flashlight_long_press_hint">Long-press the flashlight icon to switch it on for a limited time.</string>
+    <string name="flashlight_menu_off">Off</string>
+    <string name="flashlight_menu_on">On</string>
+    <string name="flashlight_menu_on_for">On for %1$d min</string>
+    <string name="flashlight_timer_long">Long timer (min)</string>
+    <string name="flashlight_timer_short">Short timer (min)</string>
+    <string name="flashlight_turns_off_in">Flashlight turns off in %1$d min</string>
     <string name="frequently_asked_questions">frequently asked questions</string>
     <string name="hand_shape_arc">Arc</string>
     <string name="hand_shape_bar">Bar</string>

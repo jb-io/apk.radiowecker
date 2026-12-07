@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">Alkalmazásinformációk küldése e-mailben</string>
     <string name="export_preferences_file">Beállítások exportálása fájlba</string>
     <string name="flashlight">Zseblámpa</string>
+    <string name="flashlight_brightness">Zseblámpa fényereje</string>
+    <string name="flashlight_brightness_unsupported">Ezen az eszközön nem támogatott (Android 13 és szabályozható vaku szükséges)</string>
+    <string name="flashlight_long_press_hint">Nyomja hosszan a zseblámpa ikont, hogy korlátozott ideig bekapcsolja.</string>
+    <string name="flashlight_menu_off">Ki</string>
+    <string name="flashlight_menu_on">Be</string>
+    <string name="flashlight_menu_on_for">Be %1$d percre</string>
+    <string name="flashlight_timer_long">Hosszú időzítő (perc)</string>
+    <string name="flashlight_timer_short">Rövid időzítő (perc)</string>
+    <string name="flashlight_turns_off_in">A zseblámpa %1$d perc múlva kikapcsol</string>
     <string name="frequently_asked_questions">gyakran ismételt kérdések</string>
     <string name="hand_shape_arc">Ív</string>
     <string name="hand_shape_bar">Bár</string>

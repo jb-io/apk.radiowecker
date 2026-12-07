@@ -70,6 +70,54 @@
             app:title="@string/showBatteryWarningTitle" />
     </PreferenceCategory>
 
+    <PreferenceCategory
+        app:iconSpaceReserved="false"
+        app:allowDividerBelow="true"
+        app:key="flashlightCategory"
+        app:title="@string/flashlight">
+
+        <Preference
+            app:iconSpaceReserved="false"
+            app:selectable="false"
+            app:summary="@string/flashlight_long_press_hint" />
+
+        <de.firebirdberlin.preference.InlineSeekBarPreference
+            xmlns:seekbar="http://schemas.android.com/apk/lib/android"
+            app:iconSpaceReserved="false"
+            app:defaultValue="1"
+            app:key="flashlightTimerShort"
+            app:title="@string/flashlight_timer_short"
+            seekbar:interval="1"
+            seekbar:max="60"
+            seekbar:min="1"
+            seekbar:unitsLeft=""
+            seekbar:unitsRight=""/>
+
+        <de.firebirdberlin.preference.InlineSeekBarPreference
+            xmlns:seekbar="http://schemas.android.com/apk/lib/android"
+            app:iconSpaceReserved="false"
+            app:defaultValue="5"
+            app:key="flashlightTimerLong"
+            app:title="@string/flashlight_timer_long"
+            seekbar:interval="1"
+            seekbar:max="60"
+            seekbar:min="1"
+            seekbar:unitsLeft=""
+            seekbar:unitsRight=""/>
+
+        <de.firebirdberlin.preference.InlineSeekBarPreference
+            xmlns:seekbar="http://schemas.android.com/apk/lib/android"
+            app:iconSpaceReserved="false"
+            app:defaultValue="100"
+            app:key="flashlightBrightness"
+            app:title="@string/flashlight_brightness"
+            seekbar:interval="1"
+            seekbar:max="100"
+            seekbar:min="1"
+            seekbar:unitsLeft=""
+            seekbar:unitsRight="%"/>
+    </PreferenceCategory>
+
     <SwitchPreferenceCompat
         app:iconSpaceReserved="false"
         app:allowDividerAbove="true"

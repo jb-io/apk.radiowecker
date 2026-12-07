@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">Odeslat informace o aplikaci e-mailem</string>
     <string name="export_preferences_file">Exportovat nastavení do souboru</string>
     <string name="flashlight">Svítilna</string>
+    <string name="flashlight_brightness">Jas svítilny</string>
+    <string name="flashlight_brightness_unsupported">Na tomto zařízení není podporováno (vyžaduje Android 13 a stmívatelný blesk)</string>
+    <string name="flashlight_long_press_hint">Dlouhým stisknutím ikony svítilny ji zapnete na omezenou dobu.</string>
+    <string name="flashlight_menu_off">Vypnout</string>
+    <string name="flashlight_menu_on">Zapnout</string>
+    <string name="flashlight_menu_on_for">Zapnout na %1$d min</string>
+    <string name="flashlight_timer_long">Dlouhý časovač (min)</string>
+    <string name="flashlight_timer_short">Krátký časovač (min)</string>
+    <string name="flashlight_turns_off_in">Svítilna se vypne za %1$d min</string>
     <string name="frequently_asked_questions">často kladené dotazy</string>
     <string name="hand_shape_arc">Oblouk</string>
     <string name="hand_shape_bar">Sloupec</string>

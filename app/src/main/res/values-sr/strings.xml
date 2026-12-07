@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">Send app info via email</string>
     <string name="export_preferences_file">Export settings to file</string>
     <string name="flashlight">Flashlight</string>
+    <string name="flashlight_brightness">Осветљеност лампе</string>
+    <string name="flashlight_brightness_unsupported">Није подржано на овом уређају (потребни су Android 13 и блиц са пригушивањем)</string>
+    <string name="flashlight_long_press_hint">Дуго притисните иконицу лампе да бисте је укључили на ограничено време.</string>
+    <string name="flashlight_menu_off">Искључено</string>
+    <string name="flashlight_menu_on">Укључено</string>
+    <string name="flashlight_menu_on_for">Укључено %1$d мин</string>
+    <string name="flashlight_timer_long">Дуги тајмер (мин)</string>
+    <string name="flashlight_timer_short">Кратки тајмер (мин)</string>
+    <string name="flashlight_turns_off_in">Лампа се гаси за %1$d мин</string>
     <string name="frequently_asked_questions">frequently asked questions</string>
     <string name="hand_shape_arc">Arc</string>
     <string name="hand_shape_bar">Bar</string>

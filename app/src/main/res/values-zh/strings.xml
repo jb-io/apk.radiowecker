@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">通过电子邮件发送应用程序信息</string>
     <string name="export_preferences_file">将设置导出到文件</string>
     <string name="flashlight">手电筒</string>
+    <string name="flashlight_brightness">手电筒亮度</string>
+    <string name="flashlight_brightness_unsupported">此设备不支持（需要 Android 13 和可调光闪光灯）</string>
+    <string name="flashlight_long_press_hint">长按手电筒图标可在限定时间内打开手电筒。</string>
+    <string name="flashlight_menu_off">关</string>
+    <string name="flashlight_menu_on">开</string>
+    <string name="flashlight_menu_on_for">开启 %1$d 分钟</string>
+    <string name="flashlight_timer_long">长定时器（分钟）</string>
+    <string name="flashlight_timer_short">短定时器（分钟）</string>
+    <string name="flashlight_turns_off_in">手电筒将在 %1$d 分钟后关闭</string>
     <string name="frequently_asked_questions">常见问题</string>
     <string name="hand_shape_arc">弧</string>
     <string name="hand_shape_bar">酒吧</string>

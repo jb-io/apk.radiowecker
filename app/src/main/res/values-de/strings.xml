@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">App-Informationen per E-Mail senden</string>
     <string name="export_preferences_file">Einstellungen in Datei exportieren</string>
     <string name="flashlight">Taschenlampe</string>
+    <string name="flashlight_brightness">Helligkeit der Taschenlampe</string>
+    <string name="flashlight_brightness_unsupported">Auf diesem Gerät nicht unterstützt (erfordert Android 13 und einen dimmbaren Blitz)</string>
+    <string name="flashlight_long_press_hint">Taschenlampen-Symbol lange drücken, um die Taschenlampe nur für eine bestimmte Zeit einzuschalten.</string>
+    <string name="flashlight_menu_off">Aus</string>
+    <string name="flashlight_menu_on">An</string>
+    <string name="flashlight_menu_on_for">Für %1$d Min. an</string>
+    <string name="flashlight_timer_long">Langer Timer (Min.)</string>
+    <string name="flashlight_timer_short">Kurzer Timer (Min.)</string>
+    <string name="flashlight_turns_off_in">Taschenlampe schaltet sich in %1$d Min. aus</string>
     <string name="frequently_asked_questions">Häufig gestellte Fragen</string>
     <string name="hand_shape_arc">Bogen</string>
     <string name="hand_shape_bar">Balken</string>

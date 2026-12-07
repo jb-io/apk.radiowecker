@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">Send app info via email</string>
     <string name="export_preferences_file">Export settings to file</string>
     <string name="flashlight">Flashlight</string>
+    <string name="flashlight_brightness">בהירות הפנס</string>
+    <string name="flashlight_brightness_unsupported">לא נתמך במכשיר זה (נדרשים Android 13 ומבזק עם עמעום)</string>
+    <string name="flashlight_long_press_hint">לחיצה ארוכה על סמל הפנס מדליקה אותו לזמן מוגבל.</string>
+    <string name="flashlight_menu_off">כבוי</string>
+    <string name="flashlight_menu_on">דלוק</string>
+    <string name="flashlight_menu_on_for">דלוק למשך %1$d דק׳</string>
+    <string name="flashlight_timer_long">טיימר ארוך (דק׳)</string>
+    <string name="flashlight_timer_short">טיימר קצר (דק׳)</string>
+    <string name="flashlight_turns_off_in">הפנס ייכבה בעוד %1$d דק׳</string>
     <string name="frequently_asked_questions">frequently asked questions</string>
     <string name="hand_shape_arc">Arc</string>
     <string name="hand_shape_bar">Bar</string>

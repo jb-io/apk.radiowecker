@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">Send app info via email</string>
     <string name="export_preferences_file">Export settings to file</string>
     <string name="flashlight">Flashlight</string>
+    <string name="flashlight_brightness">Jas baterky</string>
+    <string name="flashlight_brightness_unsupported">Na tomto zariadení nie je podporované (vyžaduje Android 13 a stmievateľný blesk)</string>
+    <string name="flashlight_long_press_hint">Dlhým stlačením ikony baterky ju zapnete na obmedzený čas.</string>
+    <string name="flashlight_menu_off">Vypnúť</string>
+    <string name="flashlight_menu_on">Zapnúť</string>
+    <string name="flashlight_menu_on_for">Zapnúť na %1$d min</string>
+    <string name="flashlight_timer_long">Dlhý časovač (min)</string>
+    <string name="flashlight_timer_short">Krátky časovač (min)</string>
+    <string name="flashlight_turns_off_in">Baterka sa vypne o %1$d min</string>
     <string name="frequently_asked_questions">frequently asked questions</string>
     <string name="hand_shape_arc">Arc</string>
     <string name="hand_shape_bar">Bar</string>

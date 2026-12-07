@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">Trimiteți informații despre aplicație prin e-mail</string>
     <string name="export_preferences_file">Exportați setările în fișier</string>
     <string name="flashlight">Lanternă</string>
+    <string name="flashlight_brightness">Luminozitatea lanternei</string>
+    <string name="flashlight_brightness_unsupported">Nu este acceptat pe acest dispozitiv (necesită Android 13 și un bliț reglabil)</string>
+    <string name="flashlight_long_press_hint">Apăsați lung pictograma lanternei pentru a o porni pentru un timp limitat.</string>
+    <string name="flashlight_menu_off">Oprită</string>
+    <string name="flashlight_menu_on">Pornită</string>
+    <string name="flashlight_menu_on_for">Pornită %1$d min</string>
+    <string name="flashlight_timer_long">Temporizator lung (min)</string>
+    <string name="flashlight_timer_short">Temporizator scurt (min)</string>
+    <string name="flashlight_turns_off_in">Lanterna se oprește în %1$d min</string>
     <string name="frequently_asked_questions">întrebări frecvente</string>
     <string name="hand_shape_arc">Arc</string>
     <string name="hand_shape_bar">Bar</string>

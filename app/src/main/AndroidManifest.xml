@@ -278,6 +278,9 @@
             </intent-filter>
         </receiver>
 
+        <receiver
+            android:name=".receivers.FlashlightOffReceiver"
+            android:exported="false" />
         <receiver android:name=".receivers.WakeUpReceiver"
             android:exported="false">
             <intent-filter>

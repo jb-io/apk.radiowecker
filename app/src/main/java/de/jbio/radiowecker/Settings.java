@@ -41,6 +41,7 @@ import de.jbio.radiowecker.events.OnSleepTimeChanged;
 import de.jbio.radiowecker.models.BatteryValue;
 import de.jbio.radiowecker.models.FontCache;
 import de.jbio.radiowecker.models.SimpleTime;
+import de.jbio.radiowecker.repositories.FlashlightTimer;
 import de.jbio.radiowecker.ui.ClockLayout;
 import de.jbio.radiowecker.radiostreamapi.models.FavoriteRadioStations;
 import de.jbio.radiowecker.radiostreamapi.models.RadioStation;
@@ -56,6 +57,9 @@ import java.util.Set;
 
 public class Settings {
     public static final String PREFS_KEY = "NightDream preferences";
+    public static final String KEY_FLASHLIGHT_BRIGHTNESS = "flashlightBrightness";
+    public static final String KEY_FLASHLIGHT_TIMER_LONG = "flashlightTimerLong";
+    public static final String KEY_FLASHLIGHT_TIMER_SHORT = "flashlightTimerShort";
     public final static int BACKGROUND_BLACK = 1;
     public final static int BACKGROUND_GRADIENT = 2;
     public final static int BACKGROUND_IMAGE = 3;
@@ -356,6 +360,44 @@ public class Settings {
             return false;
         }
         return preferences.getBoolean("flashlightIsOn", false);
+    }
+
+    public static void setFlashlightOffAtMillis(@NonNull Context context, long offAtMillis) {
+        getDefaultSharedPreferences(context).edit()
+                .putLong("flashlightOffAtMillis", offAtMillis)
+                .apply();
+    }
+
+    /**
+     * Resets the stored torch state. The torch is always off after a reboot or app update.
+     */
+    public static void resetFlashlightState(@NonNull Context context) {
+        getDefaultSharedPreferences(context).edit()
+                .putBoolean("flashlightIsOn", false)
+                .putLong("flashlightOffAtMillis", FlashlightTimer.NO_TIMER)
+                .apply();
+    }
+
+    public static long getFlashlightOffAtMillis(@NonNull Context context) {
+        return getDefaultSharedPreferences(context)
+                .getLong("flashlightOffAtMillis", FlashlightTimer.NO_TIMER);
+    }
+
+    public static int getFlashlightTimerMinutes(@NonNull Context context, boolean longTimer) {
+        SharedPreferences preferences = context.getSharedPreferences(PREFS_KEY, 0);
+        int minutes = longTimer
+                ? preferences.getInt(KEY_FLASHLIGHT_TIMER_LONG,
+                FlashlightTimer.DEFAULT_LONG_DURATION_MINUTES)
+                : preferences.getInt(KEY_FLASHLIGHT_TIMER_SHORT,
+                FlashlightTimer.DEFAULT_SHORT_DURATION_MINUTES);
+        return FlashlightTimer.clampDurationMinutes(minutes);
+    }
+
+    public static int getFlashlightBrightnessPercent(@NonNull Context context) {
+        SharedPreferences preferences = context.getSharedPreferences(PREFS_KEY, 0);
+        int percent = preferences.getInt(KEY_FLASHLIGHT_BRIGHTNESS,
+                FlashlightTimer.DEFAULT_BRIGHTNESS_PERCENT);
+        return FlashlightTimer.clampBrightnessPercent(percent);
     }
 
     public void reload() {

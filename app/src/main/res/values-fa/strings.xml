@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">ارسال اطلاعات برنامه از طریق ایمیل</string>
     <string name="export_preferences_file">تنظیمات را به فایل صادر کنید</string>
     <string name="flashlight">چراغ قوه</string>
+    <string name="flashlight_brightness">روشنایی چراغ قوه</string>
+    <string name="flashlight_brightness_unsupported">در این دستگاه پشتیبانی نمی‌شود (به Android 13 و فلاش قابل تنظیم نیاز دارد)</string>
+    <string name="flashlight_long_press_hint">برای روشن کردن چراغ قوه برای مدت محدود، نماد آن را لمس طولانی کنید.</string>
+    <string name="flashlight_menu_off">خاموش</string>
+    <string name="flashlight_menu_on">روشن</string>
+    <string name="flashlight_menu_on_for">روشن برای %1$d دقیقه</string>
+    <string name="flashlight_timer_long">زمان‌سنج طولانی (دقیقه)</string>
+    <string name="flashlight_timer_short">زمان‌سنج کوتاه (دقیقه)</string>
+    <string name="flashlight_turns_off_in">چراغ قوه پس از %1$d دقیقه خاموش می‌شود</string>
     <string name="frequently_asked_questions">سوالات متداول</string>
     <string name="hand_shape_arc">قوس</string>
     <string name="hand_shape_bar">نوار</string>

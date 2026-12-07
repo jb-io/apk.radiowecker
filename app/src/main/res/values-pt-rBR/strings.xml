@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">Enviar informações do aplicativo por e-mail</string>
     <string name="export_preferences_file">Exportar configurações para arquivo</string>
     <string name="flashlight">Lanterna</string>
+    <string name="flashlight_brightness">Brilho da lanterna</string>
+    <string name="flashlight_brightness_unsupported">Não compatível com este dispositivo (requer Android 13 e um flash ajustável)</string>
+    <string name="flashlight_long_press_hint">Toque e segure o ícone da lanterna para ligá-la por um tempo limitado.</string>
+    <string name="flashlight_menu_off">Desligada</string>
+    <string name="flashlight_menu_on">Ligada</string>
+    <string name="flashlight_menu_on_for">Ligada por %1$d min</string>
+    <string name="flashlight_timer_long">Temporizador longo (min)</string>
+    <string name="flashlight_timer_short">Temporizador curto (min)</string>
+    <string name="flashlight_turns_off_in">A lanterna desliga em %1$d min</string>
     <string name="frequently_asked_questions">perguntas frequentes</string>
     <string name="hand_shape_arc">Arco</string>
     <string name="hand_shape_bar">Barra</string>

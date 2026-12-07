@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">ส่งข้อมูลแอปผ่านทางอีเมล</string>
     <string name="export_preferences_file">ส่งออกการตั้งค่าไปยังไฟล์</string>
     <string name="flashlight">ไฟฉาย</string>
+    <string name="flashlight_brightness">ความสว่างของไฟฉาย</string>
+    <string name="flashlight_brightness_unsupported">ไม่รองรับบนอุปกรณ์นี้ (ต้องใช้ Android 13 และแฟลชที่ปรับความสว่างได้)</string>
+    <string name="flashlight_long_press_hint">กดไอคอนไฟฉายค้างไว้เพื่อเปิดไฟฉายในระยะเวลาจำกัด</string>
+    <string name="flashlight_menu_off">ปิด</string>
+    <string name="flashlight_menu_on">เปิด</string>
+    <string name="flashlight_menu_on_for">เปิด %1$d นาที</string>
+    <string name="flashlight_timer_long">ตัวจับเวลายาว (นาที)</string>
+    <string name="flashlight_timer_short">ตัวจับเวลาสั้น (นาที)</string>
+    <string name="flashlight_turns_off_in">ไฟฉายจะปิดในอีก %1$d นาที</string>
     <string name="frequently_asked_questions">คำถามที่พบบ่อย</string>
     <string name="hand_shape_arc">อาร์ค</string>
     <string name="hand_shape_bar">บาร์</string>

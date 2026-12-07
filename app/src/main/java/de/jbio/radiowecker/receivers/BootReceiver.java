@@ -38,6 +38,7 @@ public class BootReceiver extends BroadcastReceiver {
         if (intent != null) {
             Log.i(TAG, "BootReceiver: " + intent.getAction());
         }
+        resetFlashlightState(context, intent);
         try {
             Utility.createNotificationChannels(context);
             PowerConnectionReceiver.schedule(context);
@@ -51,6 +52,15 @@ public class BootReceiver extends BroadcastReceiver {
             IntegrationService.update(context);
         } catch (Exception e) {
             Log.e(TAG, "Error in onReceive", e);
+        }
+    }
+
+    private static void resetFlashlightState(Context context, Intent intent) {
+        if (intent == null) return;
+        String action = intent.getAction();
+        if (Intent.ACTION_BOOT_COMPLETED.equals(action)
+                || Intent.ACTION_MY_PACKAGE_REPLACED.equals(action)) {
+            Settings.resetFlashlightState(context);
         }
     }
 }

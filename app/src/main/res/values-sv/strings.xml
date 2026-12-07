@@ -155,6 +155,15 @@ simply follow these steps
     <string name="export_preferences_email">Skicka appinformation via e-post</string>
     <string name="export_preferences_file">Exportera inställningar till fil</string>
     <string name="flashlight">Lampa</string>
+    <string name="flashlight_brightness">Lampans ljusstyrka</string>
+    <string name="flashlight_brightness_unsupported">Stöds inte på den här enheten (kräver Android 13 och en dimbar blixt)</string>
+    <string name="flashlight_long_press_hint">Tryck länge på lampikonen för att tända den under en begränsad tid.</string>
+    <string name="flashlight_menu_off">Av</string>
+    <string name="flashlight_menu_on">På</string>
+    <string name="flashlight_menu_on_for">På i %1$d min</string>
+    <string name="flashlight_timer_long">Lång timer (min)</string>
+    <string name="flashlight_timer_short">Kort timer (min)</string>
+    <string name="flashlight_turns_off_in">Lampan släcks om %1$d min</string>
     <string name="frequently_asked_questions">Vanliga frågor</string>
     <string name="hand_shape_arc">Båge</string>
     <string name="hand_shape_bar">Linje</string>
