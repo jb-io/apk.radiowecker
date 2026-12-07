@@ -96,7 +96,7 @@
                 android:orientation="horizontal"
                 android:gravity="start|center_vertical">
 
-                <com.firebirdberlin.nightdream.ui.DirectionIconView
+                <de.jbio.radiowecker.ui.DirectionIconView
                     android:id="@+id/summaryWindDirectionView"
                     android:layout_width="16dp"
                     android:layout_height="16dp"
@@ -123,7 +123,7 @@
 
         </LinearLayout>
 
-        <com.firebirdberlin.nightdream.ui.WeatherGraphView
+        <de.jbio.radiowecker.ui.WeatherGraphView
             android:id="@+id/summaryWeatherGraph"
             android:layout_width="match_parent"
             android:layout_height="100dp"

@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Inguruko zarata detektatu</string>
     <string name="ambient_noise_summary">Inguruan zarata edo soinurik egonez gero, gaueko modua ekidin?</string>
     <string name="animations">Animazioak</string>
-    <string name="app_name">Gaueko erlojua</string>
     <string name="appearance">Itxura</string>
     <string name="auto_brightness">Distira automatikoa</string>
     <string name="autostartForNotificationsSummary">Activate the app when new notifications are shown.</string>

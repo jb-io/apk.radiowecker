@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Detectare zgomot de fond</string>
     <string name="ambient_noise_summary">Ar trebui ca zgomotul de fond sa previna ca modul de noapte sa fie activat?</string>
     <string name="animations">Animații</string>
-    <string name="app_name">Ceas de noapte</string>
     <string name="appearance">Înfățișare</string>
     <string name="auto_brightness">Iluminare automată</string>
     <string name="autostartForNotificationsSummary">Activați aplicația când sunt afișate notificări noi.</string>

@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Detecció de soroll ambiental</string>
     <string name="ambient_noise_summary">El soroll ambiental impedirà que s\'activi el mode nocturn?</string>
     <string name="animations">Animacions</string>
-    <string name="app_name">Rellotge de nit</string>
     <string name="appearance">Aparença</string>
     <string name="auto_brightness">Lluminositat automàtica</string>
     <string name="autostartForNotificationsSummary">Activa l\'aplicació quan es mostrin notificacions noves.</string>

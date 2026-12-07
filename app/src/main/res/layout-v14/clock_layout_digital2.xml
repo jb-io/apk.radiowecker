@@ -14,7 +14,7 @@
         app:flexWrap="nowrap"
         app:justifyContent="space_between">
 
-        <com.firebirdberlin.nightdream.ui.WeatherLayout
+        <de.jbio.radiowecker.ui.WeatherLayout
             xmlns:weather="weather"
             android:id="@+id/weatherLayout"
             android:layout_width="wrap_content"
@@ -45,7 +45,7 @@
                 android:orientation="horizontal"
                 android:padding="0px">
 
-                <com.firebirdberlin.nightdream.CustomDigitalClock xmlns:custom="http://schemas.android.com/apk/res-auto"
+                <de.jbio.radiowecker.CustomDigitalClock xmlns:custom="http://schemas.android.com/apk/res-auto"
                     android:id="@+id/clock"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -64,7 +64,7 @@
                     custom:format12Hr="h:mm"
                     custom:format24Hr="HH:mm" />
 
-                <com.firebirdberlin.nightdream.CustomDigitalClock xmlns:custom="http://schemas.android.com/apk/res-auto"
+                <de.jbio.radiowecker.CustomDigitalClock xmlns:custom="http://schemas.android.com/apk/res-auto"
                     android:id="@+id/clock_ampm"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -85,7 +85,7 @@
             <!--
                 Date
             -->
-            <com.firebirdberlin.nightdream.CustomDigitalClock xmlns:custom="http://schemas.android.com/apk/res-auto"
+            <de.jbio.radiowecker.CustomDigitalClock xmlns:custom="http://schemas.android.com/apk/res-auto"
                 android:id="@+id/date"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -104,7 +104,7 @@
 
         </com.google.android.flexbox.FlexboxLayout>
 
-        <com.firebirdberlin.nightdream.ui.WeatherLayout
+        <de.jbio.radiowecker.ui.WeatherLayout
             xmlns:weather="weather"
             android:id="@+id/weatherLayout2"
             android:layout_width="wrap_content"
@@ -117,7 +117,7 @@
             weather:orientation="vertical" />
     </com.google.android.flexbox.FlexboxLayout>
 
-    <com.firebirdberlin.nightdream.ui.WeatherLayout
+    <de.jbio.radiowecker.ui.WeatherLayout
         xmlns:weather="weather"
         android:id="@+id/weatherLayout3"
         android:layout_gravity="center"

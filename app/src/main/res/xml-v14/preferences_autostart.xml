@@ -2,11 +2,11 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     app:key="autostart"
-    app:fragment="com.firebirdberlin.nightdream.PreferencesFragment"
+    app:fragment="de.jbio.radiowecker.PreferencesFragment"
     app:title="@string/handle_power"
     >
 
-    <com.firebirdberlin.nightdream.ui.IgnoreBatteryOptimizationPreference
+    <de.jbio.radiowecker.ui.IgnoreBatteryOptimizationPreference
         app:icon="@drawable/ic_expert"
         app:key="startBatteryOptimization"
         app:isPreferenceVisible="false"
@@ -19,14 +19,14 @@
         app:key="handle_power"
         app:title="@string/handle_power" />
 
-    <com.firebirdberlin.nightdream.WeekDaySelectionPreference
+    <de.jbio.radiowecker.WeekDaySelectionPreference
         app:key="autostartWeekdays"
         app:title="@string/weekdays"
         app:dependency="handle_power"
         app:dialogTitle="@string/weekdays"
         app:iconSpaceReserved="false"/>
 
-    <com.firebirdberlin.nightdream.TimeRangePreference
+    <de.jbio.radiowecker.TimeRangePreference
             xmlns:timerange="timerange"
             app:allowDividerAbove="false"
             app:iconSpaceReserved="false"
@@ -97,7 +97,7 @@
             app:summary="@string/standbyEnabledWhileDisconnectedSummary"
             app:title="@string/standbyEnabledWhileDisconnectedTitle" />
 
-        <com.firebirdberlin.nightdream.WeekDaySelectionPreference
+        <de.jbio.radiowecker.WeekDaySelectionPreference
             app:key="always_on_weekdays"
             app:title="@string/weekdays"
             app:dependency="standbyEnabledWhileDisconnected"
@@ -105,7 +105,7 @@
             app:dialogTitle="@string/weekdays"
             app:iconSpaceReserved="false"/>
 
-        <com.firebirdberlin.nightdream.TimeRangePreference
+        <de.jbio.radiowecker.TimeRangePreference
             app:iconSpaceReserved="false"
             xmlns:timerange="timerange"
             app:defaultValue="0"
@@ -168,7 +168,7 @@
             app:summary="@string/scheduledAutoStartEnabledDesc"
             app:title="@string/scheduledAutoStartEnabledTitle" />
 
-        <com.firebirdberlin.nightdream.WeekDaySelectionPreference
+        <de.jbio.radiowecker.WeekDaySelectionPreference
             app:key="scheduledAutoStartWeekdays"
             app:title="@string/weekdays"
             app:dependency="scheduledAutoStartEnabled"
@@ -176,7 +176,7 @@
             app:dialogTitle="@string/weekdays"
             app:iconSpaceReserved="false"/>
 
-        <com.firebirdberlin.nightdream.TimeRangePreference
+        <de.jbio.radiowecker.TimeRangePreference
             app:iconSpaceReserved="false"
             xmlns:timerange="timerange"
             app:defaultValue="0"

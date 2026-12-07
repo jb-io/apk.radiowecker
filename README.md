@@ -1,66 +1,65 @@
-# nightdream
-Open-source clock, screensaver & radio with dynamic brightness & custom features. Trusted and actively developed since 2013.
+# Radiowecker
 
-<div align="center" style="display: flex; gap: 12px; justify-content: center; align-items: center;">
-  <a href="https://play.google.com/store/apps/details?id=com.firebirdberlin.nightdream">
-    <img src="docs/google-play-badge.png" height="75" alt="Google Play">
-  </a>
-</div>
+<img src="ic_launcher-web.png" width="96" align="right" alt="Radiowecker icon">
 
-[![Digital Clock & Night Clock Downloads](https://www.appbrain.com/shield/com.firebirdberlin.nightdream.svg)](https://www.appbrain.com/app/digital-clock-night-clock/com.firebirdberlin.nightdream)
+Android-Radiowecker: Uhr, Bildschirmschoner und Internetradio mit Weckfunktion.
 
-![image](docs/demoxl.png)
+> **Fork-Hinweis:** Radiowecker ist ein Fork von
+> **[Nightdream](https://github.com/firebirdberlin/nightdream)** (Night Clock) von
+> Stefan Fruhner ([firebirdberlin](https://github.com/firebirdberlin)).
+> Der gesamte ursprüngliche Funktionsumfang stammt aus dem Originalprojekt – vielen Dank an
+> den Autor und alle Mitwirkenden! Wer das Originalprojekt unterstützen möchte, findet die
+> Möglichkeiten im [Nightdream-Repository](https://github.com/firebirdberlin/nightdream).
+>
+> Dieser Fork ist kein offizielles Produkt des Originalprojekts. Fehler in diesem Fork bitte
+> nicht beim Originalprojekt melden.
 
-An open-source desk clock and screensaver, perfect for day and night. Actively maintained and refined since 2013, it shows a digital clock with auto-brightness, battery level, date, and notifications. Night mode offers a dark display (pure black on AMOLED). Adjust font size with a two-finger zoom.
+## Unterschiede zum Original
 
-## Customizable Design
-Adapt colors, fonts, and analog watch faces. Resize the clock with a two-finger zoom.
+- App-Name: **Radiowecker**
+- Paket / Application-ID: `de.jbio.radiowecker` (statt `com.firebirdberlin.nightdream`),
+  lässt sich parallel zur Original-App installieren
+- Neues Launcher-Icon (Quelle: [`misc/icon/foreground.svg`](misc/icon/foreground.svg))
 
-## Widgets
-Add a clock widget to your home screen.
+Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der Git-Historie.
 
-## Screensaver (Daydream)
-Use as a screensaver on Android 4.2+. The screen can turn off at night and reactivate based on light or sound.
+## Funktionen (aus dem Original übernommen)
 
-## Alarms & Radio
-Set quick alarms with a swipe. Listen to internet radio stations and use them for your alarm. The app can manage Wi-Fi for uninterrupted streaming.
+- Digitale und analoge Uhr mit automatischer Helligkeit, Nachtmodus (AMOLED-schwarz)
+- Bildschirmschoner (Daydream)
+- Wecker mit Internetradio-Sendern als Weckton
+- Widgets, Wetter, Benachrichtigungen, Akkustatus, AVM Smart Home
 
-## Smart Home Integration
-Connect to your AVM smart home environment.
+## Bauen
 
-## Battery Status
-See the estimated time until fully charged.
+```bash
+./gradlew assembleFullDebug    # mit Google Play Services
+./gradlew assembleNoGmsDebug   # ohne Google Play Services
+```
 
-## Notifications
-Display notifications from your favorite apps (requires Notification Access).
+Optional in `local.properties`: `apikey.owm=<OpenWeatherMap-API-Key>`.
 
-## Weather
-Show current weather and a 5-day forecast from providers like OpenWeatherMap, Bright Sky, and Met.no.
+## Upstream-Änderungen übernehmen
 
-## Extra Features
-* Built-in flashlight.
+Das Originalprojekt ist als Remote `upstream` eingetragen:
 
-## Open Source & Donations
-Nightdream is free, open-source software. The source code is available for review. Support development through donations.
+```bash
+git fetch upstream
+git merge upstream/master
+```
 
-<div style="text-align: center;">
-<a href="https://www.buymeacoffee.com/firebirdberlin"><img alt="Buy Me A Coffee" src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-firebirdberlin-orange?style=for-the-badge&logo=buymeacoffee" height="30"></a>
-<a href="https://github.com/sponsors/firebirdberlin"><img alt="GitHub Sponsors" src="https://img.shields.io/badge/GitHub%20Sponsors-firebirdberlin-purple?style=for-the-badge&logo=github" height="30"></a>
-</div>
+## Berechtigungen
 
-## Permissions Explained
-* **FOREGROUND_SERVICE:** Play radio in the background.
-* **READ_CALENDAR:** Access calendar events to highlight them on the clock.
-* **MODIFY_AUDIO_SETTINGS:** Silence device in night mode.
-* **WAKE_LOCK:** Keep screen on or wake device for alarms.
-* **READ_EXTERNAL_STORAGE:** Use custom background images.
-* **INTERNET & ACCESS_NETWORK_STATE:** For weather, radio, and crash reports.
-* **RECEIVE_BOOT_COMPLETED:** Reschedule alarms after reboot.
-* **VIBRATE:** Vibrate for alarms.
-* **SET_ALARM, USE_EXACT_ALARM, & SCHEDULE_EXACT_ALARM:** Set alarms.
-* **ACCESS_COARSE_LOCATION:** Get weather for your location.
-* **POST_NOTIFICATIONS:** Show alarm notifications.
-* **READ_MEDIA_AUDIO:** Use custom alarm sounds.
-* **SYSTEM_ALERT_WINDOW:** Display clock over other apps.
-* **FLASHLIGHT:** Use the flashlight.
-* **ACCESS_NOTIFICATION_POLICY:** Control Do Not Disturb.
+Siehe [Nightdream README](https://github.com/firebirdberlin/nightdream#permissions-explained) –
+die Berechtigungen sind unverändert.
+
+## Lizenz
+
+Radiowecker steht wie das Original unter der
+**GNU General Public License v3.0** (oder später) – siehe [`LICENSE`](LICENSE).
+
+- Copyright © 2013–2026 Stefan Fruhner und die Nightdream-Mitwirkenden (Original)
+- Copyright © 2026 Die Radiowecker-Mitwirkenden (Änderungen)
+
+Die Copyright-Hinweise in den Quelldateien des Originals bleiben unverändert erhalten.
+Abgeleitete Werke müssen ebenfalls unter der GPLv3 veröffentlicht werden, inklusive Quellcode.

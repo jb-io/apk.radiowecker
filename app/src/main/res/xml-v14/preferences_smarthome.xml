@@ -1,6 +1,6 @@
 <PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:android="http://schemas.android.com/apk/res/android"
-    app:fragment="com.firebirdberlin.nightdream.PreferencesFragment"
+    app:fragment="de.jbio.radiowecker.PreferencesFragment"
     app:key="smart_home"
     app:title="@string/smart_home">
 

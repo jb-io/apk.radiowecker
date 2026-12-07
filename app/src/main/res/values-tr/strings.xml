@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Ortam sesi algılama</string>
     <string name="ambient_noise_summary">Ortam sesi, gece modunun devreye girmesini önlesin mi?</string>
     <string name="animations">Animasyonlar</string>
-    <string name="app_name">Gece Saati</string>
     <string name="appearance">Görünüm</string>
     <string name="auto_brightness">Otomatik parlaklık</string>
     <string name="autostartForNotificationsSummary">Yeni bildirimler gösterilince uygulamayı aç.</string>

@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Taustamelun tunnistus</string>
     <string name="ambient_noise_summary">Estääkö taustamelu yötilan aktivoinnin?</string>
     <string name="animations">Animaatiot</string>
-    <string name="app_name">Night Clock</string>
     <string name="appearance">Ulkoasu</string>
     <string name="auto_brightness">Automaattinen kirkkaus</string>
     <string name="autostartForNotificationsSummary">Activate the app when new notifications are shown.</string>

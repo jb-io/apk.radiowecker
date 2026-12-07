@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Определение шума</string>
     <string name="ambient_noise_summary">Должен ли внешний шум предотвращать переход в ночной режим?</string>
     <string name="animations">Анимации</string>
-    <string name="app_name">Ночные часы</string>
     <string name="appearance">Внешний вид</string>
     <string name="auto_brightness">Авторегулировка яркости</string>
     <string name="autostartForNotificationsSummary">Активировать приложение при новом уведомлении</string>

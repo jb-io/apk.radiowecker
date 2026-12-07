@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Detektiranje pozadinske buke</string>
     <string name="ambient_noise_summary">Kada je omogućeno pozadinska buka sprječava noćni način rada?</string>
     <string name="animations">Animacije</string>
-    <string name="app_name">Noćni sat</string>
     <string name="appearance">Izgled</string>
     <string name="auto_brightness">Automatska svjetlina</string>
     <string name="autostartForNotificationsSummary">Prilikom pokretanja aplikacije automatsko zaključavanje korisničkog sučelja. Dugo pritisnite ikonu brave za otključavanje.</string>

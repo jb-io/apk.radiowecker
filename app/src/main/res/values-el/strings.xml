@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Εντοπισμός ήχου στο περιβάλλον.</string>
     <string name="ambient_noise_summary">Ο ήχος περιβάλλοντος να μην επιτρέπει την νυχτερινή λειτουργία να ενεργοποιηθεί</string>
     <string name="animations">Κινούμενα σχέδια</string>
-    <string name="app_name">Νυχτερινό ρολόι</string>
     <string name="appearance">Εμφάνιση </string>
     <string name="auto_brightness">Αυτόματη φωτεινότητα </string>
     <string name="autostartForNotificationsSummary">Activate the app when new notifications are shown.</string>

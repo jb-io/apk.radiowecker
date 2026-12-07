@@ -18,14 +18,14 @@
         app:key="activateDoNotDisturbAllowPriorityCalls"
         app:title="@string/activateDoNotDisturbAllowPriority" />
 
-    <com.firebirdberlin.nightdream.WeekDaySelectionPreference
+    <de.jbio.radiowecker.WeekDaySelectionPreference
         app:key="dndWeekdays"
         app:title="@string/weekdays"
         app:dependency="activateDoNotDisturb"
         app:dialogTitle="@string/weekdays"
         app:iconSpaceReserved="false"/>
 
-    <com.firebirdberlin.nightdream.TimeRangePreference
+    <de.jbio.radiowecker.TimeRangePreference
         app:allowDividerAbove="false"
         app:iconSpaceReserved="false"
         app:defaultValue="0"

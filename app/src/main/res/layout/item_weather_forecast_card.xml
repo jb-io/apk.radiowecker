@@ -12,7 +12,7 @@
     app:cardElevation="1dp"
     app:cardUseCompatPadding="false">
 
-    <com.firebirdberlin.nightdream.ui.WeatherForecastLayout
+    <de.jbio.radiowecker.ui.WeatherForecastLayout
         android:id="@+id/weatherForecastLayout"
         android:layout_width="match_parent"
         android:layout_height="wrap_content" />

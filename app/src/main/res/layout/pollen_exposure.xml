@@ -4,8 +4,8 @@
 
     <data>
         <import type="android.view.View"/>
-        <import type="com.firebirdberlin.nightdream.Utility"/>
-        <variable name="model" type="com.firebirdberlin.nightdream.ui.PollenExposureLayout" />
+        <import type="de.jbio.radiowecker.Utility"/>
+        <variable name="model" type="de.jbio.radiowecker.ui.PollenExposureLayout" />
     </data>
 
     <com.google.android.flexbox.FlexboxLayout

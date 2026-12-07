@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Oppfang bakgrunsstøy</string>
     <string name="ambient_noise_summary">Skal bakgrunnsstøy forhindre nattmodus?</string>
     <string name="animations">Animasjoner</string>
-    <string name="app_name">Nattklokke</string>
     <string name="appearance">Utseende</string>
     <string name="auto_brightness">Automatisk lysnivå</string>
     <string name="autostartForNotificationsSummary">Aktiver apper ved notifiseringer</string>

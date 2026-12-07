@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">周囲ノイズを検出する</string>
     <string name="ambient_noise_summary">周囲の騒音によって夜間モードが有効にならないようにしますか？</string>
     <string name="animations">アニメーション</string>
-    <string name="app_name">夜の時計</string>
     <string name="appearance">外観</string>
     <string name="auto_brightness">明るさ自動</string>
     <string name="autostartForNotificationsSummary">Activate the app when new notifications are shown.</string>

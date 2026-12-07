@@ -2,7 +2,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:android="http://schemas.android.com/apk/res/android"
     app:key="clock"
-    app:fragment="com.firebirdberlin.nightdream.PreferencesFragment"
+    app:fragment="de.jbio.radiowecker.PreferencesFragment"
     app:title="@string/clock">
 
 
@@ -22,7 +22,7 @@
         app:key="clockLayout"
         app:title="@string/clock_layout" />
 
-    <com.firebirdberlin.nightdream.ui.ClockLayoutPreviewPreference
+    <de.jbio.radiowecker.ui.ClockLayoutPreviewPreference
         app:iconSpaceReserved="false"
         android:layout_gravity="center"
         android:gravity="center"
@@ -30,7 +30,7 @@
         app:selectable="false"
         app:title="@string/preview" />
 
-    <com.firebirdberlin.nightdream.ui.ColorSelectionPreference
+    <de.jbio.radiowecker.ui.ColorSelectionPreference
         app:iconSpaceReserved="false"
         android:descendantFocusability="afterDescendants"
         app:key="colorSelection"
@@ -44,13 +44,13 @@
         app:key="showDate"
         app:title="@string/show_date" />
 
-    <com.firebirdberlin.nightdream.DateFormatPreference
+    <de.jbio.radiowecker.DateFormatPreference
         app:iconSpaceReserved="false"
         app:dependency="showDate"
         app:key="dateFormat"
         app:title="@string/date_format" />
 
-    <com.firebirdberlin.nightdream.DateFormatPreference
+    <de.jbio.radiowecker.DateFormatPreference
         app:iconSpaceReserved="false"
         xmlns:custom="http://schemas.android.com/apk/res-auto"
         app:key="timeFormat"

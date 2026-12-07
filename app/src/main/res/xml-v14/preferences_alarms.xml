@@ -9,7 +9,7 @@
         app:title="@string/alarmVolume"
         app:iconSpaceReserved="false">
 
-        <com.firebirdberlin.nightdream.ui.AlarmVolumePreference
+        <de.jbio.radiowecker.ui.AlarmVolumePreference
             app:iconSpaceReserved="false"
             xmlns:seekbar="http://schemas.android.com/apk/lib/android"
             app:defaultValue="3"

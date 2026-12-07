@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Rilevamento del rumore ambientale</string>
     <string name="ambient_noise_summary">Il rumore ambientale deve prevenire l\'attivazione della modalità notte?</string>
     <string name="animations">Animazioni</string>
-    <string name="app_name">Orologio Notturno</string>
     <string name="appearance">Aspetto</string>
     <string name="auto_brightness">Luminosità automatica</string>
     <string name="autostartForNotificationsSummary">Attiva l\'app quando sono mostrate nuove notifiche</string>

@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">آشکارسازی صدای نابهنجار محیط</string>
     <string name="ambient_noise_summary">آیا صدای زمینه نابهنجار از فعالیت حالت شبانه جلوگیری میکند</string>
     <string name="animations">پویانمایی‌ها</string>
-    <string name="app_name">ساعت شبانه</string>
     <string name="appearance">رخ نما</string>
     <string name="auto_brightness">روشنایی خودکار</string>
     <string name="autostartForNotificationsSummary">هنگامی که اعلان های جدید نشان داده شد، برنامه را فعال کنید.</string>

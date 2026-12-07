@@ -20,7 +20,7 @@
         android:clipToPadding="true"
         android:fillViewport="true"
         android:visibility="visible"
-        tools:context="com.firebirdberlin.nightdream.SetAlarmClockActivity">
+        tools:context="de.jbio.radiowecker.SetAlarmClockActivity">
 
         <LinearLayout
             android:animateLayoutChanges="true"

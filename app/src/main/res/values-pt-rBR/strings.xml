@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Detecção de ruído ambiente</string>
     <string name="ambient_noise_summary">Permitir que qualquer ruído ambiente impeça o modo noturno de ser ativado?</string>
     <string name="animations">Animações</string>
-    <string name="app_name">Relógio Noturno</string>
     <string name="appearance">Aparência</string>
     <string name="auto_brightness">Brilho automático</string>
     <string name="autostartForNotificationsSummary">Ativar o aplicativo ao exibir notificações</string>

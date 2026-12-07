@@ -1,8 +1,10 @@
-# AGENTS.md - Project Guidelines for Nightdream
+# AGENTS.md - Project Guidelines for Radiowecker
 
 ## Project Overview
 
-- Android app (package `com.firebirdberlin.nightdream`, UI classes in `.ui`), written in Java.
+- Android app (package `de.jbio.radiowecker`, UI classes in `.ui`), written in Java.
+- Fork of [Nightdream](https://github.com/firebirdberlin/nightdream) (GPLv3). Never remove
+  or alter existing copyright notices or license headers of upstream files.
 - Do not introduce Kotlin unless explicitly requested.
 - `minSdk 24`, `targetSdk`/`compileSdk 37`. Do not add version checks for API levels <= 24.
 - **Simplify obsolete version checks**: When touching code that contains `Build.VERSION.SDK_INT`
@@ -22,7 +24,8 @@
 - Do not add new dependencies without asking. Prefer libraries already in use:
   Volley (networking), Gson (JSON), Media3/ExoPlayer incl. HLS (audio/radio),
   WorkManager, Flexbox, Material, DataBinding.
-- New source files start with the GPLv3 license header used by neighbouring files.
+- New source files start with the GPLv3 license header used by neighbouring files,
+  with "Radiowecker" as project name and "The Radiowecker contributors" as copyright holder.
 
 ## Build Flavors
 

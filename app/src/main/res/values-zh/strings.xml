@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">環境雜訊偵測</string>
     <string name="ambient_noise_summary">偵測雜訊以防止啟用夜間模式</string>
     <string name="animations">動畫</string>
-    <string name="app_name">夜鐘</string>
     <string name="appearance">样式</string>
     <string name="auto_brightness">自動調節螢幕亮度</string>
     <string name="autostartForNotificationsSummary">显示新通知时激活应用程序。</string>

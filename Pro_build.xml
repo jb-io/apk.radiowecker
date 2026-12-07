@@ -38,35 +38,35 @@
     </condition>
 
     <!-- Copy the configuration file, replacing tokens in the file. -->
-    <property name="config-target-path" value="src/com/firebirdberlin/nightdream"/>
+    <property name="config-target-path" value="src/de/jbio/radiowecker"/>
 
     <copy file="config/Config.java" todir="${config-target-path}"
         overwrite="true" encoding="utf-8">
     <filterset>
      <filter token="CONFIG.LOGGING" value="false"/>
      <filter token="CONFIG.PRO" value="true"/>
-     <filter token="CONFIG.PACKAGENAME" value="com.firebirdberlin.nightdream"/>
+     <filter token="CONFIG.PACKAGENAME" value="de.jbio.radiowecker"/>
     </filterset>
     </copy>
 
     <copy file="config/res/layout/background.xml" todir="res/layout"
         overwrite="true" encoding="utf-8">
     <filterset>
-        <filter token="CONFIG.PACKAGENAME" value="com.firebirdberlin.nightdream"/>
+        <filter token="CONFIG.PACKAGENAME" value="de.jbio.radiowecker"/>
     </filterset>
     </copy>
 
     <copy file="config/res/layout-v9/main.xml" todir="res/layout-v9"
         overwrite="true" encoding="utf-8">
     <filterset>
-        <filter token="CONFIG.PACKAGENAME" value="com.firebirdberlin.nightdream"/>
+        <filter token="CONFIG.PACKAGENAME" value="de.jbio.radiowecker"/>
     </filterset>
     </copy>
 
     <copy file="config/AndroidManifest.xml" todir="."
         overwrite="true" encoding="utf-8">
     <filterset>
-     <filter token="CONFIG.PACKAGENAME" value="com.firebirdberlin.nightdream"/>
+     <filter token="CONFIG.PACKAGENAME" value="de.jbio.radiowecker"/>
      <filter token="CONFIG.APPNAME" value="NightDream"/>
     </filterset>
     </copy>

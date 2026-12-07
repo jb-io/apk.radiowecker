@@ -20,9 +20,9 @@ gitclean:
 	git branch -a --merged remotes/origin/master | grep -v master | grep "remotes/origin/" | cut -d "/" -f 3 | xargs -n 1 git push --delete origin
 
 revoke-permissions:
-	adb shell pm revoke com.firebirdberlin.nightdream android.permission.READ_EXTERNAL_STORAGE
-	adb shell pm revoke com.firebirdberlin.nightdream android.permission.RECORD_AUDIO
-	adb shell pm revoke com.firebirdberlin.nightdream android.permission.ACCESS_COARSE_LOCATION
+	adb shell pm revoke de.jbio.radiowecker android.permission.READ_EXTERNAL_STORAGE
+	adb shell pm revoke de.jbio.radiowecker android.permission.RECORD_AUDIO
+	adb shell pm revoke de.jbio.radiowecker android.permission.ACCESS_COARSE_LOCATION
 
 screenshot:
 	adb shell screencap -p | perl -pe 's/\x0D\x0A/\x0A/g' > screen.png

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<com.firebirdberlin.nightdream.ui.SidePanel
+<de.jbio.radiowecker.ui.SidePanel
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/side_menu_right"
@@ -39,4 +39,4 @@
             android:layout_marginTop="25dp"
             app:srcCompat="@drawable/ic_torch" />
 
-</com.firebirdberlin.nightdream.ui.SidePanel>
+</de.jbio.radiowecker.ui.SidePanel>

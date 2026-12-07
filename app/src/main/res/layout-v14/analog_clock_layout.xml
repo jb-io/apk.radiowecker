@@ -11,7 +11,7 @@
         <!--
                 Date
         -->
-        <com.firebirdberlin.nightdream.ui.WeatherLayout
+        <de.jbio.radiowecker.ui.WeatherLayout
             android:id="@+id/weatherLayout"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -19,7 +19,7 @@
             android:translationY="0px"
             />
 
-        <com.firebirdberlin.nightdream.CustomDigitalClock
+        <de.jbio.radiowecker.CustomDigitalClock
             xmlns:custom="http://schemas.android.com/apk/res-auto"
             android:ellipsize="none"
             android:fontFamily="sans-serif-light"
@@ -41,7 +41,7 @@
         <!--
                 time
         -->
-        <com.firebirdberlin.nightdream.CustomAnalogClock
+        <de.jbio.radiowecker.CustomAnalogClock
             android:id="@+id/analog_clock"
             android:layout_width="match_parent"
             android:layout_height="match_parent"

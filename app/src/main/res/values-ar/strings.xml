@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">الكشف عن الضوضاء المحيطة</string>
     <string name="ambient_noise_summary">هل تريد منع تفعيل الوضع الليلي بواسطة الضوضاء المحيطة؟</string>
     <string name="animations">الرسوم المتحركة</string>
-    <string name="app_name">الساعة الليلية</string>
     <string name="appearance">المظهر</string>
     <string name="auto_brightness">سطوع تلقائي</string>
     <string name="autostartForNotificationsSummary">قم بتنشيط التطبيق عند ظهور إشعارات جديدة</string>

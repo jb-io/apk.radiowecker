@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Бука околине</string>
     <string name="ambient_noise_summary">Да ли бука околине спречава активирање ноћног начина рада</string>
     <string name="animations">Анимације</string>
-    <string name="app_name">Noćni sat</string>
     <string name="appearance">Izgled</string>
     <string name="auto_brightness">Automatsko osvetljenje</string>
     <string name="autostartForNotificationsSummary">Activate the app when new notifications are shown.</string>

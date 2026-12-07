@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Ambient noise detection</string>
     <string name="ambient_noise_summary">Shall ambient noise prevent the night mode to be activated?</string>
     <string name="animations">Animasi</string>
-    <string name="app_name">Night Clock</string>
     <string name="appearance">Appearance</string>
     <string name="auto_brightness">Auto brightness</string>
     <string name="autostartForNotificationsSummary">Activate the app when new notifications are shown.</string>

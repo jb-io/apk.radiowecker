@@ -13,7 +13,7 @@
     android:tag="custom"
     tools:targetApi="honeycomb">
 
-    <com.firebirdberlin.nightdream.ui.ClockLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    <de.jbio.radiowecker.ui.ClockLayout xmlns:android="http://schemas.android.com/apk/res/android"
         android:id="@+id/clockLayout"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -25,7 +25,7 @@
         android:translationY="0sp"
         tools:targetApi="honeycomb">
 
-    </com.firebirdberlin.nightdream.ui.ClockLayout>
+    </de.jbio.radiowecker.ui.ClockLayout>
 
     <LinearLayout
         android:id="@+id/preferencesContainer"

@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Détection du bruit ambiant</string>
     <string name="ambient_noise_summary">Le bruit ambiant devrait-il prévenir l\'activation du mode nuit ?</string>
     <string name="animations">Animations</string>
-    <string name="app_name">Horloge nocturne</string>
     <string name="appearance">Apparence</string>
     <string name="auto_brightness">Luminosité automatique</string>
     <string name="autostartForNotificationsSummary">Activer cette application lors de notification</string>

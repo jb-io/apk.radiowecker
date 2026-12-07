@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">זיהוי קול עמום</string>
     <string name="ambient_noise_summary">האם קול עמום אמור למנוע את מצב לילה </string>
     <string name="animations">אנימציות</string>
-    <string name="app_name">שעון לילה</string>
     <string name="appearance">מראה</string>
     <string name="auto_brightness">בהירות אוטומטית</string>
     <string name="autostartForNotificationsSummary">Activate the app when new notifications are shown.</string>

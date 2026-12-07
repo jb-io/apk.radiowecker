@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Виявлення стороннього шуму</string>
     <string name="ambient_noise_summary">Вимикати нічний режим при наявності стороннього шуму?</string>
     <string name="animations">Анімації</string>
-    <string name="app_name">Нічний годинник</string>
     <string name="appearance">Вигляд</string>
     <string name="auto_brightness">Автояскравість</string>
     <string name="autostartForNotificationsSummary">Активувати програму при появі нових сповіщень.</string>

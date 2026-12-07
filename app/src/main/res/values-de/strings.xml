@@ -55,7 +55,6 @@ OR
     <string name="ambient_noise">Umgebungslautstärke messen</string>
     <string name="ambient_noise_summary">Verhindert das Abschalten bei Umgebungsgeräuschen.</string>
     <string name="animations">Animationen</string>
-    <string name="app_name">Nachtuhr</string>
     <string name="appearance">Aussehen</string>
     <string name="auto_brightness">Automatische Helligkeit</string>
     <string name="autostartForNotificationsSummary">Die App bei neuen Benachrichtigungen starten.</string>

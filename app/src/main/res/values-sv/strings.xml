@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Känn av bakgrundsljud</string>
     <string name="ambient_noise_summary">Ska bakgrundsljud förhindra att nattklocka aktiveras?</string>
     <string name="animations">Animeringar</string>
-    <string name="app_name">Nattklocka</string>
     <string name="appearance">Utseende</string>
     <string name="auto_brightness">Automatisk ljusstyrka</string>
     <string name="autostartForNotificationsSummary">Aktivera appen då nya meddelanden visas.</string>

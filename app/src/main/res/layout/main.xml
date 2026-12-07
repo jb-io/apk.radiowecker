@@ -16,7 +16,7 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent">
 
-            <com.firebirdberlin.nightdream.ui.background.ImageViewExtended
+            <de.jbio.radiowecker.ui.background.ImageViewExtended
                 android:id="@+id/background_view"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
@@ -26,7 +26,7 @@
                 android:contentDescription="Background Image"
                 tools:ignore="HardcodedText" />
 
-            <com.firebirdberlin.nightdream.ui.background.ImageViewExtended
+            <de.jbio.radiowecker.ui.background.ImageViewExtended
                 android:id="@+id/background_view2"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
@@ -102,7 +102,7 @@
                     android:layout_weight="1"
                     android:orientation="horizontal">
 
-                    <com.firebirdberlin.nightdream.ui.BatteryIconView
+                    <de.jbio.radiowecker.ui.BatteryIconView
                         android:id="@+id/batteryIconView"
                         android:ellipsize="end"
                         android:fontFamily="monospace"
@@ -138,7 +138,7 @@
             android:layout_height="0dp"
             android:layout_weight="1">
 
-            <com.firebirdberlin.nightdream.ui.ClockLayoutContainer
+            <de.jbio.radiowecker.ui.ClockLayoutContainer
                 android:id="@+id/clockLayoutContainer"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent">
@@ -146,7 +146,7 @@
                 <!--
                     date and time
                 -->
-                <com.firebirdberlin.nightdream.ui.ClockLayout
+                <de.jbio.radiowecker.ui.ClockLayout
                     android:id="@+id/clockLayout"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -155,19 +155,19 @@
                     android:orientation="vertical"
                     android:translationX="0dp"
                     android:translationY="0dp" />
-            </com.firebirdberlin.nightdream.ui.ClockLayoutContainer>
+            </de.jbio.radiowecker.ui.ClockLayoutContainer>
 
             <include layout="@layout/side_panel_left" />
             <include layout="@layout/side_panel_right" />
         </FrameLayout>
 
-        <com.firebirdberlin.nightdream.ui.BottomPanelLayout
+        <de.jbio.radiowecker.ui.BottomPanelLayout
             android:id="@+id/bottomPanel"
             android:layout_width="match_parent"
             android:layout_height="60dp"/>
     </LinearLayout>
 
-    <com.firebirdberlin.nightdream.ui.NotificationPreviewLayout
+    <de.jbio.radiowecker.ui.NotificationPreviewLayout
         android:id="@+id/notification_preview"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

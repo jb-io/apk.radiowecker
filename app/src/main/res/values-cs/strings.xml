@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Detekce zvuků v okolí</string>
     <string name="ambient_noise_summary">Chcete aby zvuky z okolí zařízení zabránili zapnutí nočního režimu?</string>
     <string name="animations">Animace</string>
-    <string name="app_name">Noční hodiny</string>
     <string name="appearance">Vzhled</string>
     <string name="auto_brightness">Automatický jas</string>
     <string name="autostartForNotificationsSummary">Aktivovat aplikaci, když jsou zobrazena nová oznámení</string>

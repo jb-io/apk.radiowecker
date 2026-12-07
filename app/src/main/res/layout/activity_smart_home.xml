@@ -10,7 +10,7 @@
     android:fillViewport="true"
     android:visibility="visible"
     android:fitsSystemWindows="true"
-    tools:context="com.firebirdberlin.nightdream.SmartHomeActivity">
+    tools:context="de.jbio.radiowecker.SmartHomeActivity">
 
     <LinearLayout
         android:animateLayoutChanges="true"

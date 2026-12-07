@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">ตรวจจับเสียง</string>
     <string name="ambient_noise_summary">เสียงรอบข้างจะทำให้ไม่สามารถเปิดใช้งานโหมดกลางคืนได้หรือไม่</string>
     <string name="animations">แอนิเมชัน</string>
-    <string name="app_name">โหมดกลางคืน</string>
     <string name="appearance">ปรับเปลี่ยนหน้าตา</string>
     <string name="auto_brightness">ปรับแสงสว่าง</string>
     <string name="autostartForNotificationsSummary">เปิดใช้งานแอปเมื่อมีการแสดงการแจ้งเตือนใหม่</string>

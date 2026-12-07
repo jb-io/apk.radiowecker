@@ -263,7 +263,7 @@
         <receiver android:name=".receivers.ScheduledAutoStartReceiver"
             android:exported="false">
             <intent-filter>
-                <action android:name="com.firebirdberlin.nightdream.ACTION_START_SCHEDULED" />
+                <action android:name="de.jbio.radiowecker.ACTION_START_SCHEDULED" />
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
@@ -276,16 +276,16 @@
             android:exported="false">
 
             <intent-filter>
-                <action android:name="com.firebirdberlin.nightdream.ACTION_SNOOZE_ALARM" />
-                <action android:name="com.firebirdberlin.nightdream.ACTION_STOP_ALARM" />
-                <action android:name="com.firebirdberlin.nightdream.ACTION_SKIP_ALARM" />
+                <action android:name="de.jbio.radiowecker.ACTION_SNOOZE_ALARM" />
+                <action android:name="de.jbio.radiowecker.ACTION_STOP_ALARM" />
+                <action android:name="de.jbio.radiowecker.ACTION_SKIP_ALARM" />
             </intent-filter>
         </receiver>
 
         <receiver android:name=".receivers.WakeUpReceiver"
             android:exported="false">
             <intent-filter>
-                <action android:name="com.firebirdberlin.nightdream.WAKEUP" />
+                <action android:name="de.jbio.radiowecker.WAKEUP" />
             </intent-filter>
         </receiver>
         <receiver
@@ -367,7 +367,7 @@
 
         <meta-data
             android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME"
-            android:value="com.firebirdberlin.nightdream.CastOptionsProvider" />
+            android:value="de.jbio.radiowecker.CastOptionsProvider" />
     </application>
 
 </manifest>

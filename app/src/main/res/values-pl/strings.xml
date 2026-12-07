@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Wykrywanie dzwięków otoczenia</string>
     <string name="ambient_noise_summary">Czy wykrywnie dzwięków otoczenia ma być aktywne w nocy</string>
     <string name="animations">Animacje</string>
-    <string name="app_name">Nocny zegar</string>
     <string name="appearance">Wygląd</string>
     <string name="auto_brightness">Auto jasność</string>
     <string name="autostartForNotificationsSummary">Aktywuj aplikację, gdy wyświetlone zostanie nowe powiadomienie</string>

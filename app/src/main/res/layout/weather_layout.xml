@@ -52,7 +52,7 @@
             android:layout_height="wrap_content"
             android:orientation="horizontal">
 
-                <com.firebirdberlin.nightdream.ui.DirectionIconView
+                <de.jbio.radiowecker.ui.DirectionIconView
                     android:id="@+id/iconWindDirection"
                     android:layout_width="wrap_content"
                     android:layout_height="match_parent"

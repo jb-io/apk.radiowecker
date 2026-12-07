@@ -7,14 +7,14 @@
 <!--
         time
 -->
-    <com.firebirdberlin.nightdream.ui.CustomDigitalFlipClock
+    <de.jbio.radiowecker.ui.CustomDigitalFlipClock
         android:id="@+id/time_layout"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:orientation="horizontal"
         android:padding="0px">
-    </com.firebirdberlin.nightdream.ui.CustomDigitalFlipClock>
+    </de.jbio.radiowecker.ui.CustomDigitalFlipClock>
 <!--
     Date
 -->
@@ -25,7 +25,7 @@
         android:layout_gravity="center"
         android:orientation="vertical">
 
-        <com.firebirdberlin.nightdream.CustomDigitalClock
+        <de.jbio.radiowecker.CustomDigitalClock
             xmlns:custom="http://schemas.android.com/apk/res-auto"
             android:id="@+id/date"
             android:layout_width="wrap_content"
@@ -43,7 +43,7 @@
             custom:format12Hr="dd. MMMM yyyy"
             custom:format24Hr="dd. MMMM yyyy"/>
 
-        <com.firebirdberlin.nightdream.ui.WeatherLayout
+        <de.jbio.radiowecker.ui.WeatherLayout
             android:id="@+id/weatherLayout"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -51,7 +51,7 @@
             android:visibility="gone"
             />
 
-        <com.firebirdberlin.nightdream.ui.WeatherLayout
+        <de.jbio.radiowecker.ui.WeatherLayout
             xmlns:weather="weather"
             android:id="@+id/weatherLayout2"
             android:layout_gravity="center"

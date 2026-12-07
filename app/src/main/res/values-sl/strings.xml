@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Zaznavanje zvoka ozadja</string>
     <string name="ambient_noise_summary">Ali naj zvok v ozadju prepreči izvajanje v night mode?</string>
     <string name="animations">Animacije</string>
-    <string name="app_name">Nočna ura</string>
     <string name="appearance">Izgled</string>
     <string name="auto_brightness">Avtomatska osvetlitev</string>
     <string name="autostartForNotificationsSummary">Activate the app when new notifications are shown.</string>

@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Környezeti zaj észlelése</string>
     <string name="ambient_noise_summary">Akadályozza meg a környezeti zaj az éjszakai üzemmód aktiválódását?</string>
     <string name="animations">Animációk</string>
-    <string name="app_name">Éjszakai óra</string>
     <string name="appearance">Kinézet</string>
     <string name="auto_brightness">Automatikus fényerő</string>
     <string name="autostartForNotificationsSummary">Új értesítések megjelenésekor aktiválja az alkalmazást.</string>

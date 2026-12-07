@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Omgevingsgeluiddetectie</string>
     <string name="ambient_noise_summary">Moet omgevingsgeluid de nachtmodus verhinderen?</string>
     <string name="animations">Animaties</string>
-    <string name="app_name">Nachtklok</string>
     <string name="appearance">Uiterlijk</string>
     <string name="auto_brightness">Automatische helderheid</string>
     <string name="autostartForNotificationsSummary">Activeer de app als nieuwe berichten getoond worden</string>

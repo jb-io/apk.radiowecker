@@ -26,18 +26,18 @@
             android:layout_height="0dp"
             android:layout_weight="1"/>
 
-        <com.firebirdberlin.nightdream.ui.ColorPrefWidgetView
+        <de.jbio.radiowecker.ui.ColorPrefWidgetView
             android:id="@+id/colorPickerHours"
             android:layout_width="30dp"
             android:layout_height="30dp"
             />
-        <com.firebirdberlin.nightdream.ui.ColorPrefWidgetView
+        <de.jbio.radiowecker.ui.ColorPrefWidgetView
             android:id="@+id/colorPickerMinutes"
             android:layout_width="30dp"
             android:layout_height="30dp"
             android:layout_marginLeft="8dp"
             />
-        <com.firebirdberlin.nightdream.ui.ColorPrefWidgetView
+        <de.jbio.radiowecker.ui.ColorPrefWidgetView
             android:id="@+id/colorPickerSeconds"
             android:layout_width="30dp"
             android:layout_height="30dp"

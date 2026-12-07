@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise">Dò tiếng ồn</string>
     <string name="ambient_noise_summary">Tiếng ồn xung quanh sẽ ngăn không cho chế độ ban đêm được kích hoạt?</string>
     <string name="animations">Hiệu ứng động</string>
-    <string name="app_name">Đồng hồ ban đêm</string>
     <string name="appearance">Hiển thị</string>
     <string name="auto_brightness">Độ sáng tự động</string>
     <string name="autostartForNotificationsSummary">Kích hoạt ứng dụng khi thông báo mới được hiển thị.</string>

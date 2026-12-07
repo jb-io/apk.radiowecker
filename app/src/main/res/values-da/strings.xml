@@ -45,7 +45,6 @@ OR
     <string name="ambient_noise"> Detektion af omgivelsesstøj</string>
     <string name="ambient_noise_summary">Skal omgivelsesstøj forhindre aktivering af Night mode</string>
     <string name="animations">Animationer</string>
-    <string name="app_name">Night Clock</string>
     <string name="appearance">Udseende</string>
     <string name="auto_brightness">Auto lysstyrke</string>
     <string name="autostartForNotificationsSummary">Aktiver app når der er ny notifikation</string>

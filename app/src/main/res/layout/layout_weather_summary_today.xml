@@ -115,7 +115,7 @@
             android:gravity="start|center_vertical"
             android:orientation="horizontal">
 
-            <com.firebirdberlin.nightdream.ui.DirectionIconView
+            <de.jbio.radiowecker.ui.DirectionIconView
                 android:id="@+id/summaryWindDirection"
                 android:layout_width="16dp"
                 android:layout_height="16dp" />

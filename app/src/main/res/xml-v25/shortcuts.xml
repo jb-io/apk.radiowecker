@@ -10,13 +10,13 @@
 
         <intent
             android:action="android.intent.action.MAIN"
-            android:targetClass="com.firebirdberlin.nightdream.NightDreamActivity"
-            android:targetPackage="com.firebirdberlin.nightdream" />
+            android:targetClass="de.jbio.radiowecker.NightDreamActivity"
+            android:targetPackage="de.jbio.radiowecker" />
 
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetClass="com.firebirdberlin.nightdream.PreferencesActivity"
-            android:targetPackage="com.firebirdberlin.nightdream" />
+            android:targetClass="de.jbio.radiowecker.PreferencesActivity"
+            android:targetPackage="de.jbio.radiowecker" />
     </shortcut>
 
     <shortcut
@@ -29,13 +29,13 @@
 
         <intent
             android:action="android.intent.action.MAIN"
-            android:targetClass="com.firebirdberlin.nightdream.NightDreamActivity"
-            android:targetPackage="com.firebirdberlin.nightdream" />
+            android:targetClass="de.jbio.radiowecker.NightDreamActivity"
+            android:targetPackage="de.jbio.radiowecker" />
 
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetClass="com.firebirdberlin.nightdream.WeatherForecastActivity"
-            android:targetPackage="com.firebirdberlin.nightdream" />
+            android:targetClass="de.jbio.radiowecker.WeatherForecastActivity"
+            android:targetPackage="de.jbio.radiowecker" />
     </shortcut>
 
     <shortcut
@@ -48,12 +48,12 @@
 
         <intent
             android:action="android.intent.action.MAIN"
-            android:targetClass="com.firebirdberlin.nightdream.NightDreamActivity"
-            android:targetPackage="com.firebirdberlin.nightdream" />
+            android:targetClass="de.jbio.radiowecker.NightDreamActivity"
+            android:targetPackage="de.jbio.radiowecker" />
 
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetClass="com.firebirdberlin.nightdream.SetAlarmClockActivity"
-            android:targetPackage="com.firebirdberlin.nightdream" />
+            android:targetClass="de.jbio.radiowecker.SetAlarmClockActivity"
+            android:targetPackage="de.jbio.radiowecker" />
     </shortcut>
 </shortcuts>

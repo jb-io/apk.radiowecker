@@ -28,7 +28,7 @@ def isMediaLocationEnabled() {
 }
 
 android {
-    namespace = 'com.firebirdberlin.nightdream'
+    namespace = 'de.jbio.radiowecker'
     compileSdk = 37
 
     flavorDimensions "version"
@@ -48,7 +48,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "com.firebirdberlin.nightdream"
+        applicationId "de.jbio.radiowecker"
         minSdk 24
         targetSdk 37
         versionCode 371
@@ -59,7 +59,7 @@ android {
         boolean enableMediaLocation = isMediaLocationEnabled()
         buildConfigField "boolean", "ENABLE_MEDIA_LOCATION", "${enableMediaLocation}"
         manifestPlaceholders = [
-            mediaLocationPermission: enableMediaLocation ? "android.permission.ACCESS_MEDIA_LOCATION" : "com.firebirdberlin.nightdream.MEDIA_LOCATION_DISABLED"
+            mediaLocationPermission: enableMediaLocation ? "android.permission.ACCESS_MEDIA_LOCATION" : "de.jbio.radiowecker.MEDIA_LOCATION_DISABLED"
         ]
         vectorDrawables.useSupportLibrary = true
 
