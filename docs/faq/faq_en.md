@@ -6,9 +6,8 @@
 
 ## Where do I find support ?
 
-If your question is not listed here, please try to post it to the
-[public mailing list](https://groups.google.com/d/forum/night-clock):
- [night-clock@googlegroups.com](mailto:night-clock@googlegroups.com).
+If your question is not listed here, please open an issue in the
+[Radiowecker repository](https://github.com/jb-io/apk.radiowecker/issues).
 
 ## Table of Contents
   * [Ads](#ads)
@@ -22,12 +21,6 @@ If your question is not listed here, please try to post it to the
      * [Custom fonts](#custom-fonts)
      * [What do the markings in the calendar mean?](#what-do-the-markings-in-the-calendar-mean-)
      * [Where have the night mode and flashlight icons moved?](#where-have-the-night-mode-and-flashlight-icons-moved)
-  * [Weather](#weather)
-     * [Weather status line](#weather-status-line)
-     * [Weather preferences](#weather-preferences)
-     * [Location search dialog](#location-search-dialog)
-     * [5-day weather forecast](#5-day-weather-forecast)
-     * [Weather data is not shown](#weather-data-is-not-shown)
   * [Web Radio](#web-radio)
      * [How to play a radio stream](#how-to-play-a-radio-stream)
      * [How to remove or edit a radio station button](#how-to-remove-or-edit-a-radio-station-button)
@@ -72,9 +65,8 @@ If your question is not listed here, please try to post it to the
 
 ### How do I remove the ads ?
 
-Night Clock does not show any advertisements, neither in the free version nor in the paid versions.
-If you observe any ads check the other apps on your device. I don't want to contribute to a world
-which is full of ads in all possible situations of life.
+Radiowecker does not show any advertisements. If you observe any ads check the other apps on
+your device.
 
 [Top](#table-of-contents)
 
@@ -99,7 +91,7 @@ or disabled in the options.
 
 ### The interface is locked
 
-If Night Clock shows a padlock symbol in the top left corner instead of the
+If Radiowecker shows a padlock symbol in the top left corner instead of the
 menu icon (aka burger icon) the user interface is locked. In order to unlock
 simply long press the lock icon. Vice versa the user interface is locked by
 long pressing the menu icon.
@@ -127,62 +119,6 @@ A dot on a day indicates a recurring event. If the color matches the highlight c
 ### Where have the night mode and flashlight icons moved?
 
 The night mode and flashlight (torch) icons have moved to the **right-side menu**. You can access them by **swiping left** anywhere on the main screen to open the side panel.
-
-[Top](#table-of-contents)
-
-## Weather
-
-Screenshot                                      | Description
-------------------------------------------------|-----------------------
-![Preferences](weather_status_300.png)          | Weather status line
-![Preferences](weather_settings_300.png)        | Weather preferences
-![Preferences](weather_location_search_300.png) | Location search dialog
-![Preferences](weather_forecast_300.png)        | 5-day weather forecast
-
-### Weather status line
-
-Shows the current temperature and optionally the wind direction and wind speed.
-The weather data is updated approximately once an hour if the app is in the
-foreground.
-
-### Weather preferences
-
-Allows to configure what is shown in the status line. If you leave the weather
-location blank the app needs the permission to read your current (coarse)
-location.
-
-The default weather provider is [OpenWeather](http://www.openweathermap.org).
-The weather provider [Dark Sky](http://www.darksky.net) will shut down its
-service end of 2021.
-
-### Location search dialog
-
-You can search for a location yourself. In this case you can revoke the
-permission for location access safely.
-
-### 5-day weather forecast
-
-The headline shows the current location which is especially useful if it
-was detected automatically.
-
-The following information shown
- - temperature (apparent temperature)
- - wind direction and wind speed
- - cloud coverage in *%*
- - humidity in *%*
- - 3 hour rain volume in *mm* (only if rain is expected)
-
-### Weather data is not shown
-
-Weather data may not be shown for several reasons.
-* These are not displayed if outdated for more than 8 hours (e.g. in flight
-  mode).
-* The current location cannot be retrieved:
-  - Can you retrieve weather information, when defining the location manually ?
-  - Please grant permissions for accessing the location (Android 6+)
-  - Please check if your location services are activated (e.g. battery saving
-    or high accuracy)
-* The network may not be connected. Check your network connection.
 
 [Top](#table-of-contents)
 
@@ -246,18 +182,15 @@ Always on supplements the autostart in the event that no power source is connect
 
 ## Night mode
 
-Night Clock has two modes of operation: day mode and night mode.
+Radiowecker has two modes of operation: day mode and night mode.
 
 The night mode has the following features:
 * You can set different colors.
 * There is no automatic brightness control. The display brightness is set to a fixed value, even
   if the automatic brightness feature is enabled.
 * The display may be switched off. The display is switched back on if the luminosity exceeds a
-  predefined value (default: 20 lux). If the ambient noise detection is activated, then noise will
-  also re-activate the screen. Noise may also slightly increase the brightness of the display in
-  both of the modes.
-* The night mode can be activated automatically as soon as it gets dark (and silent if ambient
-  noise detection is active). Other modes of activation are *scheduled* and *manual*. These are
+  predefined value (default: 20 lux).
+* The night mode can be activated automatically as soon as it gets dark. Other modes of activation are *scheduled* and *manual*. These are
   meant for devices which do not have a light sensor. If you want to benefit from the automatic
   brightness control you should leave the night mode activation settings at *automatic*.
 
@@ -325,7 +258,7 @@ Shows the mobile background.
 
 ### Gradient
 
-Zeigt eine dunklen Farbverlauf als Hintergrund an.
+Shows a dark gradient as background.
 
 #### Can I choose the color for gradient?
 
@@ -349,10 +282,9 @@ It is currently not possible to select individual images for the slideshow.
 
 #### How can I select images
 
-For Android Lollipop (version 5.0) and above a folder can be selected for displaying images.
+A folder can be selected for displaying images.
 It is currently not possible to select individual images for the slide show.
 It is recommended to create your own folder and copy the images you like for the slide show into this folder.
-For Android Versions below Lollipop the device's photo directory is selected automatically.
 
 #### The slide show appears with a delay at app startup
 
@@ -373,8 +305,6 @@ If so, a black background is shown instead of a slideshow during the night.
 #### EXIF information is not displayed
 
 Please check whether EXIF information is included in the displayed JPG image.
-To determine the location from the EXIF information the Google Play Services are required.
-Some Android distributions may not have these preinstalled.
 
 [Top](#table-of-contents)
 
@@ -399,7 +329,7 @@ through the notification center.
 ### How do I activate the media control?
 
 The media control notifications can be activated in the app preferences in the notifications section.
-If a compatible app is running in the background (e.g. Google Play Music, Spotify, Amazon Music,
+If a compatible app is running in the background (e.g. Spotify, Amazon Music,
 Pulsar, MyBob etc.) the media control is displayed below the clock.
 
 ### The media control is not displayed

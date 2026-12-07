@@ -4,13 +4,11 @@
 Translations wanted !
 =====================
 
-If you want to contribute a translation to NightDream
+If you want to contribute a translation to Radiowecker
 simply follow these steps
 
  -> Edit the strings in this file
- -> Send your file to stefan.fruhner@googlemail.com.
-OR
- -> Open a pull request on Github.
+ -> Open a pull request at https://github.com/jb-io/apk.radiowecker
 
  Please preserve the xml tags and the utf8 encoding.
 -->
@@ -185,7 +183,6 @@ OR
     <string name="import_preferences_success">Inställningarna har importerats.</string>
     <string name="inner_circle_radius">Radie för inre cirkel</string>
     <string name="length">Längd</string>
-    <string name="mailing_list">Publik mailinglista</string>
     <string name="manage_permissions">hantera rättigheter</string>
     <string name="maxBrightness">Högsta ljusstyrka</string>
     <string name="maxBrightnessBattery">Högsta ljusstyrka vid batteridrift</string>
@@ -246,9 +243,6 @@ OR
     <string name="options_stop_alarms_slider">slider</string>
     <string name="options_stop_alarms_tap">Tryck</string>
     <string name="options_stop_alarms_title">Gest för att stänga alarm</string>
-    <string name="other_apps">Andra appar</string>
-    <string name="other_apps_tinytimetracker">TinyTimeTracker</string>
-    <string name="other_apps_tinytimetracker_summary">Följ din dagliga arbetstid.</string>
     <string name="outer_circle_radius">Cirkelns yttre diameter</string>
     <string name="outer_circle_width">Cirkelns yttre bredd</string>
     <string-array name="particleEffectEntries">

@@ -4,13 +4,11 @@
 Translations wanted !
 =====================
 
-If you want to contribute a translation to NightDream
+If you want to contribute a translation to Radiowecker
 simply follow these steps
 
  -> Edit the strings in this file
- -> Send your file to stefan.fruhner@googlemail.com.
-OR
- -> Open a pull request on Github.
+ -> Open a pull request at https://github.com/jb-io/apk.radiowecker
 
  Please preserve the xml tags and the utf8 encoding.
 -->
@@ -185,7 +183,6 @@ OR
     <string name="import_preferences_success">Nastavení byla úspěšně importována.</string>
     <string name="inner_circle_radius">Poloměr vnitřního kruhu</string>
     <string name="length">Délka</string>
-    <string name="mailing_list">Veřejný e-mailový seznam</string>
     <string name="manage_permissions">Spravovat oprávnění</string>
     <string name="maxBrightness">Maximální jas</string>
     <string name="maxBrightnessBattery">Maximální jas na baterii</string>
@@ -246,9 +243,6 @@ OR
     <string name="options_stop_alarms_slider">posuvník</string>
     <string name="options_stop_alarms_tap">ťuknutí</string>
     <string name="options_stop_alarms_title">Gesto pro zastavení budíku</string>
-    <string name="other_apps">Ostatní aplikace</string>
-    <string name="other_apps_tinytimetracker">TinyTimeTracker</string>
-    <string name="other_apps_tinytimetracker_summary">Sledocat váš denní pracovní režim.</string>
     <string name="outer_circle_radius">Poloměr vnějšího kruhu</string>
     <string name="outer_circle_width">Tloušťka vnějšího kruhu</string>
     <string-array name="particleEffectEntries">

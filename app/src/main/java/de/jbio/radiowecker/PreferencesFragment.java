@@ -112,6 +112,7 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
 
     public static final String TAG = "PreferencesFragment";
     public static final String PREFS_KEY = "NightDream preferences";
+    private static final String REPOSITORY_URL = "https://github.com/jb-io/apk.radiowecker";
     private final Handler handler = new Handler(Looper.getMainLooper());
     private Vector<AlertDialog> dialogs = new Vector<>();
     Snackbar snackbar;
@@ -660,7 +661,7 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
         Preference bugReport = findPreference("bug_report");
         if (bugReport != null) {
             bugReport.setOnPreferenceClickListener(preference -> {
-                sendEmail("Bug report: version " + BuildConfig.VERSION_NAME);
+                openNewIssue("Bug report: version " + BuildConfig.VERSION_NAME);
                 return true;
             });
         }
@@ -668,7 +669,7 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
         Preference featureRequest = findPreference("feature_request");
         if (featureRequest != null) {
             featureRequest.setOnPreferenceClickListener(preference -> {
-                sendEmail("Feature request");
+                openNewIssue("Feature request");
                 return true;
             });
         }
@@ -795,7 +796,7 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
     }
 
     private void recommendApp() {
-        String body = "https://firebirdberlin.github.io/nightdream/";
+        String body = REPOSITORY_URL;
         String subject = getResources().getString(R.string.recommend_app_subject);
         String description = getResources().getString(R.string.recommend_app_desc);
         Intent sharingIntent = new Intent(Intent.ACTION_SEND);
@@ -1159,17 +1160,15 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
         );
     }
 
-    private void sendEmail(String subject) {
-        String body = getDeviceInfo();
-        String uriString = "mailto:night-clock@googlegroups.com" +
-                "?subject=" + Uri.encode(subject) +
-                "&body=" + Uri.encode(body);
-        Intent intent = new Intent(Intent.ACTION_SENDTO);
-        intent.setData(Uri.parse(uriString));
+    private void openNewIssue(@NonNull String title) {
+        String uriString = REPOSITORY_URL + "/issues/new" +
+                "?title=" + Uri.encode(title) +
+                "&body=" + Uri.encode(getDeviceInfo());
+        Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(uriString));
         try {
             startActivity(intent);
         } catch (ActivityNotFoundException ex) {
-            Toast.makeText(mContext, "There are no email clients installed.", Toast.LENGTH_SHORT).show();
+            Log.w(TAG, "No app found to open the issue tracker", ex);
         }
     }
 

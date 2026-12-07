@@ -4,13 +4,11 @@
 Translations wanted !
 =====================
 
-If you want to contribute a translation to NightDream
+If you want to contribute a translation to Radiowecker
 simply follow these steps
 
  -> Edit the strings in this file
- -> Send your file to stefan.fruhner@googlemail.com.
-OR
- -> Open a pull request on Github.
+ -> Open a pull request at https://github.com/jb-io/apk.radiowecker
 
  Please preserve the xml tags and the utf8 encoding.
 -->
@@ -185,7 +183,6 @@ OR
     <string name="import_preferences_success">设置导入成功。</string>
     <string name="inner_circle_radius">内圆半径</string>
     <string name="length">长度</string>
-    <string name="mailing_list">公共邮件列表</string>
     <string name="manage_permissions">管理权限</string>
     <string name="maxBrightness">最高螢幕亮度</string>
     <string name="maxBrightnessBattery">充電時最高螢幕亮度</string>
@@ -246,9 +243,6 @@ OR
     <string name="options_stop_alarms_slider">滑塊</string>
     <string name="options_stop_alarms_tap">轻敲</string>
     <string name="options_stop_alarms_title">停止闹钟的手势</string>
-    <string name="other_apps">其他應用</string>
-    <string name="other_apps_tinytimetracker">TinyTimeTracker</string>
-    <string name="other_apps_tinytimetracker_summary">追蹤你的日常工作時間。</string>
     <string name="outer_circle_radius">外圆半径</string>
     <string name="outer_circle_width">外圆宽度</string>
     <string-array name="particleEffectEntries">

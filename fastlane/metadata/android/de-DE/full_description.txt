@@ -1,0 +1,47 @@
+<b>Radiowecker</b><br/>
+Eine Open-Source-Tischuhr mit Bildschirmschoner und Radiowecker, ideal für Tag und Nacht. Die App zeigt eine Digitaluhr mit automatischer Helligkeit, Akkustand, Datum und Benachrichtigungen. Der Nachtmodus sorgt für ein dunkles Display (echtes Schwarz auf AMOLED). Radiowecker basiert auf Nightdream von Stefan Fruhner.
+<br/><br/>
+<b>Individuelles Design</b><br/>
+Farben, Schriftarten und analoge Zifferblätter lassen sich anpassen. Die Größe der Uhr wird per Zwei-Finger-Zoom geändert. Zeigen Sie einen Kalender, eigene Fotos als Diashow oder einen RSS-Nachrichtenticker an.
+<br/><br/>
+<b>Widgets</b><br/>
+Fügen Sie ein Uhr-Widget zum Startbildschirm hinzu.
+<br/><br/>
+<b>Bildschirmschoner (Daydream)</b><br/>
+Als Bildschirmschoner nutzbar. Der Bildschirm kann sich nachts abschalten und bei Licht wieder einschalten.
+<br/><br/>
+<b>Wecker &amp; Radio</b><br/>
+Stellen Sie schnelle Wecker per Wischgeste. Hören Sie Internetradio, auch Streams aus dem lokalen Netzwerk, und lassen Sie sich davon wecken. Die App kann das WLAN für unterbrechungsfreies Streaming verwalten.
+<br/><br/>
+<b>Akkustatus</b><br/>
+Sehen Sie die geschätzte Zeit bis zur vollständigen Ladung.
+<br/><br/>
+<b>Benachrichtigungen</b><br/>
+Zeigt Benachrichtigungen Ihrer Lieblings-Apps an (erfordert Benachrichtigungszugriff).
+<br/><br/>
+<b>Weitere Funktionen</b><br/>
+<ul>
+  <li>Integrierte Taschenlampe.</li>
+</ul>
+<br/><br/>
+<b>Frei &amp; Open Source</b><br/>
+Radiowecker ist freie Open-Source-Software (GPLv3) ohne Werbung. Alle Funktionen sind kostenlos verfügbar.
+<br/><br/>
+<b>Berechtigungen:</b><br/>
+<ul>
+  <li><b>FOREGROUND_SERVICE:</b> Radio im Hintergrund abspielen.</li>
+  <li><b>MODIFY_AUDIO_SETTINGS:</b> Gerät im Nachtmodus stummschalten.</li>
+  <li><b>WAKE_LOCK:</b> Bildschirm eingeschaltet lassen oder Gerät für Wecker aufwecken.</li>
+  <li><b>READ_EXTERNAL_STORAGE:</b> Eigene Hintergrundbilder verwenden.</li>
+  <li><b>INTERNET &amp; ACCESS_NETWORK_STATE:</b> Radiostreams abspielen und RSS-Feeds laden.</li>
+  <li><b>ACCESS_LOCAL_NETWORK:</b> Radiostreams aus dem lokalen Netzwerk abspielen.</li>
+  <li><b>READ_CALENDAR:</b> Termine im Kalender-Layout hervorheben.</li>
+  <li><b>RECEIVE_BOOT_COMPLETED:</b> Wecker nach einem Neustart neu planen.</li>
+  <li><b>VIBRATE:</b> Vibration beim Wecken.</li>
+  <li><b>SET_ALARM, USE_EXACT_ALARM &amp; SCHEDULE_EXACT_ALARM:</b> Wecker stellen.</li>
+  <li><b>POST_NOTIFICATIONS:</b> Wecker-Benachrichtigungen anzeigen.</li>
+  <li><b>READ_MEDIA_AUDIO:</b> Eigene Wecktöne verwenden.</li>
+  <li><b>SYSTEM_ALERT_WINDOW:</b> Uhr über anderen Apps anzeigen.</li>
+  <li><b>FLASHLIGHT:</b> Taschenlampe verwenden.</li>
+  <li><b>ACCESS_NOTIFICATION_POLICY:</b> „Bitte nicht stören“ steuern.</li>
+</ul>

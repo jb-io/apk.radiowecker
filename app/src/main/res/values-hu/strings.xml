@@ -4,13 +4,11 @@
 Translations wanted !
 =====================
 
-If you want to contribute a translation to NightDream
+If you want to contribute a translation to Radiowecker
 simply follow these steps
 
  -> Edit the strings in this file
- -> Send your file to stefan.fruhner@googlemail.com.
-OR
- -> Open a pull request on Github.
+ -> Open a pull request at https://github.com/jb-io/apk.radiowecker
 
  Please preserve the xml tags and the utf8 encoding.
 -->
@@ -185,7 +183,6 @@ OR
     <string name="import_preferences_success">A beállítások importálása sikeres volt.</string>
     <string name="inner_circle_radius">Belső kör sugara</string>
     <string name="length">Hossz</string>
-    <string name="mailing_list">Nyilvános levelezőlista</string>
     <string name="manage_permissions">Engedélyek kezelése</string>
     <string name="maxBrightness">A képernyő maximális fényereje</string>
     <string name="maxBrightnessBattery">A képernyő maximális fényereje az akkumulátoron</string>
@@ -246,9 +243,6 @@ OR
     <string name="options_stop_alarms_slider">csúszka</string>
     <string name="options_stop_alarms_tap">csap</string>
     <string name="options_stop_alarms_title">Gesztus a riasztások leállításához</string>
-    <string name="other_apps">További alkalmazások</string>
-    <string name="other_apps_tinytimetracker">ApróIdőNyomonkövető</string>
-    <string name="other_apps_tinytimetracker_summary">Kövesd nyomon a napi munkaidődet.</string>
     <string name="outer_circle_radius">A külső kör sugara</string>
     <string name="outer_circle_width">Külső kör szélessége</string>
     <string-array name="particleEffectEntries">

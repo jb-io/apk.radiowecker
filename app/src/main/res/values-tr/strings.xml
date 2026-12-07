@@ -4,13 +4,11 @@
 Translations wanted !
 =====================
 
-If you want to contribute a translation to NightDream
+If you want to contribute a translation to Radiowecker
 simply follow these steps
 
  -> Edit the strings in this file
- -> Send your file to stefan.fruhner@googlemail.com.
-OR
- -> Open a pull request on Github.
+ -> Open a pull request at https://github.com/jb-io/apk.radiowecker
 
  Please preserve the xml tags and the utf8 encoding.
 -->
@@ -185,7 +183,6 @@ OR
     <string name="import_preferences_success">Ayarlar başarıyla içe aktarıldı.</string>
     <string name="inner_circle_radius">İç daire yarıçapı</string>
     <string name="length">Uzunluk</string>
-    <string name="mailing_list">Genel posta listesi</string>
     <string name="manage_permissions">İzinleri yönet</string>
     <string name="maxBrightness">En yüksek parlaklık</string>
     <string name="maxBrightnessBattery">Pildeyken en yüksek parlaklık</string>
@@ -246,9 +243,6 @@ OR
     <string name="options_stop_alarms_slider">kaydırıcı</string>
     <string name="options_stop_alarms_tap">musluk</string>
     <string name="options_stop_alarms_title">Alarmları durdurma hareketi</string>
-    <string name="other_apps">Diğer uygulamalar</string>
-    <string name="other_apps_tinytimetracker">MiniZamanTakibi</string>
-    <string name="other_apps_tinytimetracker_summary">Günlük çalışma saatinizi takip edin</string>
     <string name="outer_circle_radius">Dış daire yarıçapı</string>
     <string name="outer_circle_width">Dış daire genişliği</string>
     <string-array name="particleEffectEntries">

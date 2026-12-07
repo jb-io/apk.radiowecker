@@ -6,9 +6,8 @@
 
 ## Wo finde ich Hilfe ?
 
-Wenn Ihre Frage hier nicht beantwortet wird, dann stellen Sie diese bitte auf
-der öffentlichen [Mailingliste](https://groups.google.com/d/forum/night-clock):
- [night-clock@googlegroups.com](mailto:night-clock@googlegroups.com).
+Wenn Ihre Frage hier nicht beantwortet wird, dann eröffnen Sie bitte ein Issue im
+[Radiowecker-Repository](https://github.com/jb-io/apk.radiowecker/issues).
 
 
 ## Inhaltsverzeichnis
@@ -23,13 +22,6 @@ der öffentlichen [Mailingliste](https://groups.google.com/d/forum/night-clock):
      * [Benutzerdefinierte Schriftarten](#benutzerdefinierte-schriftarten)
      * [Was bedeuten die Markierungen im Kalender?](#was-bedeuten-die-markierungen-im-kalender-)
      * [Wo sind das Nachtmodus-Symbol und das Taschenlampe-Symbol hin?](#wo-sind-das-nachtmodus-symbol-und-das-taschenlampe-symbol-hin)
-  * [Wetter](#wetter)
-     * [Wetter - Statuszeile](#wetter---statuszeile)
-     * [Weather - Einstellungen](#weather---einstellungen)
-     * [Ortsuche](#ortsuche)
-     * [5-Tage Wetter - Vorschau](#5-tage-wetter---vorschau)
-     * [Wetterdaten werden nicht angezeigt](#wetterdaten-werden-nicht-angezeigt)
-     * [Pollenvorhersage](#pollenvorhersage)
   * [Web Radio](#web-radio)
      * [So spielen Sie einen Radiostream ab](#so-spielen-sie-einen-radiostream-ab)
      * [So entfernen oder bearbeiten Sie einen gespeicherten Radiosender](#so-entfernen-oder-bearbeiten-sie-einen-gespeicherten-radiosender)
@@ -74,9 +66,8 @@ der öffentlichen [Mailingliste](https://groups.google.com/d/forum/night-clock):
 
 ### Wie kann ich die Werbung abschalten ?
 
-Nachtuhr zeigt keine Werbung - weder in der kostenlosen noch in der kostenpflichtigen Version.
+Radiowecker zeigt keine Werbung.
 Falls Sie irgendwelche Werbung sehen, überprüfen Sie bitte andere Apps auf Ihrem Gerät.
-Ich möchte nicht zu einer Welt beitragen, die in allen möglichen Lebenssituationen voll mit Werbung ist.
 
 [nach oben](#inhaltsverzeichnis)
 
@@ -101,7 +92,7 @@ den Optionen um- oder ausgestellt werden.
 
 ### Die Oberfläche ist gesperrt
 
-Wenn Nachtuhr ein Vorhängeschlosssymbol in der oberen linken Ecke anstelle des Menü - Symbols
+Wenn Radiowecker ein Vorhängeschlosssymbol in der oberen linken Ecke anstelle des Menü - Symbols
 (auch bekannt als Burger-Symbol) anzeigt, ist die Benutzeroberfläche  gesperrt. Um zu entsperren
 drücken Sie einfach lange auf das Schlosssymbol. Umgekehrt ist die Benutzeroberfläche durch
 langes Drücken des Menüsymbols gesperrt.
@@ -130,82 +121,6 @@ App. Um diese Events anzuzeigen, benötigt die App die Berechtigung auf Ihren Ka
 ### Wo sind das Nachtmodus-Symbol und das Taschenlampe-Symbol hin?
 
 Die Steuerelemente für den Nachtmodus und die Taschenlampe befinden sich nun im **Menü auf der rechten Seite** (Side Panel). Sie können dieses Menü öffnen, indem Sie auf dem Hauptbildschirm **nach links wischen**.
-
-[nach oben](#inhaltsverzeichnis)
-
-## Wetter
-
-Screenshot                                      | Beschreibung
-------------------------------------------------|-----------------------
-![Preferences](weather_status_300.png)          | Wetter - Statuszeile
-![Preferences](weather_settings_300.png)        | Wetter - Einstellungen
-![Preferences](weather_location_search_300.png) | Ortsuche
-![Preferences](weather_forecast_300.png)        | 5-Tage Wetter - Vorschau
-
-### Wetter - Statuszeile
-
-Zeigt die aktuelle Temperatur und optional die Windrichtung und Windgeschwindigkeit an.
-Die Wetterdaten werden ungefähr einmal pro Stunde aktualisiert, wenn sich die App im
-Vordergrund befindet.
-
-### Weather - Einstellungen
-
-Ermöglicht die Konfiguration der in der Statuszeile angezeigten Informationen.
-Wenn Sie den Ort leer lassen, benötigt die App die Berechtigung zum Lesen Ihres aktuellen (grob)
-Standorts.
-
-Die Wetterdaten werden bereitgestellt durch: [OpenWeather](http://www.openweathermap.org).
-Der Anbieter [Dark Sky](http://www.darksky.net) wird seinen Service Ende des Jahres 2021 einstellen.
-
-### Ortsuche
-
-Sie können selbst nach einem Ort suchen. In diesem Fall können Sie die
-Berechtigung zum Lesen Ihres Standorts widerrufen.
-
-### 5-Tage Wetter - Vorschau
-
-Die Überschrift zeigt den aktuellen Standort, was besonders nützlich ist, falls dieser
-automatisch erkannt wurde.
-
-Die folgenden Informationen werden angezeigt
-  - Temperatur (gefühlte Temperatur)
-  - Windrichtung und Windgeschwindigkeit
-  - Bedeckungsgrad mit Wolken in *% *
-  -  rel. Luftfeuchtigkeit in *% *
-  - 3 Stunden Regenvolumen in * mm * (nur wenn Regen erwartet wird)
-
-### Wetterdaten werden nicht angezeigt
-
-Wetterdaten werden möglicherweise aus mehreren Gründen nicht angezeigt.
-* Wetterdaten werden nicht angezeigt, wenn diese mehr als 8 Stunden veraltet sind (z. B. im Flug
-   Modus).
-* Der aktuelle Standort kann nicht abgerufen werden:
-   - Können Wetterinformationen abgerufen werden, wenn Sie den Standort manuell eingeben?
-   - Bitte erteilen Sie die Berechtigung für den Zugriff auf den Standort (Android 6+)
-   - Überprüfen Sie, ob Ihre Ortungsdienste aktiviert sind (z. B. Batteriesparen
-     oder hohe Genauigkeit)
-* Das Netzwerk ist möglicherweise nicht verbunden. Überprüfen Sie Ihre Netzwerkverbindung.
-
-### Pollenvorhersage
-
-Die Pollenvorhersage ist nur in Deutschland verfügbar.
-
-Symbol                                        | Bedeutung
-----------------------------------------------|-----------------------
-<img src="hazelnut.svg" width="80">           | Hasel
-<img src="grass.svg" width="80">              | Gräser
-<img src="ambrosia.svg" width="80">           | Ambrosia
-<img src="birch.svg" width="80">              | Birke
-<img src="ash.svg" width="80">                | Esche
-<img src="mugwort.svg" width="80">            | Beifuss
-<img src="alder.svg" width="80">              | Erle
-<img src="rye.svg" width="80">                | Roggen
-
-Der Gefahrenindex wird über den Farbwert dargestellt, wobei grau die niedrigste Belastung und
-rot die höchste Belastung darstellt.
-
-![Farbwert](pollen-color-index.png)
-
 
 [nach oben](#inhaltsverzeichnis)
 
@@ -295,16 +210,14 @@ Dialog in die Weckerübersicht verschoben, sodass Sie verschiedene Alarmtöne pr
 
 ## Nachtmodus
 
-Nachtuhr verfügt über zwei Betriebsarten: Tagesmodus und Nachtmodus.
+Radiowecker verfügt über zwei Betriebsarten: Tagesmodus und Nachtmodus.
 
 Der Nachtmodus verfügt über folgende Funktionen:
 * Sie können verschiedene Farben einstellen.
 * Es gibt keine automatische Helligkeitsregelung. Die Anzeigehelligkeit ist sogar auf einen festen Wert eingestellt,
    wenn die automatische Helligkeitsfunktion aktiviert ist.
 * Das Display ist möglicherweise ausgeschaltet. Das Display wird wieder eingeschaltet, wenn die Leuchtkraft einen
-   vordefinierter Wert (Standard: 20 Lux) überschreitet. Wenn die Umgebungsgeräuscherkennung aktiviert ist,
-   wird auch ein Geräusch den Bildschirm aktivieren. Ein Geräusch kann auch die Helligkeit des Displays in
-   beiden Modi leicht erhöhen.
+   vordefinierten Wert (Standard: 20 Lux) überschreitet.
 * Der Nachtmodus kann automatisch aktiviert werden, sobald es dunkel wird.
   Andere Aktivierungsmodi sind * geplant * und * manuell *. Diese sind
   für Geräte ohne Lichtsensor gedacht. Wenn Sie von der automatischen Helligkeitsregelung
@@ -374,7 +287,7 @@ Zeigt als Hintergrund den Startbildschirm des Handys an.
 
 ### Gradient
 
-Zeigt eine dunklen Farbverlauf als Hintergrund an.
+Zeigt einen dunklen Farbverlauf als Hintergrund an.
 
 #### Ist eine Auswahl der Gradientfarbe möglich?
 
@@ -397,10 +310,9 @@ Videos oder Bilder in einem anderen Format werden nicht angezeigt.
 
 #### Wie kann eine Auswahl der Bilder vorgenommen werden?
 
-Ab Android Lollipop (Version 5.0) kann ein Ordner zur Anzeige ausgewählt werden.
+Es kann ein Ordner zur Anzeige ausgewählt werden.
 Eine Auswahl einzelner Bilder für die Diashow einzustellen ist aktuell nicht möglich.
 Es wird empfohlen einen eigenen Ordner anzulegen und in diesen die gewünschten Bilder für die Diashow zu kopieren.
-Bei Android Versionen vor Lollipop wird automatisch das Foto-Verzeichnis des Geräts ausgewählt.
 
 #### Wie kann auf einen Cloudspeicher zugegriffen werden?
 
@@ -421,8 +333,6 @@ Im Nachtmodus wird dann nur ein schwarzer Hintergrund statt der Diashow angezeig
 #### EXIF Informationen werden nicht angezeigt
 
 Bitte prüfen Sie, ob in dem angezeigten JPG - Bild EXIF Informationen eingetragen sind.
-Zur Bestimmung des Standortes aus den EXIF Informationen werden die Google Play Services benötigt.
-Bei einigen Android Distributionen sind diese ggf. nicht vorinstalliert.
 
 [nach oben](#inhaltsverzeichnis)
 
@@ -450,7 +360,7 @@ Benachrichtigungszentrale ermöglichen direkt über die App zu steuern.
 ### Wie aktiviere ich die Mediensteuerung?
 
 Die Mediensteuerung kann in der App unter Einstellungen / Benachrichtigungen aktiviert werden.
-Falls eine kompatible App im Hintergrund läuft (z.B. Google Play Music, Spotify, Amazon Music, Pulsar, MyBob etc.) wird die
+Falls eine kompatible App im Hintergrund läuft (z.B. Spotify, Amazon Music, Pulsar, MyBob etc.) wird die
 Steuerung unterhalb der Uhr angezeigt.
 
 ### Die Mediensteuerung wird nicht angezeigt

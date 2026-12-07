@@ -132,7 +132,7 @@ public class ExportPreferences {
                     Intent share = new Intent(Intent.ACTION_SEND);
                     share.setType("text/plain");
                     share.putExtra(Intent.EXTRA_STREAM, contentUri);
-                    share.putExtra(Intent.EXTRA_SUBJECT, "NightDream App Information");
+                    share.putExtra(Intent.EXTRA_SUBJECT, "Radiowecker App Information");
                     context.startActivity(Intent.createChooser(share, context.getString(R.string.export_preferences_email)));
                 });
 

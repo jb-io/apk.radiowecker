@@ -12,7 +12,7 @@
         app:isPreferenceVisible="false">
         <intent
             android:action="android.intent.action.VIEW"
-            android:data="https://firebirdberlin.github.io/nightdream/translation.html" />
+            android:data="https://github.com/jb-io/apk.radiowecker/blob/master/docs/index.md#translation" />
     </Preference>
 
     <Preference

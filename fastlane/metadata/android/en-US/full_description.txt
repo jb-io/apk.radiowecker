@@ -1,17 +1,17 @@
-<b>Nightdream</b><br/>
-An open-source desk clock and screensaver, perfect for day and night. It shows a digital clock with auto-brightness, battery level, date, and notifications. Night mode offers a dark display (pure black on AMOLED). Adjust font size with a two-finger zoom.
+<b>Radiowecker</b><br/>
+An open-source desk clock, screensaver and radio alarm clock, perfect for day and night. It shows a digital clock with auto-brightness, battery level, date, and notifications. Night mode offers a dark display (pure black on AMOLED). Radiowecker is based on Nightdream by Stefan Fruhner.
 <br/><br/>
 <b>Customizable Design</b><br/>
-Adapt colors, fonts, and analog watch faces. Resize the clock with a two-finger zoom.
+Adapt colors, fonts, and analog watch faces. Resize the clock with a two-finger zoom. Show a calendar, your own photos as a slideshow or an RSS news ticker.
 <br/><br/>
 <b>Widgets</b><br/>
 Add a clock widget to your home screen.
 <br/><br/>
 <b>Screensaver (Daydream)</b><br/>
-Use as a screensaver on Android 4.2+. The screen can turn off at night and reactivate based on light or sound.
+Use as a screensaver. The screen can turn off at night and reactivate based on light.
 <br/><br/>
 <b>Alarms &amp; Radio</b><br/>
-Set quick alarms with a swipe. Listen to internet radio stations and use them for your alarm. The app can manage Wi-Fi for uninterrupted streaming.
+Set quick alarms with a swipe. Listen to internet radio stations, including streams in your local network, and use them for your alarm. The app can manage Wi-Fi for uninterrupted streaming.
 <br/><br/>
 <b>Battery Status</b><br/>
 See the estimated time until fully charged.
@@ -24,8 +24,8 @@ Display notifications from your favorite apps (requires Notification Access).
   <li>Built-in flashlight.</li>
 </ul>
 <br/><br/>
-<b>Open Source &amp; Donations</b><br/>
-Nightdream is free, open-source software. The source code is available for review. Support development through donations.
+<b>Free &amp; Open Source</b><br/>
+Radiowecker is free, open-source software (GPLv3) without ads. All features are available for free.
 <br/><br/>
 <b>Permissions Explained:</b><br/>
 <ul>
@@ -33,7 +33,9 @@ Nightdream is free, open-source software. The source code is available for revie
   <li><b>MODIFY_AUDIO_SETTINGS:</b> Silence device in night mode.</li>
   <li><b>WAKE_LOCK:</b> Keep screen on or wake device for alarms.</li>
   <li><b>READ_EXTERNAL_STORAGE:</b> Use custom background images.</li>
-  <li><b>INTERNET &amp; ACCESS_NETWORK_STATE:</b> For radio and crash reports.</li>
+  <li><b>INTERNET &amp; ACCESS_NETWORK_STATE:</b> Play radio streams and load RSS feeds.</li>
+  <li><b>ACCESS_LOCAL_NETWORK:</b> Play radio streams from your local network.</li>
+  <li><b>READ_CALENDAR:</b> Highlight events in the calendar layout.</li>
   <li><b>RECEIVE_BOOT_COMPLETED:</b> Reschedule alarms after reboot.</li>
   <li><b>VIBRATE:</b> Vibrate for alarms.</li>
   <li><b>SET_ALARM, USE_EXACT_ALARM, &amp; SCHEDULE_EXACT_ALARM:</b> Set alarms.</li>
