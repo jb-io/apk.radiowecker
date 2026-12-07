@@ -26,6 +26,8 @@ Quellcode: <https://github.com/jb-io/apk.radiowecker>
   Standortberechtigung); die App kontaktiert keine Wetterdienste mehr
 - Ohne Google Play Services: keine Build-Flavors mehr, kein Billing, kein Chromecast,
   keine In-App-Bewertung; alle Funktionen sind ohne Kauf verfügbar
+- Ortsanzeige der Fotos in der Diashow entfernt (Reverse-Geocoding über OpenStreetMap
+  Nominatim, Berechtigung für Medien-Standort)
 
 Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der Git-Historie.
 

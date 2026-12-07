@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">Ofset svjetline</string>
     <string name="bug">Prijavi grešku</string>
     <string name="bug_summary">Javite nam ako nešto nije u redu.</string>
-    <string name="buy">Kupiti</string>
-    <string name="buy_upgrade_summary">Nadogradite na profesionalnu verziju sada.</string>
     <string name="category_handle_power">... i kada si spojen na</string>
     <string name="category_handle_power_autostart_time">Započni u vremenskom razdoblju</string>
     <string name="category_night_mode_display_management">Upravljanje zaslonom</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">Duga</string>
     <string name="decoration_style_rust">hrđati</string>
     <string name="delete">Obriši</string>
-    <string name="dialog_message_already_owned">Ovaj artikl je već kupljen.</string>
-    <string name="dialog_message_pending_purchase">Google Play još nije potvrdio vašu kupnju.</string>
-    <string name="dialog_message_thank_you">Puno ti hvala!</string>
-    <string name="dialog_title_thank_you">Hvala</string>
     <string name="digit_emphasize_quarters">Naglasite četvrtine</string>
     <string name="directory_background_image_select">Odaberite slike</string>
-    <string name="donate">Doniraj</string>
     <string name="doubleTapToFinishSummary">Zatvori aplikaciju dvostrukim kuhanjem po zaslonu</string>
     <string name="doubleTapToFinishTitle">Dodirnite dvaput za završetak</string>
     <string name="enable_particle_overlays">Omogući prekrivanje česticama</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">Izvezi postavke u datoteku</string>
     <string name="flashlight">Svjetiljka</string>
     <string name="frequently_asked_questions">često postavljana pitanja</string>
-    <string name="gift_for_donors">Gift for your donation</string>
     <string name="hand_shape_arc">Luk</string>
     <string name="hand_shape_bar">Bar</string>
     <string name="hand_shape_triangle">Trokut</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">Postavke uvoza</string>
     <string name="import_preferences_confirm">Do you want to import settings from this backup file?</string>
     <string name="import_preferences_failed">Failed to import settings.</string>
-    <string name="import_preferences_requires_pro">Uvoz postavki zahtijeva Pro ili Actions.</string>
     <string name="import_preferences_success">Postavke su uspješno uvezene.</string>
     <string name="inner_circle_radius">Inner circle radius</string>
     <string name="length">Length</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">Preferences</string>
     <string name="prev">previous</string>
     <string name="preview">Pregled</string>
-    <string name="product_name_donation">Donation</string>
-    <string name="product_name_pro">Full version</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">connecting</string>
     <string name="radio_muting">muting ads</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">Password</string>
     <string name="smart_home_avm_username">Username</string>
     <string name="smart_home_permission_denied">Permission for local network access denied. Cannot connect to Fritz!Box.</string>
-    <string name="smart_home_purchase_request">Control your AVM smart home devices with the Pro version</string>
     <string name="snoozeAfter">Auto snooze after</string>
     <string name="snoozeCycles">Auto snooze cycles before auto stop</string>
     <string name="snoozeTime">Snooze time</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">within the time range</string>
     <string name="standbyEnabledWhileDisconnectedTitle">Standby Mode while discharging.</string>
     <string name="style">Style</string>
-    <string name="subscribe">Subscribe</string>
-    <string name="subscription_free_trial_description">%s free for trial.</string>
-    <string name="subscription_offer_price_for_period">%1$s for %2$s.</string>
-    <string name="subscription_prefix_after_period">Then</string>
-    <string name="subscription_prefix_subsequently">Subsequently</string>
-    <string name="subscription_price_per_period">%1$s per %2$s.</string>
-    <string name="subscription_renewal_info">Auto-renews. Cancel anytime.</string>
     <string name="suggestions">Suggestions</string>
     <string name="suggestions_summary">Let us know if you have any suggestions upcoming versions.</string>
     <string name="text_size">Text size</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Roboto obični</string>
     <string name="typeface_roboto_thin">Roboto tanki</string>
     <string name="uninstall">Uninstall application</string>
-    <string name="unit_day">Day</string>
-    <string name="unit_days">Days</string>
-    <string name="unit_month">Month</string>
-    <string name="unit_months">Months</string>
-    <string name="unit_week">Week</string>
-    <string name="unit_weeks">Weeks</string>
-    <string name="unit_year">Year</string>
-    <string name="unit_years">Years</string>
     <string name="unlockHint">Long press to unlock</string>
     <string name="useAlarmSwipeGesture">Set alarm via swipe gesture</string>
     <string name="useAlarmSwipeGestureSummary">Allows to set a new alarm with a swipe from the lower left corner.</string>

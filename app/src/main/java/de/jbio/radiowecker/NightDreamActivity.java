@@ -45,6 +45,7 @@ import android.widget.ImageView;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
+import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -94,7 +95,7 @@ import java.util.Locale;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-public class NightDreamActivity extends BillingHelperActivity
+public class NightDreamActivity extends AppCompatActivity
         implements View.OnTouchListener,
         AvmAhaRequestTask.AsyncResponse,
         SleepTimerDialogFragment.SleepTimerDialogListener {
@@ -611,11 +612,6 @@ public class NightDreamActivity extends BillingHelperActivity
         if (AlarmHandlerService.alarmIsRunning()) {
             AlarmHandlerService.stop(this);
         }
-        if (!isPurchased(PurchaseManager.ITEM_WEB_RADIO)) {
-            showSubscriptionDialog();
-            return;
-        }
-
         BottomPanelLayout.Panel panel = bottomPanelLayout.getActivePanel();
         if (panel == BottomPanelLayout.Panel.WEB_RADIO) {
             if (RadioStreamService.isRunning) {

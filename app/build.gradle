@@ -7,16 +7,6 @@ jacoco {
     toolVersion = "0.8.12"
 }
 
-def isMediaLocationEnabled() {
-    Properties properties = new Properties()
-    File localPropertiesFile = project.rootProject.file('local.properties')
-    if (localPropertiesFile.exists()) {
-        properties.load(localPropertiesFile.newDataInputStream())
-        return "true".equalsIgnoreCase(properties.getProperty("enable.media.location"))
-    }
-    return false
-}
-
 android {
     namespace = 'de.jbio.radiowecker'
     compileSdk = 37
@@ -29,11 +19,6 @@ android {
         versionName "2.11.49"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
-        boolean enableMediaLocation = isMediaLocationEnabled()
-        buildConfigField "boolean", "ENABLE_MEDIA_LOCATION", "${enableMediaLocation}"
-        manifestPlaceholders = [
-            mediaLocationPermission: enableMediaLocation ? "android.permission.ACCESS_MEDIA_LOCATION" : "de.jbio.radiowecker.MEDIA_LOCATION_DISABLED"
-        ]
         vectorDrawables.useSupportLibrary = true
 
 
@@ -109,7 +94,6 @@ dependencies {
     implementation 'com.kizitonwose.calendar:view:2.10.1'
     coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'
     implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0'
-    implementation 'org.shredzone.commons:commons-suncalc:3.11'
 
     // Testing Libraries
     testImplementation 'junit:junit:4.13.2'

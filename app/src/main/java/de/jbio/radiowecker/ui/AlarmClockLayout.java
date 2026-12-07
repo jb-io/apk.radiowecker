@@ -45,8 +45,6 @@ import androidx.core.content.res.ResourcesCompat;
 import androidx.core.graphics.drawable.DrawableCompat;
 import androidx.fragment.app.FragmentManager;
 
-import de.jbio.radiowecker.BillingHelperActivity;
-import de.jbio.radiowecker.PurchaseManager;
 import de.jbio.radiowecker.R;
 import de.jbio.radiowecker.SetAlarmClockActivity;
 import de.jbio.radiowecker.Utility;
@@ -155,8 +153,6 @@ public class AlarmClockLayout extends LinearLayout {
     }
 
     private void init() {
-
-        PurchaseManager purchaseManager = PurchaseManager.getInstance(context);
         LayoutInflater inflater = (LayoutInflater)
                 context.getSystemService(Context.LAYOUT_INFLATER_SERVICE);
         final View child = inflater.inflate(R.layout.alarm_clock_layout, null);
@@ -247,38 +243,21 @@ public class AlarmClockLayout extends LinearLayout {
 
             FragmentManager fm = ((AppCompatActivity) getContext()).getSupportFragmentManager();
             ManageAlarmSoundsDialogFragment dialog = new ManageAlarmSoundsDialogFragment();
-            dialog.setIsPurchased(purchaseManager.isPurchased(PurchaseManager.ITEM_WEB_RADIO));
             dialog.setContext(getContext());
             dialog.setSelectedUri(alarmClockEntry.soundUri);
-            dialog.setOnAlarmToneSelectedListener(new ManageAlarmSoundsDialogFragment.ManageAlarmSoundsDialogListener() {
-                @Override
-                public void onAlarmToneSelected(Uri uri, String name) {
-                    Log.i(TAG, "onAlarmToneSelected: " + uri + ", " + name);
-                    if (alarmClockEntry == null) return;
-                    alarmClockEntry.soundUri = uri.toString();
-                    if (context instanceof SetAlarmClockActivity) {
-                        ((SetAlarmClockActivity) context).onEntryStateChanged(alarmClockEntry);
-                    }
+            dialog.setOnAlarmToneSelectedListener((uri, name) -> {
+                Log.i(TAG, "onAlarmToneSelected: " + uri + ", " + name);
+                if (alarmClockEntry == null) return;
+                alarmClockEntry.soundUri = uri.toString();
+                if (context instanceof SetAlarmClockActivity) {
+                    ((SetAlarmClockActivity) context).onEntryStateChanged(alarmClockEntry);
                 }
-
-                @Override
-                public void onPurchaseRequested() {
-                    Log.w(TAG, "purchase requested");
-                    if (context instanceof BillingHelperActivity) {
-                        ((BillingHelperActivity) context).showSubscriptionDialog();
-                    }
-                }
-
             });
             dialog.show(fm, "custom sounds");
         });
 
         String stationName = getResources().getString(R.string.radio_station_none);
-        if (
-                purchaseManager.isPurchased(PurchaseManager.ITEM_WEB_RADIO)
-                && alarmClockEntry != null
-                && alarmClockEntry.radioStationIndex > -1
-        ) {
+        if (alarmClockEntry != null && alarmClockEntry.radioStationIndex > -1) {
 
             stationName = getResources().getString(R.string.radio_station) + " #" + (alarmClockEntry.radioStationIndex + 1);
             if (radioStations != null) {
@@ -294,13 +273,6 @@ public class AlarmClockLayout extends LinearLayout {
         textViewRadio.setOnClickListener(view -> {
             if (alarmClockEntry == null) return;
 
-            if (context instanceof BillingHelperActivity) {
-                BillingHelperActivity billingHelperActivity = (BillingHelperActivity) context;
-                if (!billingHelperActivity.isPurchased(PurchaseManager.ITEM_WEB_RADIO)) {
-                    billingHelperActivity.showSubscriptionDialog();
-                    return;
-                }
-            }
             FragmentManager fm = ((AppCompatActivity) getContext()).getSupportFragmentManager();
             SelectRadioStationSlotDialogFragment dialog = new SelectRadioStationSlotDialogFragment();
             dialog.setRadioStations(radioStations);

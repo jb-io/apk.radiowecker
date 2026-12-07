@@ -126,10 +126,9 @@ public class ClockWidgetProvider extends AppWidgetProvider {
                 Context.MODE_PRIVATE
         );
         Settings settings = new Settings(context);
-        int clockLayoutId = settings.getClockLayoutID(false);
+        int clockLayoutId = settings.getClockLayoutID();
         if (widgetPrefs.contains("clockLayout")) {
             clockLayoutId = Integer.parseInt(widgetPrefs.getString("clockLayout", "0"));
-            clockLayoutId = settings.getValidatedClockLayoutID(clockLayoutId, false);
         }
 
         int glowRadius = settings.getGlowRadius(clockLayoutId);

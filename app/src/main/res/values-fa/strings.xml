@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">تعدیل روشنایی</string>
     <string name="bug">گزارش یک اشکال</string>
     <string name="bug_summary">لطفاً اگر مشکلی پیش آمد به ما اطلاع دهید.</string>
-    <string name="buy">خرید کنید</string>
-    <string name="buy_upgrade_summary">اکنون به نسخه حرفه ای ارتقا دهید.</string>
     <string name="category_handle_power">...و هنگامی که متصل میشود</string>
     <string name="category_handle_power_autostart_time">آغاز میان دوره زمانی:</string>
     <string name="category_night_mode_display_management">مدیریت نمایش</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">رنگین کمان</string>
     <string name="decoration_style_rust">زنگ زدگی</string>
     <string name="delete">حذف کنید</string>
-    <string name="dialog_message_already_owned">این مورد قبلا خریداری شده است.</string>
-    <string name="dialog_message_pending_purchase">خرید شما هنوز توسط Google Play تایید نشده است.</string>
-    <string name="dialog_message_thank_you">سپاس فراوان از شما</string>
-    <string name="dialog_title_thank_you">سپاس</string>
     <string name="digit_emphasize_quarters">بر ربع ها تاکید کنید</string>
     <string name="directory_background_image_select">تصاویر را انتخاب کنید</string>
-    <string name="donate">کمک کردن</string>
     <string name="doubleTapToFinishSummary">با دو ضربه روی صفحه برنامه را خاتمه دهید</string>
     <string name="doubleTapToFinishTitle">دو ضربه بزنید تا تمام شود</string>
     <string name="enable_particle_overlays">فعال‌سازی لایه‌های ذرات</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">تنظیمات را به فایل صادر کنید</string>
     <string name="flashlight">چراغ قوه</string>
     <string name="frequently_asked_questions">سوالات متداول</string>
-    <string name="gift_for_donors">هدیه برای اهدای شما</string>
     <string name="hand_shape_arc">قوس</string>
     <string name="hand_shape_bar">نوار</string>
     <string name="hand_shape_triangle">مثلث</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">تنظیمات وارد کنید</string>
     <string name="import_preferences_confirm">آیا می خواهید تنظیمات را از این فایل پشتیبان وارد کنید؟</string>
     <string name="import_preferences_failed">تنظیمات وارد نشد.</string>
-    <string name="import_preferences_requires_pro">وارد کردن تنظیمات به Pro یا Actions نیاز دارد.</string>
     <string name="import_preferences_success">تنظیمات با موفقیت وارد شد.</string>
     <string name="inner_circle_radius">شعاع دایره داخلی</string>
     <string name="length">طول</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">ترجیحات</string>
     <string name="prev">قبلی</string>
     <string name="preview">پیش نمایش</string>
-    <string name="product_name_donation">اهداء</string>
-    <string name="product_name_pro">نسخه کامل</string>
     <string name="radio">رادیو</string>
     <string name="radio_connecting">اتصال</string>
     <string name="radio_muting">بی صدا کردن تبلیغات</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">رمز عبور</string>
     <string name="smart_home_avm_username">نام کاربری</string>
     <string name="smart_home_permission_denied">اجازه دسترسی به شبکه محلی رد شد. نمی توان به Fritz!Box متصل شد.</string>
-    <string name="smart_home_purchase_request">دستگاه های خانه هوشمند AVM خود را با نسخه Pro کنترل کنید</string>
     <string name="snoozeAfter">به تعویق انداختن خودکار بعد از</string>
     <string name="snoozeCycles">چرخه های تعویق خودکار قبل از توقف خودکار</string>
     <string name="snoozeTime">زمان تعویق</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">در محدوده زمانی</string>
     <string name="standbyEnabledWhileDisconnectedTitle">حالت آماده به کار هنگام تخلیه.</string>
     <string name="style">سبک</string>
-    <string name="subscribe">مشترک شوید</string>
-    <string name="subscription_free_trial_description">%s رایگان برای آزمایش.</string>
-    <string name="subscription_offer_price_for_period">%1$s برای %2$s.</string>
-    <string name="subscription_prefix_after_period">سپس</string>
-    <string name="subscription_prefix_subsequently">متعاقبا</string>
-    <string name="subscription_price_per_period">%1$s در هر %2$s.</string>
-    <string name="subscription_renewal_info">تمدید خودکار هر زمان خواستید لغو کنید.</string>
     <string name="suggestions">پیشنهادات</string>
     <string name="suggestions_summary">اگر پیشنهادی برای نسخه های آینده دارید به ما اطلاع دهید.</string>
     <string name="text_size">اندازه متن</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">ربات معمولی</string>
     <string name="typeface_roboto_thin">ربات نازک</string>
     <string name="uninstall">حذف نرم افزار</string>
-    <string name="unit_day">روز</string>
-    <string name="unit_days">روزها</string>
-    <string name="unit_month">ماه</string>
-    <string name="unit_months">ماه ها</string>
-    <string name="unit_week">هفته</string>
-    <string name="unit_weeks">هفته ها</string>
-    <string name="unit_year">سال</string>
-    <string name="unit_years">سالها</string>
     <string name="unlockHint">برای باز کردن قفل، طولانی فشار دهید</string>
     <string name="useAlarmSwipeGesture">تنظیم زنگ از طریق ژست کشیدن انگشت</string>
     <string name="useAlarmSwipeGestureSummary">امکان تنظیم زنگ هشدار جدید با کشیدن انگشت از گوشه پایین سمت چپ.</string>

@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">تعويض السطوع</string>
     <string name="bug">الإبلاغ عن خطأ</string>
     <string name="bug_summary">يرجى إعلامنا إذا حدث خطأ ما.</string>
-    <string name="buy">إشتري</string>
-    <string name="buy_upgrade_summary">الترقية إلى الإصدار المحترف الآن</string>
     <string name="category_handle_power">وعند الاتصال بـ ...</string>
     <string name="category_handle_power_autostart_time">إبدأ ضمن النطاق الزمني</string>
     <string name="category_night_mode_display_management">إدارة العرض</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">قوس قزح</string>
     <string name="decoration_style_rust">صدأ</string>
     <string name="delete">حذف</string>
-    <string name="dialog_message_already_owned">تم شراء هذا العنصر بالفعل</string>
-    <string name="dialog_message_pending_purchase">لم يتم تأكيد عملية الشراء حتى الآن بواسطة جوجل بلاي</string>
-    <string name="dialog_message_thank_you">شكراً جزيلاً!</string>
-    <string name="dialog_title_thank_you">شكراً</string>
     <string name="digit_emphasize_quarters">التأكيد على الأرباع</string>
     <string name="directory_background_image_select">حدد الصور</string>
-    <string name="donate">تبرع</string>
     <string name="doubleTapToFinishSummary">إنهاء التطبيق عن طريق النقر المزدوج على الشاشة</string>
     <string name="doubleTapToFinishTitle">اضغط مرتين لإنهاء</string>
     <string name="enable_particle_overlays">تفعيل تراكبات الجسيمات</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">إعدادات التصدير إلى الملف</string>
     <string name="flashlight">مصباح يدوي</string>
     <string name="frequently_asked_questions">الأسئلة المتداولة</string>
-    <string name="gift_for_donors">هدية لتبرعك</string>
     <string name="hand_shape_arc">قوس</string>
     <string name="hand_shape_bar">شريط</string>
     <string name="hand_shape_triangle">مثلث</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">إعدادات الاستيراد</string>
     <string name="import_preferences_confirm">هل تريد استيراد الإعدادات من ملف النسخة الاحتياطية هذا؟</string>
     <string name="import_preferences_failed">فشل استيراد الإعدادات.</string>
-    <string name="import_preferences_requires_pro">يتطلب استيراد الإعدادات Pro أو Actions.</string>
     <string name="import_preferences_success">تم استيراد الإعدادات بنجاح.</string>
     <string name="inner_circle_radius">نصف القطر الداخلي للدائرة</string>
     <string name="length">الطول</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">تفضيلات</string>
     <string name="prev">السابق</string>
     <string name="preview">العرض</string>
-    <string name="product_name_donation">تبرع</string>
-    <string name="product_name_pro">النسخة الكاملة</string>
     <string name="radio">راديو</string>
     <string name="radio_connecting">ربط</string>
     <string name="radio_muting">كتم الإعلانات</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">كلمة المرور</string>
     <string name="smart_home_avm_username">اسم المستخدم</string>
     <string name="smart_home_permission_denied">تم رفض إذن الوصول إلى الشبكة المحلية. لا يمكن الاتصال بـ Fritz!Box.</string>
-    <string name="smart_home_purchase_request">تحكم في أجهزتك المنزلية الذكية AVM باستخدام الإصدار Pro</string>
     <string name="snoozeAfter">قيلولة بعد الظهر التلقائي بعد</string>
     <string name="snoozeCycles">دورات الغفوة التلقائية قبل التوقف التلقائي</string>
     <string name="snoozeTime">وقت الغفوة</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">ضمن النطاق الزمني</string>
     <string name="standbyEnabledWhileDisconnectedTitle">وضع الاستعداد أثناء التفريغ</string>
     <string name="style">الأسلوب</string>
-    <string name="subscribe">يشترك</string>
-    <string name="subscription_free_trial_description">%s مجاني للتجربة.</string>
-    <string name="subscription_offer_price_for_period">%1$s لـ %2$s.</string>
-    <string name="subscription_prefix_after_period">ثم</string>
-    <string name="subscription_prefix_subsequently">تبعًا</string>
-    <string name="subscription_price_per_period">%1$s لكل %2$s.</string>
-    <string name="subscription_renewal_info">التجديد التلقائي. إلغاء في أي وقت.</string>
     <string name="suggestions">اقتراحات</string>
     <string name="suggestions_summary">اسمحوا لنا أن نعرف إذا كان لديك أي اقتراحات الإصدارات القادمة.</string>
     <string name="text_size">حجم النص</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">روبوتو معتاد</string>
     <string name="typeface_roboto_thin">روبوتو رفيع</string>
     <string name="uninstall">إلغاء تثبيت التطبيق</string>
-    <string name="unit_day">يوم</string>
-    <string name="unit_days">أيام</string>
-    <string name="unit_month">شهر</string>
-    <string name="unit_months">شهور</string>
-    <string name="unit_week">أسبوع</string>
-    <string name="unit_weeks">أسابيع</string>
-    <string name="unit_year">سنة</string>
-    <string name="unit_years">سنين</string>
     <string name="unlockHint">اضغط لفترة طويلة لفتح</string>
     <string name="useAlarmSwipeGesture">ضبط المنبه بواسطة إيماء السحب</string>
     <string name="useAlarmSwipeGestureSummary">السماح بضبط منبه جديد بواسطة السخب من الزاوية اليسرى السفلية</string>

@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">Lysstyrke offset</string>
     <string name="bug">Rapporter en fejl</string>
     <string name="bug_summary">Fortæl os venligst, hvis noget gik galt.</string>
-    <string name="buy">Køb</string>
-    <string name="buy_upgrade_summary">Opgrader til professional version nu</string>
     <string name="category_handle_power">… og når forbundet til</string>
     <string name="category_handle_power_autostart_time">Start i tidsrummet</string>
     <string name="category_night_mode_display_management">Vis indstillinger</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">Regnbue</string>
     <string name="decoration_style_rust">Rustent</string>
     <string name="delete">slet</string>
-    <string name="dialog_message_already_owned">Varen er allerede købt</string>
-    <string name="dialog_message_pending_purchase">Dit køb blev ikke godkendt af Google Play</string>
-    <string name="dialog_message_thank_you">Mange tak</string>
-    <string name="dialog_title_thank_you">Tak</string>
     <string name="digit_emphasize_quarters">Fremhæv kvarterer</string>
     <string name="directory_background_image_select">Vælg billeder</string>
-    <string name="donate">Donér</string>
     <string name="doubleTapToFinishSummary">Luk appen ved at dobbelt tappe på skræmen</string>
     <string name="doubleTapToFinishTitle">Dobbelt tap for af afslutte</string>
     <string name="enable_particle_overlays">Aktiver partikeloverlejringer</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">Eksporter indstillinger til fil</string>
     <string name="flashlight">Blitz</string>
     <string name="frequently_asked_questions">ofte stillede spørgsmål</string>
-    <string name="gift_for_donors">Gave som tak for donationen</string>
     <string name="hand_shape_arc">Bue</string>
     <string name="hand_shape_bar">Bar</string>
     <string name="hand_shape_triangle">Trekant</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">Importer indstillinger</string>
     <string name="import_preferences_confirm">Vil du importere indstillinger fra denne backupfil?</string>
     <string name="import_preferences_failed">Indstillinger kunne ikke importeres.</string>
-    <string name="import_preferences_requires_pro">Import af indstillinger kræver Pro eller Actions.</string>
     <string name="import_preferences_success">Indstillinger blev importeret.</string>
     <string name="inner_circle_radius">indre cirkel radius</string>
     <string name="length">Længde</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">Præference</string>
     <string name="prev">forrige</string>
     <string name="preview">Preview</string>
-    <string name="product_name_donation">Donatiosn</string>
-    <string name="product_name_pro">Fuld version</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">forbinder</string>
     <string name="radio_muting">dæmpe annoncer</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">Adgangskode</string>
     <string name="smart_home_avm_username">Brugernavn</string>
     <string name="smart_home_permission_denied">Tilladelse til lokal netværksadgang nægtet. Kan ikke oprette forbindelse til Fritz!Box.</string>
-    <string name="smart_home_purchase_request">Styr dine AVM smart home-enheder med Pro-versionen</string>
     <string name="snoozeAfter">Autosnooze efter</string>
     <string name="snoozeCycles">Automatisk snooze-cyklusser før autostop</string>
     <string name="snoozeTime">Snooze tid</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">i tidsrummet</string>
     <string name="standbyEnabledWhileDisconnectedTitle">Standby tilstand under afladning</string>
     <string name="style">Stil</string>
-    <string name="subscribe">Abonner</string>
-    <string name="subscription_free_trial_description">%s gratis til prøveversion.</string>
-    <string name="subscription_offer_price_for_period">%1$s for %2$s.</string>
-    <string name="subscription_prefix_after_period">Så</string>
-    <string name="subscription_prefix_subsequently">Efterfølgende</string>
-    <string name="subscription_price_per_period">%1$s pr. %2$s.</string>
-    <string name="subscription_renewal_info">Automatisk fornyelse. Annuller når som helst.</string>
     <string name="suggestions">Forslag</string>
     <string name="suggestions_summary">Fortæl os, hvis du har forslag til kommende versioner.</string>
     <string name="text_size">Tekststørrelse</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Roboto almindelig</string>
     <string name="typeface_roboto_thin">Roboto tynd</string>
     <string name="uninstall">afinstaller programmet</string>
-    <string name="unit_day">Dag</string>
-    <string name="unit_days">dage</string>
-    <string name="unit_month">Måned</string>
-    <string name="unit_months">måneder</string>
-    <string name="unit_week">Uge</string>
-    <string name="unit_weeks">Uger</string>
-    <string name="unit_year">År</string>
-    <string name="unit_years">år</string>
     <string name="unlockHint">Langt tryk for at låse op</string>
     <string name="useAlarmSwipeGesture">Sæt alarmen med Swipe bevægelse</string>
     <string name="useAlarmSwipeGestureSummary">Sæt alarm med et Swipe fra venstre hjørne</string>

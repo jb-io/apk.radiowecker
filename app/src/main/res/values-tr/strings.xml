@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">Parlaklık adımları</string>
     <string name="bug">Hata bildir</string>
     <string name="bug_summary">Bir şeyler ters giderse lütfen bize bildirin.</string>
-    <string name="buy">Satın al</string>
-    <string name="buy_upgrade_summary">Şimdi profesyonel sürüme yükseltin.</string>
     <string name="category_handle_power">... bağlandığında</string>
     <string name="category_handle_power_autostart_time">Belirtilen zaman aralığında çalış</string>
     <string name="category_night_mode_display_management">Ekran yönetimi</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">Gökkuşağı</string>
     <string name="decoration_style_rust">Pas</string>
     <string name="delete">Sil</string>
-    <string name="dialog_message_already_owned">Bu ürün zaten satın alındı.</string>
-    <string name="dialog_message_pending_purchase">Satın alma işleminiz henüz Google Play tarafından onaylanmadı.</string>
-    <string name="dialog_message_thank_you">Çok teşekkürler</string>
-    <string name="dialog_title_thank_you">Teşekkürler</string>
     <string name="digit_emphasize_quarters">Dörtte birini vurgulayın</string>
     <string name="directory_background_image_select">Resimleri seçin</string>
-    <string name="donate">Bağış yapmak</string>
     <string name="doubleTapToFinishSummary">Uygulamadan çıkmak için ekrana çift tıkla</string>
     <string name="doubleTapToFinishTitle">Bitirmek için çift tıkla</string>
     <string name="enable_particle_overlays">Parçacık Katmanlarını Etkinleştir</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">Ayarları dosyaya aktar</string>
     <string name="flashlight">El feneri</string>
     <string name="frequently_asked_questions">sık sorulan sorular</string>
-    <string name="gift_for_donors">Bağışınız için hediye</string>
     <string name="hand_shape_arc">Yay</string>
     <string name="hand_shape_bar">Çubuk</string>
     <string name="hand_shape_triangle">Üçgen</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">Ayarları içe aktar</string>
     <string name="import_preferences_confirm">Bu yedekleme dosyasındaki ayarları içe aktarmak istiyor musunuz?</string>
     <string name="import_preferences_failed">Ayarlar içe aktarılamadı.</string>
-    <string name="import_preferences_requires_pro">Ayarların içe aktarılması Pro veya Eylemler gerektirir.</string>
     <string name="import_preferences_success">Ayarlar başarıyla içe aktarıldı.</string>
     <string name="inner_circle_radius">İç daire yarıçapı</string>
     <string name="length">Uzunluk</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">Tercihler</string>
     <string name="prev">Önceki</string>
     <string name="preview">Önizleme</string>
-    <string name="product_name_donation">Bağış yap</string>
-    <string name="product_name_pro">Tam sürüm</string>
     <string name="radio">Radyo</string>
     <string name="radio_connecting">bağlanıyor</string>
     <string name="radio_muting">reklamları sessize alma</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">Şifre</string>
     <string name="smart_home_avm_username">Kullanıcı adı</string>
     <string name="smart_home_permission_denied">Yerel ağ erişimi izni reddedildi. Fritz!Box\'a bağlanılamıyor.</string>
-    <string name="smart_home_purchase_request">AVM akıllı ev cihazlarınızı Pro sürümüyle kontrol edin</string>
     <string name="snoozeAfter">Şu süreden sonra otomatik erteleme</string>
     <string name="snoozeCycles">Otomatik durdurmadan önce otomatik erteleme döngüleri</string>
     <string name="snoozeTime">Erteleme süresi</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">zaman aralığı içinde</string>
     <string name="standbyEnabledWhileDisconnectedTitle">Pil boşalırken bekleme modu.</string>
     <string name="style">Tip</string>
-    <string name="subscribe">Abone</string>
-    <string name="subscription_free_trial_description">%s deneme için ücretsiz.</string>
-    <string name="subscription_offer_price_for_period">%2$s için %1$s.</string>
-    <string name="subscription_prefix_after_period">Daha sonra</string>
-    <string name="subscription_prefix_subsequently">Daha sonra</string>
-    <string name="subscription_price_per_period">%2$s başına %1$s.</string>
-    <string name="subscription_renewal_info">Otomatik yenilenir. İstediğiniz zaman iptal edin.</string>
     <string name="suggestions">Öneriler</string>
     <string name="suggestions_summary">Gelecek sürümlerle ilgili herhangi bir öneriniz varsa bize bildirin.</string>
     <string name="text_size">Metin boyutu</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Roboto normal</string>
     <string name="typeface_roboto_thin">Roboto ince</string>
     <string name="uninstall">Uygulamayı kaldır</string>
-    <string name="unit_day">Gün</string>
-    <string name="unit_days">Günler</string>
-    <string name="unit_month">Ay</string>
-    <string name="unit_months">Aylar</string>
-    <string name="unit_week">Hafta</string>
-    <string name="unit_weeks">Haftalar</string>
-    <string name="unit_year">Yıl</string>
-    <string name="unit_years">Yıllar</string>
     <string name="unlockHint">Kilidi açmak için uzun basın</string>
     <string name="useAlarmSwipeGesture">Kaydırma hareketiyle alarmı ayarlayın</string>
     <string name="useAlarmSwipeGestureSummary">Sol alt köşeden kaydırarak yeni bir alarm ayarlamanıza olanak tanır.</string>

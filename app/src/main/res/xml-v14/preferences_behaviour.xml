@@ -70,14 +70,6 @@
             app:title="@string/showBatteryWarningTitle" />
     </PreferenceCategory>
 
-    <Preference
-        app:iconSpaceReserved="false"
-        app:allowDividerAbove="true"
-        app:icon="@drawable/ic_googleplay"
-        app:key="purchaseActions2"
-        app:isPreferenceVisible="false"
-        app:title="@string/buy_upgrade_summary" />
-
     <SwitchPreferenceCompat
         app:iconSpaceReserved="false"
         app:allowDividerAbove="true"
@@ -89,7 +81,6 @@
     <SwitchPreferenceCompat
         app:iconSpaceReserved="false"
         app:defaultValue="false"
-        app:enabled="false"
         app:key="activateDoNotDisturb"
         app:summary="@string/activateDoNotDisturbSummary"
         app:title="@string/activateDoNotDisturb" />
@@ -106,7 +97,6 @@
         app:iconSpaceReserved="false"
         app:defaultValue="false"
         app:key="useDeviceLock"
-        app:enabled="false"
         app:summary="@string/useDeviceLockDescription"
         app:title="@string/useDeviceLock" />
 

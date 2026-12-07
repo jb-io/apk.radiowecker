@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">Compensació de brillantor</string>
     <string name="bug">Informar d\'un error</string>
     <string name="bug_summary">Si us plau, fes-nos saber si alguna cosa ha anat malament.</string>
-    <string name="buy">Compra</string>
-    <string name="buy_upgrade_summary">Actualitzeu ara a la versió professional.</string>
     <string name="category_handle_power">... i quan es connecta a</string>
     <string name="category_handle_power_autostart_time">Comença dins l\'interval de temps</string>
     <string name="category_night_mode_display_management">Gestió de la pantalla</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">Arc de Sant Martí</string>
     <string name="decoration_style_rust">Rovell</string>
     <string name="delete">esborrar</string>
-    <string name="dialog_message_already_owned">Aquest article ja estava comprat.</string>
-    <string name="dialog_message_pending_purchase">Google Play encara no ha confirmat la teva compra.</string>
-    <string name="dialog_message_thank_you">Moltes gràcies!</string>
-    <string name="dialog_title_thank_you">Gràcies</string>
     <string name="digit_emphasize_quarters">Destaca els quarts</string>
     <string name="directory_background_image_select">Seleccioneu imatges</string>
-    <string name="donate">Donar</string>
     <string name="doubleTapToFinishSummary">Acabeu l\'aplicació fent doble toc a la pantalla.</string>
     <string name="doubleTapToFinishTitle">Fes doble toc per acabar</string>
     <string name="enable_particle_overlays">Habilita les superposicions de partícules</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">Exporta la configuració al fitxer</string>
     <string name="flashlight">Llanterna</string>
     <string name="frequently_asked_questions">preguntes freqüents</string>
-    <string name="gift_for_donors">Regal per la teva donació</string>
     <string name="hand_shape_arc">Arc</string>
     <string name="hand_shape_bar">Bar</string>
     <string name="hand_shape_triangle">Triangle</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">Importa la configuració</string>
     <string name="import_preferences_confirm">Voleu importar la configuració d\'aquest fitxer de còpia de seguretat?</string>
     <string name="import_preferences_failed">No s\'ha pogut importar la configuració.</string>
-    <string name="import_preferences_requires_pro">La importació de la configuració requereix Pro o Actions.</string>
     <string name="import_preferences_success">La configuració s\'ha importat correctament.</string>
     <string name="inner_circle_radius">Radi del cercle interior</string>
     <string name="length">Longitud</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">Preferències</string>
     <string name="prev">anterior</string>
     <string name="preview">Vista prèvia</string>
-    <string name="product_name_donation">Donació</string>
-    <string name="product_name_pro">Versió completa</string>
     <string name="radio">Ràdio</string>
     <string name="radio_connecting">connectant</string>
     <string name="radio_muting">silenciar anuncis</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">Contrasenya</string>
     <string name="smart_home_avm_username">Nom d\'usuari</string>
     <string name="smart_home_permission_denied">S\'ha denegat el permís per a l\'accés a la xarxa local. No es pot connectar a Fritz!Box.</string>
-    <string name="smart_home_purchase_request">Controla els teus dispositius domèstics intel·ligents AVM amb la versió Pro</string>
     <string name="snoozeAfter">Posposa automàticament després</string>
     <string name="snoozeCycles">Els cicles de repetició automàtica abans de l\'aturada automàtica</string>
     <string name="snoozeTime">Posposa el temps</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">dins del interval de temps</string>
     <string name="standbyEnabledWhileDisconnectedTitle">Mode d\'espera durant la descàrrega.</string>
     <string name="style">Estil</string>
-    <string name="subscribe">Subscriu-te</string>
-    <string name="subscription_free_trial_description">%s gratuït per a la prova.</string>
-    <string name="subscription_offer_price_for_period">%1$s per a %2$s.</string>
-    <string name="subscription_prefix_after_period">Aleshores</string>
-    <string name="subscription_prefix_subsequently">Posteriorment</string>
-    <string name="subscription_price_per_period">%1$s per %2$s.</string>
-    <string name="subscription_renewal_info">Renovació automàtica. Cancel·la en qualsevol moment.</string>
     <string name="suggestions">Suggeriments</string>
     <string name="suggestions_summary">Feu-nos saber si teniu suggeriments per a les properes versions.</string>
     <string name="text_size">Mida del text</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Robot regular</string>
     <string name="typeface_roboto_thin">Robot prim</string>
     <string name="uninstall">Desinstal·la l\'aplicació</string>
-    <string name="unit_day">Dia</string>
-    <string name="unit_days">Dies</string>
-    <string name="unit_month">Mes</string>
-    <string name="unit_months">Mesos</string>
-    <string name="unit_week">Setmana</string>
-    <string name="unit_weeks">Setmanes</string>
-    <string name="unit_year">Any</string>
-    <string name="unit_years">Anys</string>
     <string name="unlockHint">Premeu llargament per desbloquejar</string>
     <string name="useAlarmSwipeGesture">Estableix l\'alarma amb el gest de lliscar</string>
     <string name="useAlarmSwipeGestureSummary">Permet establir una alarma nova fent lliscar el dit des de la cantonada inferior esquerra.</string>

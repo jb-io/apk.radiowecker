@@ -17,6 +17,9 @@ Modifications (2026-12-07 and later):
   data, location permission). The app no longer contacts any weather service.
 - Removed Google Play Services (billing, Cast, in-app review) and the build flavors.
   All features are available without purchase.
+- Removed the photo location display in the slideshow (reverse geocoding via
+  OpenStreetMap Nominatim) and the media location permission.
+- Removed the remaining purchase management code and the commons-suncalc library.
 - See the git history for all further changes.
 
 This program is free software: you can redistribute it and/or modify

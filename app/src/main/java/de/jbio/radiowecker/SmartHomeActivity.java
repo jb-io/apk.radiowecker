@@ -18,32 +18,21 @@
 
 package de.jbio.radiowecker;
 
-import android.Manifest;
 import android.animation.LayoutTransition;
-import android.app.DatePickerDialog;
-import android.app.TimePickerDialog;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.os.Build;
 import android.os.Bundle;
-import android.os.Handler;
-import android.provider.AlarmClock;
 import android.util.Log;
 import android.view.Menu;
 import android.view.MenuItem;
-import android.view.View;
-import android.view.ViewGroup;
 import android.widget.LinearLayout;
-import android.widget.TextView;
 import android.widget.Toast;
 import androidx.annotation.NonNull;
+import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.app.AppCompatDelegate;
-import com.google.android.material.snackbar.Snackbar;
 
-import java.util.ArrayList;
-import java.util.Calendar;
-import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
 
@@ -53,9 +42,9 @@ import de.jbio.radiowecker.AvmAhaApi.models.AvmAhaDevice;
 import de.jbio.radiowecker.AvmAhaApi.models.AvmCredentials;
 
 public class SmartHomeActivity
-        extends BillingHelperActivity
+        extends AppCompatActivity
         implements AvmAhaRequestTask.AsyncResponse {
-    static final String TAG = "SmartHomeActivity";
+    private static final String TAG = SmartHomeActivity.class.getSimpleName();
     private static final int REQUEST_LOCAL_NETWORK = 101;
     private static final String PERMISSION_ACCESS_LOCAL_NETWORK = "android.permission.ACCESS_LOCAL_NETWORK";
 
@@ -67,7 +56,6 @@ public class SmartHomeActivity
     final int MENU_ITEM_PREFERENCES = 3000;
     private final HashMap<String, SmartHomeDeviceLayout> layoutHashMap = new HashMap<>();
     private LinearLayout scrollView = null;
-    private Snackbar snackbar;
     private List<AvmAhaDevice> entries = null;
     private Settings settings = null;
     AvmCredentials credentials = null;
@@ -191,16 +179,7 @@ public class SmartHomeActivity
 
     public void onDeviceStateChangeRequest(AvmAhaDevice device, String newState) {
         Log.d(TAG, "onDeviceStateChangeRequest " + device.toString());
-        if (isPurchased(PurchaseManager.ITEM_ACTIONS)) {
-            new AvmAhaRequestTask(this, credentials).setSimpleOnOff(device, newState);
-        } else {
-            // reset the switch state to the current device state
-            SmartHomeDeviceLayout layout = layoutHashMap.get(device.ain);
-            if (layout != null) {
-                layout.update(device);
-            }
-            showSubscriptionDialog();
-        }
+        new AvmAhaRequestTask(this, credentials).setSimpleOnOff(device, newState);
     }
 
     public void onAhaDeviceStateChanged(AvmAhaDevice device) {
@@ -213,59 +192,5 @@ public class SmartHomeActivity
     }
     public void onAhaConnectionError(String message) {
         Toast.makeText(this, message, Toast.LENGTH_LONG).show();
-    }
-
-
-    @Override
-    protected void onPurchasesInitialized() {
-        super.onPurchasesInitialized();
-        conditionallyShowSnackBar();
-    }
-
-    @Override
-    protected void onItemPurchased(String sku) {
-        super.onItemPurchased(sku);
-        conditionallyShowSnackBar();
-    }
-
-    private void conditionallyShowSnackBar() {
-        if (!isPurchased(PurchaseManager.ITEM_ACTIONS)) {
-            View view = findViewById(android.R.id.content);
-            snackbar = Snackbar.make(
-                    view, R.string.smart_home_purchase_request, Snackbar.LENGTH_INDEFINITE
-            );
-            int color = Utility.getRandomMaterialColor(this);
-            int textColor = Utility.getContrastColor(color);
-            View snackbarView = snackbar.getView();
-            snackbarView.setBackgroundColor(color);
-            snackbar.setActionTextColor(textColor);
-
-            ViewGroup.MarginLayoutParams params = (ViewGroup.MarginLayoutParams) snackbarView.getLayoutParams();
-            if (params != null) {
-                params.bottomMargin = 75;
-                snackbarView.setLayoutParams(params);
-            }
-
-            TextView tv = snackbarView.findViewById(com.google.android.material.R.id.snackbar_text);
-            tv.setTextColor(textColor);
-
-            snackbar.setAction(android.R.string.ok, new RequestPurchaseListener());
-            snackbar.show();
-        } else {
-            dismissSnackBar();
-        }
-    }
-
-    public class RequestPurchaseListener implements View.OnClickListener {
-        @Override
-        public void onClick(View v) {
-            showSubscriptionDialog();
-        }
-    }
-    void dismissSnackBar() {
-        if (snackbar != null && snackbar.isShown()) {
-            snackbar.dismiss();
-            snackbar = null;
-        }
     }
 }

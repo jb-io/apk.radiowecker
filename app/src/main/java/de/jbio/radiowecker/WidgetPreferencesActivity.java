@@ -22,12 +22,11 @@ import android.appwidget.AppWidgetManager;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
-import android.util.Log;
 import android.view.View;
 import android.widget.RemoteViews;
 
 import androidx.appcompat.app.ActionBar;
-import androidx.preference.Preference;
+import androidx.appcompat.app.AppCompatActivity;
 import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceManager;
 
@@ -36,9 +35,7 @@ import de.jbio.radiowecker.widget.ClockWidgetProvider;
 import java.util.Locale;
 import java.util.Map;
 
-public class WidgetPreferencesActivity extends BillingHelperActivity {
-    private static final String TAG = WidgetPreferencesActivity.class.getSimpleName();
-
+public class WidgetPreferencesActivity extends AppCompatActivity {
     public int appWidgetId = -1;
     private SettingsFragment fragment = null;
 
@@ -48,7 +45,7 @@ public class WidgetPreferencesActivity extends BillingHelperActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.widget_preferences_activity);
         if (savedInstanceState == null) {
-            fragment = SettingsFragment.newInstance(appWidgetId, false);
+            fragment = SettingsFragment.newInstance(appWidgetId);
             getSupportFragmentManager()
                     .beginTransaction()
                     .replace(R.id.settings, fragment)
@@ -77,42 +74,6 @@ public class WidgetPreferencesActivity extends BillingHelperActivity {
         Intent resultValue = new Intent().putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, appWidgetId);
         setResult(RESULT_CANCELED, resultValue);
         finish();
-    }
-
-
-    @Override
-    protected void onPurchasesInitialized() {
-        Log.d(TAG, "onPurchasesInitialized()");
-        runOnUiThread(() -> {
-                    if (isFinishing() || isDestroyed()) return;
-                    fragment = SettingsFragment.newInstance(appWidgetId,
-                            isPurchased(PurchaseManager.ITEM_WEATHER_DATA)
-                    );
-
-                    getSupportFragmentManager()
-                            .beginTransaction()
-                            .replace(R.id.settings, fragment)
-                            .commit();
-                }
-        );
-    }
-
-    @Override
-    protected void onItemPurchased(String sku) {
-        super.onItemPurchased(sku);
-        Log.d(TAG, "onItemPurchased( " + sku + ")");
-        runOnUiThread(() -> {
-                    if (isFinishing() || isDestroyed()) return;
-                    fragment = SettingsFragment.newInstance(appWidgetId,
-                            isPurchased(PurchaseManager.ITEM_WEATHER_DATA)
-                    );
-
-                    getSupportFragmentManager()
-                            .beginTransaction()
-                            .replace(R.id.settings, fragment)
-                            .commit();
-                }
-        );
     }
 
     private void updateWidget() {
@@ -145,30 +106,13 @@ public class WidgetPreferencesActivity extends BillingHelperActivity {
 
     public static class SettingsFragment extends PreferenceFragmentCompat {
         private Map<String, Object> backupValues = null;
-        Preference.OnPreferenceClickListener purchasePreferenceClickListener =
-                preference -> {
-                    WidgetPreferencesActivity activity = (WidgetPreferencesActivity) getActivity();
-                    if (activity != null) {
-                        Log.d(TAG, "showSubscriptionDialog()");
-                        activity.showSubscriptionDialog();
-                    }
-                    return true;
-                };
 
-        public static SettingsFragment newInstance(int appWidgetId, boolean isPurchased) {
+        public static SettingsFragment newInstance(int appWidgetId) {
             Bundle args = new Bundle();
             args.putInt("appWidgetId", appWidgetId);
-            args.putBoolean("is_purchased", isPurchased);
             SettingsFragment f = new SettingsFragment();
             f.setArguments(args);
             return f;
-        }
-
-        @Override
-        public void onResume() {
-            Log.d(TAG, "onResume");
-            super.onResume();
-            initPurchasePreference();
         }
 
         public void restoreValues() {
@@ -220,37 +164,6 @@ public class WidgetPreferencesActivity extends BillingHelperActivity {
                 }
             }
             setPreferencesFromResource(R.xml.widget_root_preferences, rootKey);
-        }
-
-        private void initPurchasePreference() {
-            Log.d(TAG, "initPurchasePreference(" + "purchaseDesignPackage" + ")");
-            Preference purchasePreference = findPreference("purchaseDesignPackage");
-            if (purchasePreference != null) {
-                purchasePreference.setOnPreferenceClickListener(purchasePreferenceClickListener);
-            }
-            boolean is_purchased = false;
-            Bundle args = getArguments();
-            if (args != null) {
-                is_purchased = args.getBoolean("is_purchased", false);
-            }
-            showPreference(!is_purchased);
-            enablePreference(is_purchased);
-        }
-
-        private void showPreference(boolean visible) {
-            Log.d(TAG, "showPreference(" + "purchaseDesignPackage" + "," + visible + ")");
-            Preference preference = findPreference("purchaseDesignPackage");
-            if (preference != null) {
-                preference.setVisible(visible);
-            }
-        }
-
-        private void enablePreference(boolean visible) {
-            Log.d(TAG, "enablePreference(" + "category_appearance" + "," + visible + ")");
-            Preference preference = findPreference("category_appearance");
-            if (preference != null) {
-                preference.setEnabled(visible);
-            }
         }
     }
 }

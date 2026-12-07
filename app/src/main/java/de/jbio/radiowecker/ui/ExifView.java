@@ -26,14 +26,12 @@ import android.view.View;
 import androidx.exifinterface.media.ExifInterface;
 
 import de.jbio.radiowecker.databinding.ExifViewBinding;
-import de.jbio.radiowecker.geocoder.GeocoderApi;
-import de.jbio.radiowecker.geocoder.City;
 
 import java.io.File;
 import java.io.IOException;
 
 public class ExifView {
-    private final static String TAG = "ExifView";
+    private static final String TAG = ExifView.class.getSimpleName();
     private final ExifViewBinding exifBinding;
 
     public ExifView(Context mContext) {
@@ -45,7 +43,7 @@ public class ExifView {
         return exifBinding.getRoot();
     }
 
-    public Boolean getExifView(Context mContext, File file, int secondaryColor) {
+    public Boolean getExifView(File file, int secondaryColor) {
         Log.d(TAG, "getExifInformation");
 
         if (file == null) {
@@ -55,8 +53,6 @@ public class ExifView {
         try {
             String exifDate = "";
             String exifTime = "";
-            String exifCity = "";
-            String exifCountry = "";
 
             exifBinding.setExifTextColor(secondaryColor);
 
@@ -70,40 +66,13 @@ public class ExifView {
                 exifTime = exifDateTime[1];
             }
 
-            String tagGpsLatitude = exif.getAttribute(ExifInterface.TAG_GPS_LATITUDE);
-            String tagGpsLongitude = exif.getAttribute(ExifInterface.TAG_GPS_LONGITUDE);
-            if (tagGpsLatitude != null && tagGpsLongitude != null) {
-                String[] separatedLat = tagGpsLatitude.split(",");
-                String[] separatedLong = tagGpsLongitude.split(",");
-                double lat = convertArcMinToDegrees(separatedLat);
-                double lon = convertArcMinToDegrees(separatedLong);
-                City city = GeocoderApi.findCityByCoordinates(mContext, lat, lon);
-                if (city != null) {
-                    exifCity = city.name;
-                    exifCountry = city.countryName;
-                }
-            }
-
             exifBinding.setExifDate(exifDate);
             exifBinding.setExifTime(exifTime);
-            exifBinding.setExifCity(exifCity);
-            exifBinding.setExifCountry(exifCountry);
 
             return true;
         } catch (IOException | IndexOutOfBoundsException e) {
             Log.e(TAG, "exception: ", e);
             return false;
         }
-    }
-
-    private double convertArcMinToDegrees(String[] separated) {
-        double convert;
-        String[] separated2 = separated[2].split("/");
-        convert = Double.parseDouble(separated2[0]) / Double.parseDouble(separated2[1]) / 60;
-        String[] separated1 = separated[1].split("/");
-        convert = (Double.parseDouble(separated1[0]) + convert) / Double.parseDouble(separated1[1]) / 60;
-        String[] separated0 = separated[0].split("/");
-        convert = Double.parseDouble(separated0[0]) + convert;
-        return convert;
     }
 }

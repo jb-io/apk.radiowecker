@@ -64,7 +64,6 @@ public class ManageAlarmSoundsDialogFragment extends AppCompatDialogFragment {
     private ListView listView;
     private AlarmToneAdapter arrayAdapter;
     private Uri selectedUri;
-    private boolean isPurchased = false;
     private Context context;
 
     private Context getResolvedContext() {
@@ -172,10 +171,6 @@ public class ManageAlarmSoundsDialogFragment extends AppCompatDialogFragment {
         }
     }
 
-    public void setIsPurchased(boolean isPurchased) {
-        this.isPurchased = isPurchased;
-    }
-
     private File[] listFiles() {
         if (DIRECTORY == null) {
             return null;
@@ -206,26 +201,8 @@ public class ManageAlarmSoundsDialogFragment extends AppCompatDialogFragment {
         View view = inflater.inflate(R.layout.manage_alarm_sounds_dialog, null);
         listView = view.findViewById(R.id.listView);
         Button addCustomAlarmTone = view.findViewById(R.id.addCustomAlarmTone);
-        String btnTxt = ctx.getString(R.string.add_custom_alarm_tone);
-        if (!isPurchased) {
-            String productName = ctx.getString(R.string.product_name_pro);
-            btnTxt += "\n (" + productName + ")";
-            int color = Utility.getRandomMaterialColor(ctx);
-            int textColor = Utility.getContrastColor(color);
-            addCustomAlarmTone.setBackgroundColor(color);
-            addCustomAlarmTone.setTextColor(textColor);
-        }
-        addCustomAlarmTone.setText(btnTxt);
+        addCustomAlarmTone.setText(ctx.getString(R.string.add_custom_alarm_tone));
         addCustomAlarmTone.setOnClickListener(view1 -> {
-
-            if (!isPurchased) {
-                if (mListener != null) {
-                    mListener.onPurchaseRequested();
-                    dismiss();
-                    return;
-                }
-            }
-
             String permission =
                     (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU)
                             ? Manifest.permission.READ_MEDIA_AUDIO
@@ -353,7 +330,5 @@ public class ManageAlarmSoundsDialogFragment extends AppCompatDialogFragment {
 
     public interface ManageAlarmSoundsDialogListener {
         void onAlarmToneSelected(Uri uri, String name);
-
-        void onPurchaseRequested();
     }
 }

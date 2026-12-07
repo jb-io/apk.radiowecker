@@ -68,7 +68,6 @@ public class ManageFontsDialogFragment extends AppCompatDialogFragment {
     Button btnAddCustomFont;
     FontAdapter arrayAdapter;
     Uri selectedUri;
-    boolean isPurchased = false;
 
     private final ActivityResultLauncher<Intent> selectFontLauncher =
             registerForActivityResult(new ActivityResultContracts.StartActivityForResult(), result -> {
@@ -139,10 +138,6 @@ public class ManageFontsDialogFragment extends AppCompatDialogFragment {
         return builder.toString();
     }
 
-    public void setIsPurchased(boolean isPurchased) {
-        this.isPurchased = isPurchased;
-    }
-
     public File[] listFiles() {
         if (DIRECTORY == null) return null;
         return DIRECTORY.listFiles();
@@ -168,27 +163,9 @@ public class ManageFontsDialogFragment extends AppCompatDialogFragment {
         listView = view.findViewById(R.id.listView);
         btnAddCustomFont = view.findViewById(R.id.addCustomAlarmTone);
 
-        String btnTxt = context.getString(R.string.add_custom_font);
-        if (!isPurchased) {
-            String productName = context.getString(R.string.product_name_pro);
-            btnTxt += "\n (" + productName + ")";
-            int color = Utility.getRandomMaterialColor(context);
-            int textColor = Utility.getContrastColor(color);
-            btnAddCustomFont.setBackgroundColor(color);
-            btnAddCustomFont.setTextColor(textColor);
-        }
-        btnAddCustomFont.setText(btnTxt);
+        btnAddCustomFont.setText(context.getString(R.string.add_custom_font));
 
         btnAddCustomFont.setOnClickListener(view1 -> {
-
-            if (!isPurchased) {
-                if (mListener != null) {
-                    mListener.onPurchaseRequested();
-                    dismiss();
-                    return;
-                }
-            }
-
             if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU
                     && !hasPermission()) {
                 requestPermissionLauncher.launch(Manifest.permission.READ_EXTERNAL_STORAGE);
@@ -393,7 +370,5 @@ public class ManageFontsDialogFragment extends AppCompatDialogFragment {
 
     public interface ManageFontsDialogListener {
         void onFontSelected(Uri uri, String name);
-
-        void onPurchaseRequested();
     }
 }

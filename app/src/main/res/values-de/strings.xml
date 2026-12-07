@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">Helligkeits-Richtwert</string>
     <string name="bug">Fehler melden</string>
     <string name="bug_summary">Bitte lassen Sie uns wissen, wenn etwas schief gelaufen ist.</string>
-    <string name="buy">Kaufen</string>
-    <string name="buy_upgrade_summary">Jetzt auf die Pro-Version upgraden!</string>
     <string name="category_handle_power">… und wenn verbunden mit</string>
     <string name="category_handle_power_autostart_time">Starte im Zeitraum</string>
     <string name="category_night_mode_display_management">Display Management</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">Regenbogen</string>
     <string name="decoration_style_rust">Rost</string>
     <string name="delete">löschen</string>
-    <string name="dialog_message_already_owned">Sie besitzen dieses Product bereits.</string>
-    <string name="dialog_message_pending_purchase">Ihr Kauf wird verarbeitet, wurde durch Google Play aber noch nicht bestätigt.</string>
-    <string name="dialog_message_thank_you">Vielen Dank für Ihre Unterstützung.</string>
-    <string name="dialog_title_thank_you">Dankeschön!</string>
     <string name="digit_emphasize_quarters">Viertel hervorheben</string>
     <string name="directory_background_image_select">Bilder auswählen</string>
-    <string name="donate">Spenden</string>
     <string name="doubleTapToFinishSummary">Beenden Sie die App durch doppeltes Tippen auf den Bildschirm.</string>
     <string name="doubleTapToFinishTitle">Doppeltipp zum Beenden</string>
     <string name="enable_particle_overlays">Partikel-Overlays aktivieren</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">Einstellungen in Datei exportieren</string>
     <string name="flashlight">Taschenlampe</string>
     <string name="frequently_asked_questions">Häufig gestellte Fragen</string>
-    <string name="gift_for_donors">Geschenk für Ihre Spende</string>
     <string name="hand_shape_arc">Bogen</string>
     <string name="hand_shape_bar">Balken</string>
     <string name="hand_shape_triangle">Dreieck</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">Einstellungen importieren</string>
     <string name="import_preferences_confirm">Möchten Sie die Einstellungen aus dieser Sicherungsdatei importieren?</string>
     <string name="import_preferences_failed">Fehler beim Importieren der Einstellungen.</string>
-    <string name="import_preferences_requires_pro">Das Importieren von Einstellungen erfordert Pro oder Actions.</string>
     <string name="import_preferences_success">Einstellungen erfolgreich importiert.</string>
     <string name="inner_circle_radius">Radius des inneren Kreises</string>
     <string name="length">Länge</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">Einstellungen</string>
     <string name="prev">vorheriges</string>
     <string name="preview">Vorschau</string>
-    <string name="product_name_donation">Spende</string>
-    <string name="product_name_pro">Vollversion</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">verbinde</string>
     <string name="radio_muting">Werbung stummschalten</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">Passwort</string>
     <string name="smart_home_avm_username">Username</string>
     <string name="smart_home_permission_denied">Berechtigung für den Zugriff auf das lokale Netzwerk verweigert. Verbindung zur Fritz!Box nicht möglich.</string>
-    <string name="smart_home_purchase_request">AVM Geräte schalten mit der Pro Version</string>
     <string name="snoozeAfter">Automatisch schlummern nach</string>
     <string name="snoozeCycles">Maximale Wiederholungen der Schlummerfunktion vor Auto-Stopp</string>
     <string name="snoozeTime">Schlummerzeit</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">im Zeitraum</string>
     <string name="standbyEnabledWhileDisconnectedTitle">Standbymodus auch beim Entladen</string>
     <string name="style">Stil</string>
-    <string name="subscribe">Abonnieren</string>
-    <string name="subscription_free_trial_description">%s kostenlos testen.</string>
-    <string name="subscription_offer_price_for_period">%1$s für %2$s.</string>
-    <string name="subscription_prefix_after_period">Danach </string>
-    <string name="subscription_prefix_subsequently">Anschließend </string>
-    <string name="subscription_price_per_period">%1$s pro %2$s.</string>
-    <string name="subscription_renewal_info">Automatische Verlängerung. Jederzeit kündbar.</string>
     <string name="suggestions">Ideen</string>
     <string name="suggestions_summary">Ideen für kommende Versionen melden</string>
     <string name="text_size">Schriftgröße</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Roboto Regular</string>
     <string name="typeface_roboto_thin">Roboto Thin</string>
     <string name="uninstall">Anwendung deinstallieren</string>
-    <string name="unit_day">Tag</string>
-    <string name="unit_days">Tage</string>
-    <string name="unit_month">Monat</string>
-    <string name="unit_months">Monate</string>
-    <string name="unit_week">Woche</string>
-    <string name="unit_weeks">Wochen</string>
-    <string name="unit_year">Jahr</string>
-    <string name="unit_years">Jahre</string>
     <string name="unlockHint">Lange Drücken zum Entsperren</string>
     <string name="useAlarmSwipeGesture">Alarm stellen via Wischgeste</string>
     <string name="useAlarmSwipeGestureSummary">Einmalige Weckzeiten können schnell per Wischen aus der unteren linken Ecke eingestellt werden.</string>

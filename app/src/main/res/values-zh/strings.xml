@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">螢幕亮度偏移</string>
     <string name="bug">报告错误</string>
     <string name="bug_summary">如果出现问题，请告诉我们。</string>
-    <string name="buy">購買</string>
-    <string name="buy_upgrade_summary">立即升级到专业版。</string>
     <string name="category_handle_power">連接以下時自動開啟</string>
     <string name="category_handle_power_autostart_time">在設定範圍內開始</string>
     <string name="category_night_mode_display_management">显示管理</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">彩虹</string>
     <string name="decoration_style_rust">锈</string>
     <string name="delete">刪除</string>
-    <string name="dialog_message_already_owned">该商品已被购买。</string>
-    <string name="dialog_message_pending_purchase">Google Play 尚未确认您的购买。</string>
-    <string name="dialog_message_thank_you">十分感謝！</string>
-    <string name="dialog_title_thank_you">謝謝</string>
     <string name="digit_emphasize_quarters">强调宿舍</string>
     <string name="directory_background_image_select">选择图像</string>
-    <string name="donate">贊助</string>
     <string name="doubleTapToFinishSummary">雙擊螢幕以完成應用程式</string>
     <string name="doubleTapToFinishTitle">雙擊以完成</string>
     <string name="enable_particle_overlays">啟用粒子疊加</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">将设置导出到文件</string>
     <string name="flashlight">手电筒</string>
     <string name="frequently_asked_questions">常见问题</string>
-    <string name="gift_for_donors">为您的捐赠献上一份礼物</string>
     <string name="hand_shape_arc">弧</string>
     <string name="hand_shape_bar">酒吧</string>
     <string name="hand_shape_triangle">三角形</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">导入设置</string>
     <string name="import_preferences_confirm">您想从此备份文件导入设置吗？</string>
     <string name="import_preferences_failed">导入设置失败。</string>
-    <string name="import_preferences_requires_pro">导入设置需要 Pro 或 Actions。</string>
     <string name="import_preferences_success">设置导入成功。</string>
     <string name="inner_circle_radius">内圆半径</string>
     <string name="length">长度</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">偏好设置</string>
     <string name="prev">以前的</string>
     <string name="preview">預覽</string>
-    <string name="product_name_donation">贊助</string>
-    <string name="product_name_pro">完整版</string>
     <string name="radio">收音機</string>
     <string name="radio_connecting">连接</string>
     <string name="radio_muting">静音广告</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">密码</string>
     <string name="smart_home_avm_username">Username</string>
     <string name="smart_home_permission_denied">本地网络访问权限被拒绝。无法连接到 Fritz!Box。</string>
-    <string name="smart_home_purchase_request">Control your AVM smart home devices with the Pro version</string>
     <string name="snoozeAfter">之后自动贪睡</string>
     <string name="snoozeCycles">Auto snooze cycles before auto stop</string>
     <string name="snoozeTime">貪睡時間</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">时间范围内</string>
     <string name="standbyEnabledWhileDisconnectedTitle">使用電池期間執行待命模式</string>
     <string name="style">风格</string>
-    <string name="subscribe">Subscribe</string>
-    <string name="subscription_free_trial_description">%s 免费试用。</string>
-    <string name="subscription_offer_price_for_period">%1$s for %2$s.</string>
-    <string name="subscription_prefix_after_period">Then</string>
-    <string name="subscription_prefix_subsequently">Subsequently</string>
-    <string name="subscription_price_per_period">%1$s per %2$s.</string>
-    <string name="subscription_renewal_info">Auto-renews. Cancel anytime.</string>
     <string name="suggestions">Suggestions</string>
     <string name="suggestions_summary">Let us know if you have any suggestions upcoming versions.</string>
     <string name="text_size">Text size</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Roboto regular</string>
     <string name="typeface_roboto_thin">Roboto thin</string>
     <string name="uninstall">解除安裝應用程式</string>
-    <string name="unit_day">Day</string>
-    <string name="unit_days">Days</string>
-    <string name="unit_month">Month</string>
-    <string name="unit_months">Months</string>
-    <string name="unit_week">Week</string>
-    <string name="unit_weeks">Weeks</string>
-    <string name="unit_year">Year</string>
-    <string name="unit_years">Years</string>
     <string name="unlockHint">Long press to unlock</string>
     <string name="useAlarmSwipeGesture">設定鬧鐘透過滑動手勢</string>
     <string name="useAlarmSwipeGestureSummary">Allows to set a new alarm with a swipe from the lower left corner.</string>

@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">Fényerő kiegyenlítése</string>
     <string name="bug">Hiba bejelentése</string>
     <string name="bug_summary">Kérjük, értesítsen bennünket, ha valami hiba történt.</string>
-    <string name="buy">Vásárlás.</string>
-    <string name="buy_upgrade_summary">Frissítsen most a professzionális verzióra.</string>
     <string name="category_handle_power">... és amikor csatlakoztatva a(z)</string>
     <string name="category_handle_power_autostart_time">Indítás az adott időtartományban</string>
     <string name="category_night_mode_display_management">Megjelenítés kezelése</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">Szivárvány</string>
     <string name="decoration_style_rust">Rozsda</string>
     <string name="delete">Törlés</string>
-    <string name="dialog_message_already_owned">Ezt a terméket már megvásárolták.</string>
-    <string name="dialog_message_pending_purchase">Vásárlását még nem erősítette meg a Google Play.</string>
-    <string name="dialog_message_thank_you">Nagyon szépen köszönöm!</string>
-    <string name="dialog_title_thank_you">Köszi</string>
     <string name="digit_emphasize_quarters">Hangsúlyozza a negyedeket</string>
     <string name="directory_background_image_select">Válasszon képeket</string>
-    <string name="donate">Adomány</string>
     <string name="doubleTapToFinishSummary">Bezárja az alkalmazást a képernyő kettős megérintésével.</string>
     <string name="doubleTapToFinishTitle">Koppintson duplán a befejezéshez</string>
     <string name="enable_particle_overlays">Részecskék engedélyezése</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">Beállítások exportálása fájlba</string>
     <string name="flashlight">Zseblámpa</string>
     <string name="frequently_asked_questions">gyakran ismételt kérdések</string>
-    <string name="gift_for_donors">Ajándék adományodért</string>
     <string name="hand_shape_arc">Ív</string>
     <string name="hand_shape_bar">Bár</string>
     <string name="hand_shape_triangle">Háromszög</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">Beállítások importálása</string>
     <string name="import_preferences_confirm">Szeretné importálni a beállításokat ebből a biztonsági mentési fájlból?</string>
     <string name="import_preferences_failed">Nem sikerült importálni a beállításokat.</string>
-    <string name="import_preferences_requires_pro">A beállítások importálásához Pro vagy Actions programra van szükség.</string>
     <string name="import_preferences_success">A beállítások importálása sikeres volt.</string>
     <string name="inner_circle_radius">Belső kör sugara</string>
     <string name="length">Hossz</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">Preferences</string>
     <string name="prev">előző</string>
     <string name="preview">Előnézet</string>
-    <string name="product_name_donation">Adomány</string>
-    <string name="product_name_pro">Teljes verzió</string>
     <string name="radio">Rádió</string>
     <string name="radio_connecting">összekötő</string>
     <string name="radio_muting">hirdetések elnémítása</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">Jelszó</string>
     <string name="smart_home_avm_username">Felhasználónév</string>
     <string name="smart_home_permission_denied">A helyi hálózati hozzáférés engedélye megtagadva. Nem lehet csatlakozni a Fritz!Boxhoz.</string>
-    <string name="smart_home_purchase_request">Irányítsd AVM intelligens otthoni eszközeidet a Pro verzióval</string>
     <string name="snoozeAfter">Automatikus szundi után</string>
     <string name="snoozeCycles">Az automatikus szundi ciklus az automatikus leállítás előtt</string>
     <string name="snoozeTime">Szundi idő</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">időtartományon belül</string>
     <string name="standbyEnabledWhileDisconnectedTitle">Készenléti üzemmód kisütés közben</string>
     <string name="style">Stílus</string>
-    <string name="subscribe">Iratkozz fel</string>
-    <string name="subscription_free_trial_description">%s ingyenes próbaverzióra.</string>
-    <string name="subscription_offer_price_for_period">%1$s – %2$s.</string>
-    <string name="subscription_prefix_after_period">Majd</string>
-    <string name="subscription_prefix_subsequently">Később</string>
-    <string name="subscription_price_per_period">%1$s/%2$s.</string>
-    <string name="subscription_renewal_info">Automatikus megújítás. Bármikor lemondhatja.</string>
     <string name="suggestions">Javaslatok</string>
     <string name="suggestions_summary">Ossza meg velünk, ha bármilyen javaslata van a közelgő verziókkal kapcsolatban.</string>
     <string name="text_size">Szöveg mérete</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Roboto szabályos</string>
     <string name="typeface_roboto_thin">Roboto vékony</string>
     <string name="uninstall">Az applikáció eltávolítása</string>
-    <string name="unit_day">Nap</string>
-    <string name="unit_days">Napok</string>
-    <string name="unit_month">Hónap</string>
-    <string name="unit_months">Hónapok</string>
-    <string name="unit_week">Hét</string>
-    <string name="unit_weeks">Hetek</string>
-    <string name="unit_year">Év</string>
-    <string name="unit_years">Évek</string>
     <string name="unlockHint">Nyomja meg hosszan a feloldáshoz</string>
     <string name="useAlarmSwipeGesture">Állítsa be az ébresztést az ujjmozdulattal</string>
     <string name="useAlarmSwipeGestureSummary">Lehetővé teszi új ébresztés beállítását a bal alsó sarokból történő csúsztatással.</string>

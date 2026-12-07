@@ -41,6 +41,3 @@
 -keepclassmembers class * {
     @com.google.gson.annotations.SerializedName <fields>;
 }
-
-# ProGuard rules for findbugs annotations (referenced by suncalc)
--dontwarn edu.umd.cs.findbugs.annotations.**

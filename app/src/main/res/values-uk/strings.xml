@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">Зміщення яскравості</string>
     <string name="bug">Повідомити про помилку</string>
     <string name="bug_summary">Будь ласка, повідомте нам, якщо щось пішло не так.</string>
-    <string name="buy">Купити</string>
-    <string name="buy_upgrade_summary">Оновити до PRO версії</string>
     <string name="category_handle_power">... і коли приєднані</string>
     <string name="category_handle_power_autostart_time">Вмикати у зазначеному інтервалі</string>
     <string name="category_night_mode_display_management">Керування дисплеєм</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">Веселка</string>
     <string name="decoration_style_rust">Іржа</string>
     <string name="delete">Видалити</string>
-    <string name="dialog_message_already_owned">Куплено!</string>
-    <string name="dialog_message_pending_purchase">Ваша покупка ще не була підтверджена Google Play.</string>
-    <string name="dialog_message_thank_you">Дуже Вам дякуємо!</string>
-    <string name="dialog_title_thank_you">Подяка</string>
     <string name="digit_emphasize_quarters">Виділені чверті</string>
     <string name="directory_background_image_select">Вибрати зображення</string>
-    <string name="donate">Пожертвувати</string>
     <string name="doubleTapToFinishSummary">Щоб закрити додаток, двічі торкніться екрану.</string>
     <string name="doubleTapToFinishTitle">Торкніться двічі, щоб закрити</string>
     <string name="enable_particle_overlays">Увімкнути частинки</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">Експортувати налаштування у файл</string>
     <string name="flashlight">Ліхтарик</string>
     <string name="frequently_asked_questions">часті запитання</string>
-    <string name="gift_for_donors">Подарунок за вашу пожертву</string>
     <string name="hand_shape_arc">Дуга</string>
     <string name="hand_shape_bar">Панель</string>
     <string name="hand_shape_triangle">Трикутник</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">Імпортувати налаштування</string>
     <string name="import_preferences_confirm">Бажаєте імпортувати налаштування з цього файлу резервної копії?</string>
     <string name="import_preferences_failed">Не вдалося імпортувати налаштування.</string>
-    <string name="import_preferences_requires_pro">Імпорт налаштувань вимагає Pro або Actions.</string>
     <string name="import_preferences_success">Налаштування успішно імпортовано.</string>
     <string name="inner_circle_radius">Внутрішній радіус кола</string>
     <string name="length">Довжина</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">Налаштування</string>
     <string name="prev">Попередній</string>
     <string name="preview">Перегляд</string>
-    <string name="product_name_donation">Пожертва</string>
-    <string name="product_name_pro">Повна версія</string>
     <string name="radio">Радіо</string>
     <string name="radio_connecting">підключення</string>
     <string name="radio_muting">вимкнення реклами</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">Пароль</string>
     <string name="smart_home_avm_username">Ім’я користувача</string>
     <string name="smart_home_permission_denied">Доступ до локальної мережі відхилено. Не вдається підключитися до Fritz!Box.</string>
-    <string name="smart_home_purchase_request">Керуйте своїми розумними пристроями AVM за допомогою Pro версії</string>
     <string name="snoozeAfter">Автоповтор через</string>
     <string name="snoozeCycles">Цикли автоповтору до автозупинки</string>
     <string name="snoozeTime">Час до повторного сигналу</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">протягом часового діапазону</string>
     <string name="standbyEnabledWhileDisconnectedTitle">Режим очікування від батареї.</string>
     <string name="style">Стиль</string>
-    <string name="subscribe">Підписатися</string>
-    <string name="subscription_free_trial_description">%s безкоштовно для ознайомлення.</string>
-    <string name="subscription_offer_price_for_period">%1$s за %2$s.</string>
-    <string name="subscription_prefix_after_period">Потім</string>
-    <string name="subscription_prefix_subsequently">Згодом</string>
-    <string name="subscription_price_per_period">%1$s за %2$s.</string>
-    <string name="subscription_renewal_info">Автопродовження. Скасування в будь-який час.</string>
     <string name="suggestions">Пропозиції</string>
     <string name="suggestions_summary">Дайте нам знати, якщо у вас є пропозиції щодо майбутніх версій.</string>
     <string name="text_size">Розмір тексту</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Roboto звичайний</string>
     <string name="typeface_roboto_thin">Roboto тонкий</string>
     <string name="uninstall">Видалити додаток</string>
-    <string name="unit_day">День</string>
-    <string name="unit_days">Днів</string>
-    <string name="unit_month">Місяць</string>
-    <string name="unit_months">Місяців</string>
-    <string name="unit_week">Тиждень</string>
-    <string name="unit_weeks">Тижнів</string>
-    <string name="unit_year">Рік</string>
-    <string name="unit_years">Років</string>
     <string name="unlockHint">Довге натискання для розблокування</string>
     <string name="useAlarmSwipeGesture">Установити будильник свайпом</string>
     <string name="useAlarmSwipeGestureSummary">Дозволяє встановити новий будильник помахом з нижнього лівого кута.</string>

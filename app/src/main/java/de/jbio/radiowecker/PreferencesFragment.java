@@ -52,7 +52,6 @@ import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AlertDialog;
-import androidx.core.content.ContextCompat;
 import androidx.lifecycle.LifecycleOwner;
 import androidx.preference.ListPreference;
 import androidx.preference.Preference;
@@ -62,7 +61,6 @@ import androidx.preference.PreferenceScreen;
 import androidx.preference.SwitchPreferenceCompat;
 import androidx.recyclerview.widget.RecyclerView;
 
-import de.jbio.radiowecker.BillingHelperActivity;
 import de.jbio.radiowecker.models.CopyImagesDataHolder;
 import de.jbio.radiowecker.models.ParticleEffect;
 import de.jbio.radiowecker.models.ThemePreset;
@@ -122,18 +120,6 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
     private Settings settings = null;
     private Context mContext = null;
     private DevicePolicyWrapper devicePolicyWrapper;
-    Preference.OnPreferenceClickListener purchasePreferenceClickListener =
-            preference -> {
-                String key = preference.getKey();
-                Log.i(TAG, "open billing dialog for " + key);
-                PreferencesActivity activity = ((PreferencesActivity) mContext);
-                if ("donation_play".equals(key)){
-                    activity.showPurchaseDialog();
-                } else {
-                    activity.showSubscriptionDialog();
-                }
-                return true;
-            };
     SharedPreferences.OnSharedPreferenceChangeListener prefChangedListener =
             new SharedPreferences.OnSharedPreferenceChangeListener() {
                 @Override
@@ -313,7 +299,7 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
             });
 
     // Registers a photo picker activity launcher
-    // We use OpenMultipleDocuments instead of PickMultipleVisualMedia to allow "select all" and access to the exif location
+    // We use OpenMultipleDocuments instead of PickMultipleVisualMedia to allow "select all"
     private final ActivityResultLauncher<String[]> pickBackgroundImages =
             registerForActivityResult(new ActivityResultContracts.OpenMultipleDocuments(), uris -> {
                 if (uris != null && !uris.isEmpty()) {
@@ -324,12 +310,6 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
                 } else {
                     Log.d("OpenMultipleDocuments", "No media selected");
                 }
-            });
-
-    // Launcher for the permission
-    private final ActivityResultLauncher<String> requestPermissionLauncher =
-            registerForActivityResult(new ActivityResultContracts.RequestPermission(), isGranted -> {
-                pickBackgroundImages.launch(new String[]{"image/*"});
             });
 
     private final ActivityResultLauncher<Intent> exportFileLauncher =
@@ -445,75 +425,6 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
         }
     }
 
-    private void resetAlwaysOnModeIfNotPurchased() {
-        if (isPurchased(PurchaseManager.ITEM_ACTIONS)) {
-            return;
-        }
-        SharedPreferences prefs = getPreferenceManager().getSharedPreferences();
-        SharedPreferences.Editor editor = prefs.edit();
-        editor.putBoolean("standbyEnabledWhileDisconnected", false);
-        editor.putBoolean("scheduledAutoStartEnabled", false);
-        editor.apply();
-    }
-
-    private void resetUseDeviceLockIfNotPurchased() {
-        if (isPurchased(PurchaseManager.ITEM_ACTIONS)) {
-            return;
-        }
-        SharedPreferences prefs = getPreferenceManager().getSharedPreferences();
-        SharedPreferences.Editor editor = prefs.edit();
-        editor.putBoolean("useDeviceLock", false);
-        editor.apply();
-        setupDeviceAdministratorPermissions(prefs);
-    }
-
-    void onPurchasesInitialized() {
-        resetAlwaysOnModeIfNotPurchased();
-        resetUseDeviceLockIfNotPurchased();
-    }
-
-    private void togglePurchasePreferences() {
-        boolean isPurchasedDonation = isPurchased(PurchaseManager.ITEM_DONATION);
-        boolean isPurchasedWeather = isPurchased(PurchaseManager.ITEM_WEATHER_DATA);
-        boolean isPurchasedActions = isPurchased(PurchaseManager.ITEM_ACTIONS);
-        Log.i(TAG, "actions: " + isPurchasedActions);
-        Log.i(TAG, "weather: " + isPurchasedWeather);
-        Log.i(TAG, "donation: " + isPurchasedDonation);
-        enablePreference("expert_screen", isPurchasedActions);
-        enablePreference("scheduled_autostart_screen", isPurchasedActions);
-        enablePreference("activateDoNotDisturb", isPurchasedActions);
-        enablePreference("speakTime", isPurchasedActions);
-        enablePreference("useDeviceLock", isPurchasedActions);
-        enablePreference("category_notifications", isPurchasedActions);
-        enablePreference("enableRSS", isPurchasedActions);
-
-        boolean enableNightMode =
-                isPurchasedActions
-                        || Utility.wasInstalledBefore(mContext, 2019, 11, 15);
-        enablePreference("category_night_mode_display_management", enableNightMode);
-
-        showPreference("donation_category", !isPurchasedDonation);
-        showPreference("purchaseDesignPackage", !isPurchasedWeather);
-
-        showPreference("purchaseActions", !isPurchasedActions);
-        showPreference("purchaseActions2", !isPurchasedActions);
-        showPreference("purchaseActions3", !isPurchasedActions);
-        showPreference("purchaseProRss", !isPurchasedActions);
-
-        boolean isEligibleThemes = ThemePresetManager.isUserEligible(mContext);
-        showPreference("purchaseThemes", !isEligibleThemes);
-        enablePreference("activeThemePreset", isEligibleThemes);
-        enablePreference("reset_theme_defaults", isEligibleThemes);
-        enablePreference("theme_animation_enabled", isEligibleThemes);
-        enablePreference("theme_particle_effect", isEligibleThemes);
-        enablePreference("theme_animation_only_charging", isEligibleThemes);
-    }
-
-    private boolean isPurchased(String sku) {
-        PurchaseManager purchaseManager = PurchaseManager.getInstance(mContext);
-        return purchaseManager.isPurchased(sku);
-    }
-
     @Override
     public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
         Log.d(TAG, "onCreatePreferences called. Initial rootKey: " + rootKey);
@@ -610,15 +521,6 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
             Log.d(TAG, "onCreatePreferences: rootKey is null or empty. Loading main preferences.");
             setPreferencesFromResource(R.xml.preferences, null);
         }
-
-        initPurchasePreference("purchaseActions");
-        initPurchasePreference("purchaseActions2");
-        initPurchasePreference("purchaseActions3");
-        initPurchasePreference("purchaseProRss");
-        initPurchasePreference("donation_play");
-        initPurchasePreference("purchaseDesignPackage");
-        initPurchasePreference("purchaseDesignPackageBackground");
-        initPurchasePreference("purchaseThemes");
     }
 
     @Override
@@ -661,7 +563,6 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
         Log.d(TAG, "init rootkey: " + rootKey);
         final Context context = mContext;
 
-        togglePurchasePreferences();
         settings = new Settings(mContext);
 
         SharedPreferences prefs = getPreferenceManager().getSharedPreferences();
@@ -723,18 +624,7 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
                 });
 
                 chooseDirectory.setOnPreferenceClickListener(preference -> {
-                    if (de.jbio.radiowecker.BuildConfig.ENABLE_MEDIA_LOCATION && Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                        if (ContextCompat.checkSelfPermission(mContext, Manifest.permission.ACCESS_MEDIA_LOCATION)
-                                == PackageManager.PERMISSION_GRANTED) {
-                            // permission granted
-                            pickBackgroundImages.launch(new String[]{"image/*"});
-                        } else {
-                            // permission not granted
-                            requestPermissionLauncher.launch(Manifest.permission.ACCESS_MEDIA_LOCATION);
-                        }
-                    } else {
-                        pickBackgroundImages.launch(new String[]{"image/*"});
-                    }
+                    pickBackgroundImages.launch(new String[]{"image/*"});
                     return true;
                 });
             } else{
@@ -763,13 +653,6 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
 
         if (Utility.isEmpty(rootKey) || "autostart".equals(rootKey)) {
             conditionallyShowSnackBar();
-        }
-    }
-
-    private void initPurchasePreference(String key) {
-        Preference purchasePreference = findPreference(key);
-        if (purchasePreference != null) {
-            purchasePreference.setOnPreferenceClickListener(purchasePreferenceClickListener);
         }
     }
 
@@ -825,18 +708,10 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
         Preference importPreferences = findPreference("importPreferences");
         if (importPreferences != null) {
             importPreferences.setOnPreferenceClickListener(preference -> {
-                ImportPreferences importPrefs = new ImportPreferences(getActivity());
-                if (!importPrefs.canImport()) {
-                    PreferencesActivity activity = ((PreferencesActivity) mContext);
-                    if (activity != null) {
-                        activity.showSubscriptionDialog();
-                    }
-                } else {
-                    Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
-                    intent.addCategory(Intent.CATEGORY_OPENABLE);
-                    intent.setType("*/*");
-                    importFileLauncher.launch(intent);
-                }
+                Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+                intent.addCategory(Intent.CATEGORY_OPENABLE);
+                intent.setType("*/*");
+                importFileLauncher.launch(intent);
                 return true;
             });
         }
@@ -1022,21 +897,6 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
         showPreference("slideshowStyle", on);
         showPreference("hideBackgroundImage", !"1".equals(selection));
         showPreference("clockBackgroundTransparency", !"1".equals(selection));
-
-        boolean isPurchasedWeather = isPurchased(PurchaseManager.ITEM_WEATHER_DATA);
-        showPreference("purchaseDesignPackageBackground", "4".equals(selection) && !isPurchasedWeather);
-        boolean shallEnable = !"4".equals(selection) || isPurchasedWeather;
-        enablePreference("autoAccentColor", shallEnable);
-        enablePreference("backgroundEXIF", shallEnable);
-        enablePreference("backgroundImageDuration", shallEnable);
-        enablePreference("backgroundImageFadeIn", shallEnable);
-        enablePreference("backgroundImageFilter", shallEnable);
-        enablePreference("backgroundImageMoveIn", shallEnable);
-        enablePreference("backgroundImageZoomIn", shallEnable);
-        enablePreference("backgroundMovein", shallEnable);
-        enablePreference("chooseDirectoryBackgroundImage", shallEnable);
-        enablePreference("hideBackgroundImage", shallEnable);
-        enablePreference("slideshowStyle", shallEnable);
     }
 
     private void setupNightModePreferences(SharedPreferences prefs) {
@@ -1342,15 +1202,6 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
         SwitchPreferenceCompat animOnlyChargingPref = findPreference("theme_animation_only_charging");
 
         SharedPreferences prefs = ThemePresetManager.getPreferences(mContext);
-        boolean isEligible = ThemePresetManager.isUserEligible(mContext);
-
-        showPreference("purchaseThemes", !isEligible);
-        enablePreference("activeThemePreset", isEligible);
-        enablePreference("reset_theme_defaults", isEligible);
-        enablePreference("theme_animation_enabled", isEligible);
-        enablePreference("theme_particle_effect", isEligible);
-        enablePreference("theme_animation_only_charging", isEligible);
-
         if (animEnabledPref != null) {
             animEnabledPref.setChecked(prefs.getBoolean("theme_animation_enabled", false));
         }

@@ -78,18 +78,6 @@
 
     <PreferenceCategory
         app:iconSpaceReserved="false"
-        app:key="donation_category"
-        app:isPreferenceVisible="false"
-        app:title="@string/donate">
-        <Preference
-            app:iconSpaceReserved="false"
-            app:icon="@drawable/ic_googleplay"
-            app:key="donation_play"
-            app:title="@string/donate" />
-    </PreferenceCategory>
-
-    <PreferenceCategory
-        app:iconSpaceReserved="false"
         app:title="@string/other_apps">
         <Preference
             android:key="tinytimetracker"
@@ -170,16 +158,6 @@ vi - Phong Nguyen"/>
             <intent
                 android:action="android.intent.action.VIEW"
                 android:data="https://icons8.com"/>
-        </Preference>
-        <Preference
-            app:iconSpaceReserved="false"
-            app:enabled="true"
-            app:key="credits_nominatim"
-            app:title="Nominatim OpenStreetMap"
-            app:summary="nominatim.openstreetmap.org">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://nominatim.openstreetmap.org" />
         </Preference>
         <Preference
             app:iconSpaceReserved="false"
@@ -312,16 +290,6 @@ vi - Phong Nguyen"/>
             <intent
                 android:action="android.intent.action.VIEW"
                 android:data="https://www.needpix.com/photo/767841/seamless-tileable-texture-rust-rusty-old-fridge-rusted-oxidation-dilapidation"
-                />
-        </Preference>
-        <Preference
-            app:iconSpaceReserved="false"
-            app:key="about_commons_suncalc"
-            app:summary="by shred"
-            app:title="commons-suncalc">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://github.com/shred/commons-suncalc/tree/v2"
                 />
         </Preference>
 

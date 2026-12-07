@@ -37,7 +37,6 @@ import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.LinearLayout.LayoutParams;
 import android.widget.RelativeLayout;
-import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
@@ -47,8 +46,6 @@ import androidx.core.content.FileProvider;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceViewHolder;
 
-import de.jbio.radiowecker.PreferencesActivity;
-import de.jbio.radiowecker.PurchaseManager;
 import de.jbio.radiowecker.R;
 import de.jbio.radiowecker.Settings;
 import de.jbio.radiowecker.Utility;
@@ -62,11 +59,10 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 
 public class ClockLayoutPreviewPreference extends Preference {
-    private static final String TAG = "ClockLayoutPreviewPreference";
+    private static final String TAG = ClockLayoutPreviewPreference.class.getSimpleName();
     private static PreviewMode previewMode = PreviewMode.DAY;
     private final Context context;
     private ClockLayout clockLayout = null;
-    private TextView textViewPurchaseHint = null;
     private View preferenceView = null;
     private LinearLayout preferencesContainer = null;
     private ImageButton resetButton = null;
@@ -119,7 +115,6 @@ public class ClockLayoutPreviewPreference extends Preference {
                 resetButton = summaryParent2.findViewById(R.id.resetButton);
                 exportButton = summaryParent2.findViewById(R.id.exportButton);
                 importButton = summaryParent2.findViewById(R.id.importButton);
-                textViewPurchaseHint = summaryParent2.findViewById(R.id.textViewPurchaseHint);
                 preferencesContainer = summaryParent2.findViewById(R.id.preferencesContainer);
 
                 LayoutTransition lt = new LayoutTransition();
@@ -132,13 +127,11 @@ public class ClockLayoutPreviewPreference extends Preference {
 
     protected void updateView() {
         Settings settings = new Settings(getContext());
-        int clockLayoutId = settings.getClockLayoutID(true);
-        setupPurchaseHint(settings);
+        int clockLayoutId = settings.getClockLayoutID();
         boolean showButtons = showResetButton(settings);
-        boolean isPurchased = purchased(PurchaseManager.ITEM_ACTIONS);
         resetButton.setVisibility(showButtons ? View.VISIBLE : View.GONE);
-        exportButton.setVisibility(showButtons && isPurchased ? View.VISIBLE : View.GONE);
-        importButton.setVisibility(showButtons && isPurchased ? View.VISIBLE : View.GONE);
+        exportButton.setVisibility(showButtons ? View.VISIBLE : View.GONE);
+        importButton.setVisibility(showButtons ? View.VISIBLE : View.GONE);
         updateClockLayout(clockLayoutId, settings);
         setupPreferencesFragment(clockLayoutId, settings);
         setupResetButton(clockLayoutId);
@@ -192,39 +185,13 @@ public class ClockLayoutPreviewPreference extends Preference {
             case ClockLayout.LAYOUT_ID_DIGITAL3:
                 CustomDigitalClockPreferencesLayout prefs_digital =
                         new CustomDigitalClockPreferencesLayout(context, settings, getActivity(), clockLayoutID);
-                prefs_digital.setIsPurchased(purchased(PurchaseManager.ITEM_WEATHER_DATA));
-                prefs_digital.setOnConfigChangedListener(
-                        new CustomDigitalClockPreferencesLayout.OnConfigChangedListener() {
-                            @Override
-                            public void onConfigChanged() {
-                                updateView();
-                            }
-
-                            @Override
-                            public void onPurchaseRequested() {
-                                ((PreferencesActivity) context).showSubscriptionDialog();
-                            }
-                        }
-                );
+                prefs_digital.setOnConfigChangedListener(this::updateView);
                 preferencesContainer.addView(prefs_digital, lp);
                 break;
             case ClockLayout.LAYOUT_ID_CALENDAR:
                 CustomCalendarClockPreferencesLayout prefs_calendar =
                         new CustomCalendarClockPreferencesLayout(context, settings, getActivity());
-                prefs_calendar.setIsPurchased(purchased(PurchaseManager.ITEM_WEATHER_DATA));
-                prefs_calendar.setOnConfigChangedListener(
-                        new CustomCalendarClockPreferencesLayout.OnConfigChangedListener() {
-                            @Override
-                            public void onConfigChanged() {
-                                updateView();
-                            }
-
-                            @Override
-                            public void onPurchaseRequested() {
-                                ((PreferencesActivity) context).showSubscriptionDialog();
-                            }
-                        }
-                );
+                prefs_calendar.setOnConfigChangedListener(this::updateView);
                 preferencesContainer.addView(prefs_calendar, lp);
                 break;
             case ClockLayout.LAYOUT_ID_DIGITAL_ANIMATED:
@@ -237,20 +204,8 @@ public class ClockLayoutPreviewPreference extends Preference {
                 AnalogClockConfig.Style preset = AnalogClockConfig.toClockStyle(clockLayoutID);
                 CustomAnalogClockPreferencesLayout prefs_analog =
                         new CustomAnalogClockPreferencesLayout(context, preset, getActivity());
-
-                prefs_analog.setIsPurchased(purchased(PurchaseManager.ITEM_WEATHER_DATA));
                 prefs_analog.setOnConfigChangedListener(
-                        new CustomAnalogClockPreferencesLayout.OnConfigChangedListener() {
-                            @Override
-                            public void onConfigChanged() {
-                                updateClockLayout(clockLayoutID, settings);
-                            }
-
-                            @Override
-                            public void onPurchaseRequested() {
-                                ((PreferencesActivity) context).showPurchaseDialog();
-                            }
-                        }
+                        () -> updateClockLayout(clockLayoutID, settings)
                 );
                 preferencesContainer.addView(prefs_analog, lp);
                 break;
@@ -261,19 +216,7 @@ public class ClockLayoutPreviewPreference extends Preference {
     private CustomAnimClockPreferencesLayout createPrefsAnim(Settings settings) {
         CustomAnimClockPreferencesLayout prefs_anim =
                 new CustomAnimClockPreferencesLayout(context, settings, getActivity());
-        prefs_anim.setOnConfigChangedListener(
-                new CustomAnimClockPreferencesLayout.OnConfigChangedListener() {
-                    @Override
-                    public void onConfigChanged() {
-                        updateView();
-                    }
-
-                    @Override
-                    public void onPurchaseRequested() {
-                        ((PreferencesActivity) context).showSubscriptionDialog();
-                    }
-                }
-        );
+        prefs_anim.setOnConfigChangedListener(this::updateView);
         return prefs_anim;
     }
 
@@ -298,10 +241,6 @@ public class ClockLayoutPreviewPreference extends Preference {
     private void setupExportButton(final int clockLayoutID) {
         exportButton.setOnClickListener(v -> {
             Context context = getContext();
-            if (!purchased(PurchaseManager.ITEM_ACTIONS)) {
-                Toast.makeText(context, R.string.import_preferences_requires_pro, Toast.LENGTH_SHORT).show();
-                return;
-            }
             AnalogClockConfig.Style preset = AnalogClockConfig.toClockStyle(clockLayoutID);
             AnalogClockConfig config = new AnalogClockConfig(context, preset);
             String json = config.toJson();
@@ -333,10 +272,6 @@ public class ClockLayoutPreviewPreference extends Preference {
     private void setupImportButton() {
         importButton.setOnClickListener(v -> {
             Context context = getContext();
-            if (!purchased(PurchaseManager.ITEM_ACTIONS)) {
-                Toast.makeText(context, R.string.import_preferences_requires_pro, Toast.LENGTH_SHORT).show();
-                return;
-            }
             if (importAction != null) {
                 importAction.run();
             } else {
@@ -347,10 +282,6 @@ public class ClockLayoutPreviewPreference extends Preference {
 
     public void importConfigFromUri(Uri uri) {
         Context ctx = getContext();
-        if (!purchased(PurchaseManager.ITEM_ACTIONS)) {
-            Toast.makeText(ctx, R.string.import_preferences_requires_pro, Toast.LENGTH_SHORT).show();
-            return;
-        }
         try {
             InputStream inputStream = ctx.getContentResolver().openInputStream(uri);
             if (inputStream != null) {
@@ -363,7 +294,7 @@ public class ClockLayoutPreviewPreference extends Preference {
                 inputStream.close();
 
                 Settings settings = new Settings(ctx);
-                int clockLayoutId = settings.getClockLayoutID(true);
+                int clockLayoutId = settings.getClockLayoutID();
                 AnalogClockConfig.Style preset = AnalogClockConfig.toClockStyle(clockLayoutId);
                 AnalogClockConfig config = new AnalogClockConfig(ctx, preset);
                 config.importFromJson(stringBuilder.toString());
@@ -374,32 +305,6 @@ public class ClockLayoutPreviewPreference extends Preference {
             Log.e(TAG, "Import failed", e);
             Toast.makeText(ctx, "Import failed: invalid file", Toast.LENGTH_SHORT).show();
         }
-    }
-
-    private void setupPurchaseHint(Settings settings) {
-        int layoutID = settings.getClockLayoutID(true);
-        if (layoutID == ClockLayout.LAYOUT_ID_CALENDAR
-                && !purchased(PurchaseManager.ITEM_WEATHER_DATA)) {
-            textViewPurchaseHint.setText(getContext().getString(R.string.product_name_pro));
-            textViewPurchaseHint.setVisibility(View.VISIBLE);
-
-        } else if (layoutID >= ClockLayout.LAYOUT_ID_ANALOG2
-                && !purchased(PurchaseManager.ITEM_WEATHER_DATA)) {
-            textViewPurchaseHint.setText(getContext().getString(R.string.product_name_pro));
-            textViewPurchaseHint.setVisibility(View.VISIBLE);
-
-        } else {
-            textViewPurchaseHint.setVisibility(View.GONE);
-        }
-        textViewPurchaseHint.invalidate();
-    }
-
-    private boolean purchased(String sku) {
-        PreferencesActivity preferencesActivity = (PreferencesActivity) getActivity();
-        if (preferencesActivity != null) {
-            return preferencesActivity.isPurchased(sku);
-        }
-        return false;
     }
 
     private AppCompatActivity getActivity() {
@@ -415,7 +320,7 @@ public class ClockLayoutPreviewPreference extends Preference {
 
     private boolean showResetButton(Settings settings) {
 
-        int layoutID = settings.getClockLayoutID(true);
+        int layoutID = settings.getClockLayoutID();
         return (
                 layoutID != ClockLayout.LAYOUT_ID_ANALOG
                         && layoutID != ClockLayout.LAYOUT_ID_DIGITAL

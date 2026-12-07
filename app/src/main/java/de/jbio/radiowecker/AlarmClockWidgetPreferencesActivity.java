@@ -22,11 +22,11 @@ import android.appwidget.AppWidgetManager;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
-import android.util.Log;
 import android.view.View;
 import android.widget.RemoteViews;
 
 import androidx.appcompat.app.ActionBar;
+import androidx.appcompat.app.AppCompatActivity;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceManager;
@@ -37,9 +37,7 @@ import com.rarepebble.colorpicker.ColorPreference;
 import java.util.Locale;
 import java.util.Map;
 
-public class AlarmClockWidgetPreferencesActivity extends BillingHelperActivity {
-    public static String TAG = "WidgetPreferencesActivity";
-
+public class AlarmClockWidgetPreferencesActivity extends AppCompatActivity {
     public int appWidgetId = -1;
     private SettingsFragment fragment = null;
 
@@ -72,18 +70,6 @@ public class AlarmClockWidgetPreferencesActivity extends BillingHelperActivity {
         Intent resultValue = new Intent().putExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, appWidgetId);
         setResult(RESULT_CANCELED, resultValue);
         finish();
-    }
-
-
-    @Override
-    protected void onPurchasesInitialized() {
-        Log.d(TAG, "onPurchasesInitialized()");
-    }
-
-    @Override
-    protected void onItemPurchased(String sku) {
-        super.onItemPurchased(sku);
-        Log.d(TAG, "onItemPurchased( " + sku + ")");
     }
 
     private void updateWidget() {

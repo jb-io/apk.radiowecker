@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">Úprava jasu</string>
     <string name="bug">Nahlásit chybu</string>
     <string name="bug_summary">Dejte nám prosím vědět, pokud se něco pokazilo.</string>
-    <string name="buy">koupit</string>
-    <string name="buy_upgrade_summary">Upgradovat na profesionální verzi.</string>
     <string name="category_handle_power">... a pokud je připojeno k</string>
     <string name="category_handle_power_autostart_time">Spusť v časovém rozsahu</string>
     <string name="category_night_mode_display_management">Správa displaye</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">Duha</string>
     <string name="decoration_style_rust">Rezavá</string>
     <string name="delete">smazat</string>
-    <string name="dialog_message_already_owned">Tato položka byla již zakoupena.</string>
-    <string name="dialog_message_pending_purchase">Váš nákup ještě nebyl potvrzen Google Play</string>
-    <string name="dialog_message_thank_you">Velice děkuji!</string>
-    <string name="dialog_title_thank_you">Poděkování</string>
     <string name="digit_emphasize_quarters">Zvýraznit čtvrthodiny</string>
     <string name="directory_background_image_select">Vybrat obrázky</string>
-    <string name="donate">Darovat</string>
     <string name="doubleTapToFinishSummary">Ukončit aplikaci dvojitým kliknutím</string>
     <string name="doubleTapToFinishTitle">Pokliknutím dokončíte</string>
     <string name="enable_particle_overlays">Povolit částicové překryvy</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">Exportovat nastavení do souboru</string>
     <string name="flashlight">Svítilna</string>
     <string name="frequently_asked_questions">často kladené dotazy</string>
-    <string name="gift_for_donors">Dárek za podporu</string>
     <string name="hand_shape_arc">Oblouk</string>
     <string name="hand_shape_bar">Sloupec</string>
     <string name="hand_shape_triangle">Trojúhelník</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">Importovat nastavení</string>
     <string name="import_preferences_confirm">Chcete importovat nastavení z tohoto záložního souboru?</string>
     <string name="import_preferences_failed">Import nastavení se nezdařil.</string>
-    <string name="import_preferences_requires_pro">Import nastavení vyžaduje Pro nebo Actions.</string>
     <string name="import_preferences_success">Nastavení byla úspěšně importována.</string>
     <string name="inner_circle_radius">Poloměr vnitřního kruhu</string>
     <string name="length">Délka</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">Předvolby</string>
     <string name="prev">předchozí</string>
     <string name="preview">Náhled</string>
-    <string name="product_name_donation">Dar</string>
-    <string name="product_name_pro">Plná verze</string>
     <string name="radio">Rádio</string>
     <string name="radio_connecting">připojování</string>
     <string name="radio_muting">ztlumení reklam</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">Heslo</string>
     <string name="smart_home_avm_username">Uživatelské jméno</string>
     <string name="smart_home_permission_denied">Povolení pro přístup k místní síti bylo zamítnuto. Nelze se připojit k Fritz!Box.</string>
-    <string name="smart_home_purchase_request">Ovládejte svá chytrá domácí zařízení AVM pomocí verze Pro</string>
     <string name="snoozeAfter">Automatické odložení po</string>
     <string name="snoozeCycles">Cykly automatického odložení před automatickým zastavením</string>
     <string name="snoozeTime">Doba odložení budíku</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">v časovém rozsahu</string>
     <string name="standbyEnabledWhileDisconnectedTitle">Pohotovostní režim při vybíjení.</string>
     <string name="style">Styl</string>
-    <string name="subscribe">Předplatit</string>
-    <string name="subscription_free_trial_description">%s zdarma na vyzkoušení.</string>
-    <string name="subscription_offer_price_for_period">%1$s za %2$s.</string>
-    <string name="subscription_prefix_after_period">Poté</string>
-    <string name="subscription_prefix_subsequently">Následně</string>
-    <string name="subscription_price_per_period">%1$s za %2$s.</string>
-    <string name="subscription_renewal_info">Automaticky se obnovuje. Kdykoli zrušte.</string>
     <string name="suggestions">Návrhy</string>
     <string name="suggestions_summary">Dejte nám vědět, pokud máte nějaké návrhy pro nadcházející verze.</string>
     <string name="text_size">Velikost textu</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Roboto normální</string>
     <string name="typeface_roboto_thin">Roboto tenké</string>
     <string name="uninstall">Odinstalovat aplikaci</string>
-    <string name="unit_day">Den</string>
-    <string name="unit_days">Dny</string>
-    <string name="unit_month">Měsíc</string>
-    <string name="unit_months">Měsíce</string>
-    <string name="unit_week">Týden</string>
-    <string name="unit_weeks">Týdny</string>
-    <string name="unit_year">Rok</string>
-    <string name="unit_years">Roky</string>
     <string name="unlockHint">Dlouhým stisknutím odemknete</string>
     <string name="useAlarmSwipeGesture">Nastavit budík posunutím</string>
     <string name="useAlarmSwipeGestureSummary">Povolit nastavení nového budíku vysunutím z levého dolního rohu.</string>

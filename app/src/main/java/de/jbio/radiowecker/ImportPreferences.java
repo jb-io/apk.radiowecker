@@ -39,10 +39,8 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
-import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Iterator;
-import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.Executor;
 import java.util.concurrent.Executors;
@@ -60,16 +58,7 @@ public class ImportPreferences {
         this.mainExecutor = ContextCompat.getMainExecutor(context);
     }
 
-    public boolean canImport() {
-        return true;
-    }
-
     public void executeImport(Uri fileUri, Runnable onComplete) {
-        if (!canImport()) {
-            Toast.makeText(context, R.string.import_preferences_requires_pro, Toast.LENGTH_LONG).show();
-            return;
-        }
-
         mainExecutor.execute(() -> Toast.makeText(context, R.string.import_preferences, Toast.LENGTH_SHORT).show());
 
         backgroundExecutor.execute(() -> {
@@ -139,17 +128,6 @@ public class ImportPreferences {
 
             SharedPreferences sp = context.getSharedPreferences(prefName, Context.MODE_PRIVATE);
 
-            // Preserve local purchase status cache in "defaults"
-            Map<String, Boolean> purchaseCache = new HashMap<>();
-            if ("defaults".equals(prefName)) {
-                Map<String, ?> all = sp.getAll();
-                for (Map.Entry<String, ?> entry : all.entrySet()) {
-                    if (entry.getKey().startsWith("purchased_") && entry.getValue() instanceof Boolean) {
-                        purchaseCache.put(entry.getKey(), (Boolean) entry.getValue());
-                    }
-                }
-            }
-
             SharedPreferences.Editor editor = sp.edit();
             editor.clear();
             editor.commit();
@@ -157,11 +135,6 @@ public class ImportPreferences {
             Iterator<String> keys = valuesObj.keys();
             while (keys.hasNext()) {
                 String key = keys.next();
-
-                // Skip local billing cache entries
-                if ("defaults".equals(prefName) && key.startsWith("purchased_")) {
-                    continue;
-                }
 
                 String type = (typesObj != null && typesObj.has(key)) ? typesObj.getString(key) : null;
                 Object valueObj = valuesObj.get(key);
@@ -184,11 +157,6 @@ public class ImportPreferences {
                 } else {
                     editor.putString(key, valuesObj.getString(key));
                 }
-            }
-
-            // Restore local purchase status cache
-            for (Map.Entry<String, Boolean> entry : purchaseCache.entrySet()) {
-                editor.putBoolean(entry.getKey(), entry.getValue());
             }
 
             editor.commit();

@@ -193,11 +193,9 @@ public class Settings {
     private boolean reactivate_screen_on_noise = false;
     private boolean ambientNoiseDetection;
     private String bgpath = "";
-    private final PurchaseManager purchaseManager;
 
     public Settings(Context context) {
         this.mContext = context;
-        purchaseManager = PurchaseManager.getInstance(context.getApplicationContext());
         settings = context.getSharedPreferences(PREFS_KEY, 0);
         cryptoManager = new CryptoManager();
 
@@ -206,7 +204,6 @@ public class Settings {
 
     public Settings(SharedPreferences sharedPreferences) {
         this.mContext = null;
-        purchaseManager = null;
         settings = sharedPreferences;
         cryptoManager = new CryptoManager();
 
@@ -326,8 +323,7 @@ public class Settings {
     public static boolean showNotificationPreview(Context context) {
         Resources res = context.getResources();
         SharedPreferences preferences = context.getSharedPreferences(PREFS_KEY, 0);
-        PurchaseManager purchaseManager = PurchaseManager.getInstance(context);
-        if (preferences == null || !purchaseManager.isPurchased(PurchaseManager.ITEM_ACTIONS)) {
+        if (preferences == null) {
             return false;
         }
         boolean enabled = res.getBoolean(R.bool.use_NotificationListenerService);
@@ -336,9 +332,8 @@ public class Settings {
 
     public static boolean showMediaStyleNotification(Context context) {
         Resources res = context.getResources();
-        PurchaseManager purchaseManager = PurchaseManager.getInstance(context);
         SharedPreferences preferences = context.getSharedPreferences(PREFS_KEY, 0);
-        if (preferences == null || !purchaseManager.isPurchased(PurchaseManager.ITEM_ACTIONS)) {
+        if (preferences == null) {
             return false;
         }
         boolean enabled = res.getBoolean(R.bool.use_NotificationListenerService);
@@ -347,8 +342,7 @@ public class Settings {
 
     public static boolean useNotificationStatusBar(Context context) {
         SharedPreferences preferences = context.getSharedPreferences(PREFS_KEY, 0);
-        PurchaseManager purchaseManager = PurchaseManager.getInstance(context);
-        if (preferences == null || !purchaseManager.isPurchased(PurchaseManager.ITEM_ACTIONS)) {
+        if (preferences == null) {
             return true;
         }
         return preferences.getBoolean("showNotificationsInStatusBar", true);
@@ -360,8 +354,7 @@ public class Settings {
 
     public static int getMinNotificationImportance(Context context) {
         SharedPreferences preferences = context.getSharedPreferences(PREFS_KEY, 0);
-        PurchaseManager purchaseManager = PurchaseManager.getInstance(context);
-        if (preferences == null || !purchaseManager.isPurchased(PurchaseManager.ITEM_ACTIONS)) {
+        if (preferences == null) {
             return 3;
         }
         String val = preferences.getString("minNotificationImportance", "3");
@@ -837,37 +830,19 @@ public class Settings {
         return settings.getBoolean(key, false);
     }
 
-    public int getClockLayoutID(boolean preview) {
-        return getValidatedClockLayoutID(clockLayout, preview);
-    }
-
-    public int getValidatedClockLayoutID(int clockLayoutId, boolean preview) {
-        boolean purchasedWeatherData = purchaseManager.isPurchased(PurchaseManager.ITEM_WEATHER_DATA);
-        if (preview) {
-            return clockLayoutId;
-        } else if (clockLayoutId == ClockLayout.LAYOUT_ID_CALENDAR && !purchasedWeatherData) {
-            return ClockLayout.LAYOUT_ID_DIGITAL;
-        } else if (clockLayoutId >= 2 && !purchasedWeatherData) {
-            return ClockLayout.LAYOUT_ID_DIGITAL;
-        }
-
-        return clockLayoutId;
+    public int getClockLayoutID() {
+        return clockLayout;
     }
 
     public int getBackgroundMode() {
-        boolean purchasedWeatherData = purchaseManager.isPurchased(PurchaseManager.ITEM_WEATHER_DATA);
         if (Utility.isLowRamDevice(mContext)) {
             return BACKGROUND_BLACK;
-        } else if (background_mode != BACKGROUND_SLIDESHOW || purchasedWeatherData) {
-            return background_mode;
         }
-
-        return BACKGROUND_BLACK;
+        return background_mode;
     }
 
     public boolean isRssEnabled() {
-        boolean purchased = purchaseManager.isPurchased(PurchaseManager.ITEM_ACTIONS);
-        return purchased && rssEnabled;
+        return rssEnabled;
     }
 
     public String getTimeFormat() {
@@ -908,16 +883,10 @@ public class Settings {
     }
 
     public boolean shallUseDeviceLock() {
-        if (!purchaseManager.isPurchased(PurchaseManager.ITEM_ACTIONS)) {
-            return false;
-        }
         return useDeviceLock;
     }
 
     public boolean shallActivateDoNotDisturb() {
-        if (!purchaseManager.isPurchased(PurchaseManager.ITEM_ACTIONS)) {
-            return false;
-        }
         if (!activateDoNotDisturb) {
             return false;
         }
@@ -942,23 +911,14 @@ public class Settings {
     }
 
     public boolean isSpeakTimeEnabled() {
-        if (!purchaseManager.isPurchased(PurchaseManager.ITEM_ACTIONS)) {
-            return false;
-        }
         return speakTime;
     }
 
     public boolean isStandbyEnabledWhileDisconnected() {
-        if (!purchaseManager.isPurchased(PurchaseManager.ITEM_ACTIONS)) {
-            return false;
-        }
         return standbyEnabledWhileDisconnected;
     }
 
     public boolean isScheduledAutoStartEnabled() {
-        if (!purchaseManager.isPurchased(PurchaseManager.ITEM_ACTIONS)) {
-            return false;
-        }
         return scheduledAutoStartEnabled;
     }
 
@@ -1145,18 +1105,6 @@ public class Settings {
     public void updateLastUnlockHintShownTime() {
         lastUnlockHintShownTime = System.currentTimeMillis();
         settings.edit().putLong("lastUnlockHintShownTime", lastUnlockHintShownTime).apply();
-    }
-
-    public static Long getLastReviewRequestTime(Context context) {
-        SharedPreferences settings = context.getSharedPreferences(PREFS_KEY, 0);
-        return settings.getLong("lastReviewRequestTime", -1L);
-    }
-
-    public static void saveLastReviewRequestTime(Context context, long reviewRequestTime) {
-        SharedPreferences settings = context.getSharedPreferences(PREFS_KEY, 0);
-        SharedPreferences.Editor editor = settings.edit();
-        editor.putLong("lastReviewRequestTime", reviewRequestTime);
-        editor.apply();
     }
 
     public void setSleepTimeInMinutesDefaultValue(int sleepTimeInMinutes) {

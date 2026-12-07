@@ -28,7 +28,6 @@ import android.os.Bundle;
 import android.util.Log;
 
 import de.jbio.radiowecker.Config;
-import de.jbio.radiowecker.PurchaseManager;
 import de.jbio.radiowecker.Settings;
 import de.jbio.radiowecker.Utility;
 import de.jbio.radiowecker.events.AppEventBus;
@@ -59,10 +58,9 @@ public class AlarmHandlerService extends BroadcastReceiver {
                 Utility.hasFastNetworkConnection(context) : Utility.hasNetworkConnection(context);
 
         SimpleTime alarmTime = getCurrentlyActiveAlarm();
-        PurchaseManager purchaseManager = PurchaseManager.getInstance(context);
 
         int radioStationIndex = -1;
-        if (purchaseManager.isPurchased(PurchaseManager.ITEM_WEB_RADIO) && alarmTime != null) {
+        if (alarmTime != null) {
             radioStationIndex = alarmTime.radioStationIndex;
         }
         Log.d(TAG, "settings.radioStreamRequireWiFi: " + settings.radioStreamRequireWiFi);

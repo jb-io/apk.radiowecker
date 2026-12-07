@@ -21,13 +21,6 @@
             app:key="startNotificationService"
             app:title="@string/notificationListenerService" />
 
-        <Preference
-            app:iconSpaceReserved="false"
-            app:icon="@drawable/ic_googleplay"
-            app:key="purchaseActions3"
-            app:isPreferenceVisible="false"
-            app:title="@string/buy_upgrade_summary" />
-
         <PreferenceCategory
             app:iconSpaceReserved="false"
             app:key="category_notifications"

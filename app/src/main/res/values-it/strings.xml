@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">Compensazione della luminosità</string>
     <string name="bug">Segnala un errore</string>
     <string name="bug_summary">Facci sapere se qualcosa è andato storto</string>
-    <string name="buy">Acquista</string>
-    <string name="buy_upgrade_summary">Passa alla versione professionale adesso!</string>
     <string name="category_handle_power">… e quando connesso a</string>
     <string name="category_handle_power_autostart_time">Avvia nell\'intervallo</string>
     <string name="category_night_mode_display_management">Gestione del display</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">Arcobaleno</string>
     <string name="decoration_style_rust">Ruggine</string>
     <string name="delete">Cancella</string>
-    <string name="dialog_message_already_owned">Questo articolo è stato già acquistato</string>
-    <string name="dialog_message_pending_purchase">Il tuo acquisto non è stato ancora confermato da Google Play.</string>
-    <string name="dialog_message_thank_you">Grazie mille!</string>
-    <string name="dialog_title_thank_you">Grazie</string>
     <string name="digit_emphasize_quarters">Evidenziare  quarti</string>
     <string name="directory_background_image_select">Scegli una cartella d\'origine</string>
-    <string name="donate">Dona</string>
     <string name="doubleTapToFinishSummary">Chiudi l\'app facendo doppio tap sullo schermo</string>
     <string name="doubleTapToFinishTitle">Doppio tap per terminare</string>
     <string name="enable_particle_overlays">Abilita sovrapposizioni di particelle</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">Esporta le impostazioni su file</string>
     <string name="flashlight">Torcia elettrica</string>
     <string name="frequently_asked_questions">Domanda frequenti</string>
-    <string name="gift_for_donors">Regalo per la tua donazione</string>
     <string name="hand_shape_arc">Arco</string>
     <string name="hand_shape_bar">Barra</string>
     <string name="hand_shape_triangle">Triangolo</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">Importa le impostazioni</string>
     <string name="import_preferences_confirm">Vuoi importare le impostazioni da questo file di backup?</string>
     <string name="import_preferences_failed">Impossibile importare le impostazioni.</string>
-    <string name="import_preferences_requires_pro">L\'importazione delle impostazioni richiede Pro o Actions.</string>
     <string name="import_preferences_success">Impostazioni importate con successo.</string>
     <string name="inner_circle_radius">Raggio cerchio interno</string>
     <string name="length">Lunghezza</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">Preferenze</string>
     <string name="prev">Precedente</string>
     <string name="preview">Anteprima</string>
-    <string name="product_name_donation">Donazione</string>
-    <string name="product_name_pro">Versione completa</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">connessione in corso</string>
     <string name="radio_muting">disattivazione pubblicità</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">Password</string>
     <string name="smart_home_avm_username">Nome utente</string>
     <string name="smart_home_permission_denied">Permesso di accesso alla rete locale negato. Impossibile connettersi al Fritz!Box.</string>
-    <string name="smart_home_purchase_request">Controlla i tuoi dispositivi smart home AVM con la versione Pro</string>
     <string name="snoozeAfter">Posticipa automaticamente dopo</string>
     <string name="snoozeCycles">Cicli snooze automatico prima di stop automatico</string>
     <string name="snoozeTime">Intervallo rinvio</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">Entro il lasso di tempo</string>
     <string name="standbyEnabledWhileDisconnectedTitle">Modalità standby durante la scarica</string>
     <string name="style">Stile</string>
-    <string name="subscribe">Iscriviti</string>
-    <string name="subscription_free_trial_description">%s prova gratuita.</string>
-    <string name="subscription_offer_price_for_period">%1$s per %2$s.</string>
-    <string name="subscription_prefix_after_period">Poi </string>
-    <string name="subscription_prefix_subsequently">Successivamente </string>
-    <string name="subscription_price_per_period">%1$s per %2$s.</string>
-    <string name="subscription_renewal_info">Si rinnova automaticamente. Annullabile in qualsiasi momento.</string>
     <string name="suggestions">Suggerimenti</string>
     <string name="suggestions_summary">Facci sapere se hai suggerimenti per le prossime versioni</string>
     <string name="text_size">Dimensione testo</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Roboto regolare</string>
     <string name="typeface_roboto_thin">Roboto leggero</string>
     <string name="uninstall">Disinstalla l\'applicazione</string>
-    <string name="unit_day">Giorno</string>
-    <string name="unit_days">Giorni</string>
-    <string name="unit_month">Mese</string>
-    <string name="unit_months">Mesi</string>
-    <string name="unit_week">Settimana</string>
-    <string name="unit_weeks">Settimane</string>
-    <string name="unit_year">Anno</string>
-    <string name="unit_years">Anni</string>
     <string name="unlockHint">Pressione prolungata per sbloccare</string>
     <string name="useAlarmSwipeGesture">Setta l\'allarme con uno swipe</string>
     <string name="useAlarmSwipeGestureSummary">Permette di impostare una nuova sveglia tirando dall\'angolo in basso a sinistra.</string>

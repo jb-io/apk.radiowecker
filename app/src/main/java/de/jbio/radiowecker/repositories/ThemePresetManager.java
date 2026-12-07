@@ -23,7 +23,6 @@ import android.content.SharedPreferences;
 import android.graphics.Color;
 import android.util.Log;
 
-import de.jbio.radiowecker.PurchaseManager;
 import de.jbio.radiowecker.Settings;
 import de.jbio.radiowecker.Utility;
 import de.jbio.radiowecker.models.AnalogClockConfig;
@@ -162,14 +161,6 @@ public class ThemePresetManager {
         return context.getSharedPreferences(Settings.PREFS_KEY, Context.MODE_PRIVATE);
     }
 
-    public static boolean isUserEligible(Context context) {
-        PurchaseManager pm = PurchaseManager.getInstance(context);
-        return pm.isPurchased(PurchaseManager.ITEM_ONE_YEAR_SUBSCRIPTION)
-                || pm.isPurchased(PurchaseManager.ITEM_PRO)
-                || pm.isPurchased(PurchaseManager.ITEM_DONATION)
-                || pm.isPurchased(PurchaseManager.ITEM_WEATHER_DATA);
-    }
-
     public static Map<String, ThemePreset> getAvailablePresets() {
         return PRESETS;
     }
@@ -182,18 +173,7 @@ public class ThemePresetManager {
         return !ThemePreset.PRESET_NONE.equals(getActivePresetId(context));
     }
 
-    public static void validateActiveTheme(Context context) {
-        if (context == null) return;
-        SharedPreferences prefs = getPreferences(context);
-        String activePreset = prefs.getString(PREF_ACTIVE_PRESET, ThemePreset.PRESET_NONE);
-        if (!ThemePreset.PRESET_NONE.equals(activePreset) && !isUserEligible(context)) {
-            Log.w(TAG, "Subscription or eligibility ended. Switching to standard theme and disabling animations.");
-            switchTheme(context, ThemePreset.PRESET_NONE);
-        }
-    }
-
     public static String getActivePresetId(Context context) {
-        validateActiveTheme(context);
         SharedPreferences prefs = getPreferences(context);
         return prefs.getString(PREF_ACTIVE_PRESET, ThemePreset.PRESET_NONE);
     }
@@ -211,13 +191,7 @@ public class ThemePresetManager {
         // 1. Save current settings to current theme profile JSON
         saveThemeProfileJson(context, prefs, editor, currentThemeId);
 
-        // 2. Check if new theme needs purchase validation
-        if (!ThemePreset.PRESET_NONE.equals(newThemeId) && !isUserEligible(context)) {
-            Log.w(TAG, "User is not eligible for premium themes.");
-            return;
-        }
-
-        // 3. Load new theme profile JSON or apply preset defaults if first time
+        // 2. Load new theme profile JSON or apply preset defaults if first time
         if (ThemePreset.PRESET_NONE.equals(newThemeId)) {
             boolean hasProfile = prefs.getBoolean("profile_saved_" + ThemePreset.PRESET_NONE, false);
             if (hasProfile) {
@@ -569,7 +543,7 @@ public class ThemePresetManager {
                 SharedPreferences.Editor editor = sp.edit();
 
                 // Remove only the theme keys. Keys missing in the snapshot fall back to their
-                // defaults; everything else (alarms, radio, purchases, ...) stays as is.
+                // defaults; everything else (alarms, radio, ...) stays as is.
                 for (String existingKey : new ArrayList<>(sp.getAll().keySet())) {
                     if (isThemeKey(prefName, existingKey)) {
                         editor.remove(existingKey);

@@ -19,7 +19,6 @@
 package de.jbio.radiowecker.ui;
 
 import android.content.Context;
-import android.net.Uri;
 import android.util.AttributeSet;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -42,7 +41,6 @@ public class CustomDigitalClockPreferencesLayout extends LinearLayout implements
 
     private OnConfigChangedListener mListener = null;
     private Settings settings = null;
-    private boolean isPurchased = false;
     AppCompatActivity activity = null;
     private int layoutId = ClockLayout.LAYOUT_ID_DIGITAL;
 
@@ -152,27 +150,16 @@ public class CustomDigitalClockPreferencesLayout extends LinearLayout implements
 
             FragmentManager fm = activity.getSupportFragmentManager();
             ManageFontsDialogFragment dialog = new ManageFontsDialogFragment();
-            dialog.setIsPurchased(isPurchased);
             dialog.setSelectedUri(settings.getFontUri(layoutId));
             dialog.setDefaultFonts(
                     "roboto_regular.ttf", "roboto_light.ttf",
                     "roboto_thin.ttf", "7_segment_digital.ttf", "dseg14classic.ttf",
                     "dancingscript_regular.ttf"
             );
-            dialog.setOnFontSelectedListener(new ManageFontsDialogFragment.ManageFontsDialogListener() {
-                @Override
-                public void onFontSelected(Uri uri, String name) {
-                    settings.setFontUri(uri.toString(), name, layoutId);
-                    if (mListener != null) {
-                        mListener.onConfigChanged();
-                    }
-                }
-
-                @Override
-                public void onPurchaseRequested() {
-                    if (mListener != null) {
-                        mListener.onPurchaseRequested();
-                    }
+            dialog.setOnFontSelectedListener((uri, name) -> {
+                settings.setFontUri(uri.toString(), name, layoutId);
+                if (mListener != null) {
+                    mListener.onConfigChanged();
                 }
             });
             dialog.show(fm, "custom fonts");
@@ -297,17 +284,11 @@ public class CustomDigitalClockPreferencesLayout extends LinearLayout implements
         secondsPref.setText(String.format("%s: %s", title, modeStr));
     }
 
-    public void setIsPurchased(boolean isPurchased) {
-        this.isPurchased = isPurchased;
-    }
-
     public void setOnConfigChangedListener(OnConfigChangedListener listener) {
         this.mListener = listener;
     }
 
     public interface OnConfigChangedListener {
         void onConfigChanged();
-
-        void onPurchaseRequested();
     }
 }

@@ -42,6 +42,7 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
+import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.app.AppCompatDelegate;
 import androidx.core.content.ContextCompat;
 
@@ -63,7 +64,7 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
 
-public class SetAlarmClockActivity extends BillingHelperActivity {
+public class SetAlarmClockActivity extends AppCompatActivity {
     private static final String TAG = SetAlarmClockActivity.class.getSimpleName();
 
     static {

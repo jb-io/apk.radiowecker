@@ -19,12 +19,9 @@
 package de.jbio.radiowecker.ui;
 
 import android.content.Context;
-import android.content.DialogInterface;
-import android.net.Uri;
 import android.util.AttributeSet;
 import android.view.LayoutInflater;
 import android.view.View;
-import android.widget.CompoundButton;
 import android.widget.LinearLayout;
 import android.widget.SeekBar;
 import android.widget.Switch;
@@ -33,7 +30,6 @@ import android.widget.TextView;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.content.ContextCompat;
 import androidx.fragment.app.FragmentManager;
 
 import de.jbio.radiowecker.R;
@@ -45,7 +41,6 @@ public class CustomCalendarClockPreferencesLayout extends LinearLayout implement
 
     private OnConfigChangedListener mListener = null;
     private Settings settings = null;
-    private boolean isPurchased = false;
     AppCompatActivity activity = null;
 
     private ColorPrefWidgetView colorPickerHours = null;
@@ -106,26 +101,15 @@ public class CustomCalendarClockPreferencesLayout extends LinearLayout implement
 
             FragmentManager fm = activity.getSupportFragmentManager();
             ManageFontsDialogFragment dialog = new ManageFontsDialogFragment();
-            dialog.setIsPurchased(isPurchased);
             dialog.setSelectedUri(settings.getFontUri(ClockLayout.LAYOUT_ID_CALENDAR));
             dialog.setDefaultFonts(
                     "roboto_regular.ttf", "roboto_light.ttf",
                     "roboto_thin.ttf", "7_segment_digital.ttf", "dseg14classic.ttf",
                     "dancingscript_regular.ttf"
             );
-            dialog.setOnFontSelectedListener(new ManageFontsDialogFragment.ManageFontsDialogListener() {
-                @Override
-                public void onFontSelected(Uri uri, String name) {
-                    settings.setFontUri(uri.toString(), name, ClockLayout.LAYOUT_ID_CALENDAR);
-                    onConfigChanged();
-                }
-
-                @Override
-                public void onPurchaseRequested() {
-                    if (mListener != null) {
-                        mListener.onPurchaseRequested();
-                    }
-                }
+            dialog.setOnFontSelectedListener((uri, name) -> {
+                settings.setFontUri(uri.toString(), name, ClockLayout.LAYOUT_ID_CALENDAR);
+                onConfigChanged();
             });
             dialog.show(fm, "custom fonts");
         });
@@ -280,17 +264,11 @@ public class CustomCalendarClockPreferencesLayout extends LinearLayout implement
         }
     }
 
-    public void setIsPurchased(boolean isPurchased) {
-        this.isPurchased = isPurchased;
-    }
-
     public void setOnConfigChangedListener(OnConfigChangedListener listener) {
         this.mListener = listener;
     }
 
     public interface OnConfigChangedListener {
         void onConfigChanged();
-
-        void onPurchaseRequested();
     }
 }

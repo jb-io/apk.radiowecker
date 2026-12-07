@@ -15,13 +15,6 @@
         app:title="@string/background"
         app:useSimpleSummaryProvider="true"/>
 
-    <Preference
-        app:iconSpaceReserved="false"
-        app:icon="@drawable/ic_googleplay"
-        app:key="purchaseDesignPackageBackground"
-        app:isPreferenceVisible="false"
-        app:title="@string/buy_upgrade_summary" />
-
     <com.rarepebble.colorpicker.ColorPreference
         android:defaultValue="#000000"
         android:descendantFocusability="afterDescendants"

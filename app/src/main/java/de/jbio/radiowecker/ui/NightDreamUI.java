@@ -900,7 +900,7 @@ public class NightDreamUI {
     }
 
     public void setupClockLayout() {
-        int layoutId = settings.getClockLayoutID(false);
+        int layoutId = settings.getClockLayoutID();
         clockLayout.setLayout(layoutId);
         clockLayout.setPrimaryColor(getAccentColor());
         clockLayout.setColorHours(settings.getColorHours(layoutId));
@@ -944,10 +944,10 @@ public class NightDreamUI {
         updateRadioIconColor();
 
         bottomPanelLayout.setCustomColor(accentColor, textColor);
-        int clockLayoutId = settings.getClockLayoutID(false);
+        int clockLayoutId = settings.getClockLayoutID();
         int glowRadius = settings.getGlowRadius(clockLayoutId);
         int textureId = settings.getTextureResId(clockLayoutId);
-        int layoutId = settings.getClockLayoutID(false);
+        int layoutId = settings.getClockLayoutID();
         clockLayout.setColorHours(settings.getColorHours(layoutId));
         clockLayout.setColorMinutes(settings.getColorMinutes(layoutId));
         clockLayout.setColorSeconds(settings.getColorSeconds(layoutId));
@@ -1679,9 +1679,8 @@ public class NightDreamUI {
     }
 
     public void updateThemeOverlays() {
-        boolean isEligible = ThemePresetManager.isUserEligible(mContext);
         SharedPreferences prefs = ThemePresetManager.getPreferences(mContext);
-        boolean animEnabled = isEligible && prefs.getBoolean("theme_animation_enabled", false);
+        boolean animEnabled = prefs.getBoolean("theme_animation_enabled", false);
         ParticleEffect particleEffect = ParticleEffect.fromPreference(
                 prefs, "theme_particle_effect", ParticleEffect.SNOW
         );
@@ -2046,7 +2045,7 @@ public class NightDreamUI {
 
     private void getExifInformation(File file) {
         backgroundExecutor.execute(() -> { //background thread
-            Boolean success = exifView.getExifView(mContext, file, getSecondaryColor());
+            Boolean success = exifView.getExifView(file, getSecondaryColor());
             handler.post(() -> { //like onPostExecute()
                 if (success) {
                     exifLayoutContainer.setVisibility(View.VISIBLE);

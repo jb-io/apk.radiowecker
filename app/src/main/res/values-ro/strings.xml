@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">Limita de iluminare</string>
     <string name="bug">Raportați o eroare</string>
     <string name="bug_summary">Vă rugăm să ne anunțați dacă ceva a mers prost.</string>
-    <string name="buy">Cumpara</string>
-    <string name="buy_upgrade_summary">Faceți upgrade la versiunea profesională acum.</string>
     <string name="category_handle_power">... Și când este conectat la</string>
     <string name="category_handle_power_autostart_time">Începe în intervalul de timp</string>
     <string name="category_night_mode_display_management">Managementul afișajului</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">Curcubeu</string>
     <string name="decoration_style_rust">Rugini</string>
     <string name="delete">Sterge</string>
-    <string name="dialog_message_already_owned">Acest articol a fost deja cumpărat.</string>
-    <string name="dialog_message_pending_purchase">Achiziția dvs. nu a fost încă confirmată de Google Play.</string>
-    <string name="dialog_message_thank_you">Mulțumesc frumos</string>
-    <string name="dialog_title_thank_you">Mulțumesc</string>
     <string name="digit_emphasize_quarters">Subliniați sferturi</string>
     <string name="directory_background_image_select">Selectați imagini</string>
-    <string name="donate">Doneză</string>
     <string name="doubleTapToFinishSummary">Finalizați aplicația atingând de două ori ecranul.</string>
     <string name="doubleTapToFinishTitle">Atingeți de două ori pentru a finaliza</string>
     <string name="enable_particle_overlays">Activează suprapunerile de particule</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">Exportați setările în fișier</string>
     <string name="flashlight">Lanternă</string>
     <string name="frequently_asked_questions">întrebări frecvente</string>
-    <string name="gift_for_donors">Cadou pentru donația ta</string>
     <string name="hand_shape_arc">Arc</string>
     <string name="hand_shape_bar">Bar</string>
     <string name="hand_shape_triangle">Triunghi</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">Import setări</string>
     <string name="import_preferences_confirm">Doriți să importați setările din acest fișier de rezervă?</string>
     <string name="import_preferences_failed">Nu s-au putut importa setările.</string>
-    <string name="import_preferences_requires_pro">Importarea setărilor necesită Pro sau Actions.</string>
     <string name="import_preferences_success">Setările au fost importate cu succes.</string>
     <string name="inner_circle_radius">Raza cercului interior</string>
     <string name="length">Lungime</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">Preferințe</string>
     <string name="prev">anterior</string>
     <string name="preview">Previzualizare</string>
-    <string name="product_name_donation">Donare</string>
-    <string name="product_name_pro">Versiune completă</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">conectarea</string>
     <string name="radio_muting">dezactivarea reclamelor</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">Parolă</string>
     <string name="smart_home_avm_username">Nume de utilizator</string>
     <string name="smart_home_permission_denied">Permisiunea pentru accesul la rețeaua locală a fost refuzată. Nu se poate conecta la Fritz!Box.</string>
-    <string name="smart_home_purchase_request">Controlați-vă dispozitivele de casă inteligentă AVM cu versiunea Pro</string>
     <string name="snoozeAfter">Amânare automată după</string>
     <string name="snoozeCycles">Ciclurile de amânare automată înainte de oprirea automată</string>
     <string name="snoozeTime">Timpul de amânare</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">în intervalul de timp</string>
     <string name="standbyEnabledWhileDisconnectedTitle">Modul de așteptare în timpul descărcării.</string>
     <string name="style">Stil</string>
-    <string name="subscribe">Abonați-vă</string>
-    <string name="subscription_free_trial_description">%s gratuit pentru încercare.</string>
-    <string name="subscription_offer_price_for_period">%1$s pentru %2$s.</string>
-    <string name="subscription_prefix_after_period">Apoi</string>
-    <string name="subscription_prefix_subsequently">Ulterior</string>
-    <string name="subscription_price_per_period">%1$s la %2$s.</string>
-    <string name="subscription_renewal_info">Se reînnoiește automat. Anulați oricând.</string>
     <string name="suggestions">Sugestii</string>
     <string name="suggestions_summary">Anunțați-ne dacă aveți sugestii pentru versiunile viitoare.</string>
     <string name="text_size">Dimensiunea textului</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Roboto normal</string>
     <string name="typeface_roboto_thin">Roboto foarte subțire</string>
     <string name="uninstall">Dezinstalează aplicația</string>
-    <string name="unit_day">Zi</string>
-    <string name="unit_days">Zile</string>
-    <string name="unit_month">Lună</string>
-    <string name="unit_months">Luni</string>
-    <string name="unit_week">Săptămână</string>
-    <string name="unit_weeks">Săptămâni</string>
-    <string name="unit_year">An</string>
-    <string name="unit_years">ani</string>
     <string name="unlockHint">Apăsați lung pentru a debloca</string>
     <string name="useAlarmSwipeGesture">Setați alarma prin gest de glisare</string>
     <string name="useAlarmSwipeGestureSummary">Permite setarea unei alarme noi cu o glisare din colțul din stânga jos.</string>

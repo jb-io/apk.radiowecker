@@ -12,18 +12,9 @@
         seekbar:unitsRight=""
         xmlns:seekbar="http://schemas.android.com/apk/lib/android"/>
 
-    <Preference
-        app:iconSpaceReserved="false"
-        app:icon="@drawable/ic_googleplay"
-        app:key="purchaseDesignPackage"
-        app:allowDividerAbove="true"
-        app:isPreferenceVisible="false"
-        app:title="@string/buy_upgrade_summary" />
-
     <PreferenceCategory
         android:key="category_appearance"
         app:iconSpaceReserved="false"
-        android:enabled="false"
         android:title="@string/appearance">
 
         <ListPreference

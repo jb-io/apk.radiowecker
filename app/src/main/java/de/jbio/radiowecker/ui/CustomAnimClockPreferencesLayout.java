@@ -110,7 +110,5 @@ public class CustomAnimClockPreferencesLayout extends LinearLayout {
 
     public interface OnConfigChangedListener {
         void onConfigChanged();
-
-        void onPurchaseRequested();
     }
 }

@@ -6,13 +6,6 @@
     app:title="@string/clock">
 
 
-    <Preference
-        app:iconSpaceReserved="false"
-        app:icon="@drawable/ic_googleplay"
-        app:key="purchaseDesignPackage"
-        app:isPreferenceVisible="false"
-        app:title="@string/buy_upgrade_summary" />
-
     <ListPreference
         app:iconSpaceReserved="false"
         app:useSimpleSummaryProvider="true"

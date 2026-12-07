@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">Förskjuten ljusstyrka</string>
     <string name="bug">Rapportera en bugg</string>
     <string name="bug_summary">Låt oss veta om något är fel</string>
-    <string name="buy">Köp</string>
-    <string name="buy_upgrade_summary">Uppgradera till pro-version nu.</string>
     <string name="category_handle_power">… och när enheten är ansluten till</string>
     <string name="category_handle_power_autostart_time">Starta inom angiven tid</string>
     <string name="category_night_mode_display_management">Displayhantering</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">Regnbåge</string>
     <string name="decoration_style_rust">Rost</string>
     <string name="delete">Radera</string>
-    <string name="dialog_message_already_owned">Denna produkt är redan köpt.</string>
-    <string name="dialog_message_pending_purchase">Ditt köp har inte bekräftats ännu av Google Play.</string>
-    <string name="dialog_message_thank_you">Tack så mycket!</string>
-    <string name="dialog_title_thank_you">Tack</string>
     <string name="digit_emphasize_quarters">Förstärk siffror varje kvart</string>
     <string name="directory_background_image_select">Välj en katalog</string>
-    <string name="donate">Donation</string>
     <string name="doubleTapToFinishSummary">Slutför genom att dubbelklicka på skärmen</string>
     <string name="doubleTapToFinishTitle">Dubbelklicka för att slutföra</string>
     <string name="enable_particle_overlays">Aktivera partikelöverlägg</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">Exportera inställningar till fil</string>
     <string name="flashlight">Lampa</string>
     <string name="frequently_asked_questions">Vanliga frågor</string>
-    <string name="gift_for_donors">Gåva för din donation</string>
     <string name="hand_shape_arc">Båge</string>
     <string name="hand_shape_bar">Linje</string>
     <string name="hand_shape_triangle">Triangel</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">Importera inställningar</string>
     <string name="import_preferences_confirm">Vill du importera inställningar från den här säkerhetskopian?</string>
     <string name="import_preferences_failed">Det gick inte att importera inställningarna.</string>
-    <string name="import_preferences_requires_pro">Import av inställningar kräver Pro eller Actions.</string>
     <string name="import_preferences_success">Inställningarna har importerats.</string>
     <string name="inner_circle_radius">Radie för inre cirkel</string>
     <string name="length">Längd</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">Förvalda</string>
     <string name="prev">Föregående</string>
     <string name="preview">Förhandsgranskning</string>
-    <string name="product_name_donation">Donation</string>
-    <string name="product_name_pro">Fullständig version</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">ansluta</string>
     <string name="radio_muting">stänga av annonser</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">Lösenord</string>
     <string name="smart_home_avm_username">Användarnamn</string>
     <string name="smart_home_permission_denied">Behörighet för lokal nätverksåtkomst nekad. Kan inte ansluta till Fritz!Box.</string>
-    <string name="smart_home_purchase_request">Styr dina AVM smarta hemenheter med Pro-versionen</string>
     <string name="snoozeAfter">Automatisk snooze efter</string>
     <string name="snoozeCycles">Auto snooze cykler före autostopp</string>
     <string name="snoozeTime">Snoozetid</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">Inom angiven tid</string>
     <string name="standbyEnabledWhileDisconnectedTitle">Vänteläge vid urladdning.</string>
     <string name="style">Stil</string>
-    <string name="subscribe">Prenumerera</string>
-    <string name="subscription_free_trial_description">%s gratis för provperiod.</string>
-    <string name="subscription_offer_price_for_period">%1$s för %2$s.</string>
-    <string name="subscription_prefix_after_period">Sedan</string>
-    <string name="subscription_prefix_subsequently">Senare</string>
-    <string name="subscription_price_per_period">%1$s per %2$s.</string>
-    <string name="subscription_renewal_info">Automatisk förnyelse. Avbryt när som helst.</string>
     <string name="suggestions">förslag</string>
     <string name="suggestions_summary">Låt oss veta om du har några förslag på kommande versioner.</string>
     <string name="text_size">Textstorlek</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Roboto normal</string>
     <string name="typeface_roboto_thin">Roboto tunn</string>
     <string name="uninstall">Avinstallera app</string>
-    <string name="unit_day">Day</string>
-    <string name="unit_days">dagar</string>
-    <string name="unit_month">Månad</string>
-    <string name="unit_months">månader</string>
-    <string name="unit_week">Vecka</string>
-    <string name="unit_weeks">Veckor</string>
-    <string name="unit_year">År</string>
-    <string name="unit_years">år</string>
     <string name="unlockHint">Tryck länge för att låsa upp</string>
     <string name="useAlarmSwipeGesture">Ställ alarm genom svepgest</string>
     <string name="useAlarmSwipeGestureSummary">Tillåt att nytt alarm ställs in genom att svepa från nedre vänstra hörnet.</string>

@@ -30,15 +30,15 @@ import android.util.Log;
 import androidx.activity.OnBackPressedCallback;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.ActionBar;
+import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentTransaction;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
 
-import java.util.Calendar;
 
-public class PreferencesActivity extends BillingHelperActivity
+public class PreferencesActivity extends AppCompatActivity
         implements PreferenceFragmentCompat.OnPreferenceStartFragmentCallback {
 
     private static final String TAG = PreferencesActivity.class.getSimpleName();
@@ -208,18 +208,14 @@ public class PreferencesActivity extends BillingHelperActivity
             intent.setData(null);
 
             ImportPreferences importPrefs = new ImportPreferences(this);
-            if (!importPrefs.canImport()) {
-                showSubscriptionDialog();
-            } else {
-                new AlertDialog.Builder(this)
-                        .setTitle(R.string.import_preferences)
-                        .setMessage(R.string.import_preferences_confirm)
-                        .setPositiveButton(android.R.string.ok, (dialog, which) ->
-                            importPrefs.executeImport(data, this::recreate)
-                        )
-                        .setNegativeButton(android.R.string.cancel, null)
-                        .show();
-            }
+            new AlertDialog.Builder(this)
+                    .setTitle(R.string.import_preferences)
+                    .setMessage(R.string.import_preferences_confirm)
+                    .setPositiveButton(android.R.string.ok, (dialog, which) ->
+                        importPrefs.executeImport(data, this::recreate)
+                    )
+                    .setNegativeButton(android.R.string.cancel, null)
+                    .show();
         }
     }
 
@@ -303,43 +299,6 @@ public class PreferencesActivity extends BillingHelperActivity
     }
 
     @Override
-    public void onResume() {
-        super.onResume();
-        Log.d(TAG, "onResume");
-
-        new Handler(Looper.getMainLooper()).postDelayed(this::checkForReviewRequest, 100);
-    }
-
-    private void checkForReviewRequest() {
-        long lastReviewRequestTime = Settings.getLastReviewRequestTime(this);
-
-        // Check if lastReviewRequestTime is more than 30 days ago
-        Calendar lastRequestCal = Calendar.getInstance();
-        lastRequestCal.setTimeInMillis(lastReviewRequestTime);
-        Calendar thirtyDaysAgo = Calendar.getInstance();
-        thirtyDaysAgo.add(Calendar.DAY_OF_YEAR, -30);
-
-        if (lastReviewRequestTime > -1L && lastRequestCal.after(thirtyDaysAgo)) {
-            Log.d(TAG, "Skipping review request: last review was within 30 days.");
-            return; // Don't ask for review if it was within the last 30 days
-        }
-
-        // check if the app is installed for at least 10 days
-        long firstInstallTime = Utility.getFirstInstallTime(this);
-        Log.i(TAG, "First install time: " + firstInstallTime);
-        Calendar install_time = Calendar.getInstance();
-        install_time.setTimeInMillis(firstInstallTime);
-
-        Calendar ten_days_ago = Calendar.getInstance();
-        int currentHour = ten_days_ago.get(Calendar.HOUR_OF_DAY);
-        ten_days_ago.add(Calendar.DAY_OF_YEAR, -10);
-
-        if (install_time.before(ten_days_ago) && currentHour >= 16) {
-            ReviewApi.askForReview(this);
-            Settings.saveLastReviewRequestTime(this, Calendar.getInstance().getTimeInMillis());
-        }
-    }
-    @Override
     public void onConfigurationChanged(@NonNull Configuration newConfig) {
         Log.d(TAG, "onConfigurationChanged()");
         super.onConfigurationChanged(newConfig);
@@ -352,29 +311,6 @@ public class PreferencesActivity extends BillingHelperActivity
         if (onBackPressedCallback != null) {
             onBackPressedCallback.setEnabled(isBackEnabled());
         }
-    }
-
-    @Override
-    protected void onPurchasesInitialized() {
-        Log.d(TAG, "onPurchasesInitialized: " + fragment);
-        super.onPurchasesInitialized();
-        if (fragment != null) {
-            fragment.onPurchasesInitialized();
-        }
-    }
-
-    @Override
-    protected void onItemPurchased(String sku) {
-        Log.d(TAG, "onItemPurchased");
-        super.onItemPurchased(sku);
-        if (fragment != null) {
-            runOnUiThread(() -> fragment.onPurchasesInitialized());
-        }
-    }
-
-    @Override
-    protected void onItemConsumed(String sku) {
-        super.onItemConsumed(sku);
     }
 
     void initTitleBar() {

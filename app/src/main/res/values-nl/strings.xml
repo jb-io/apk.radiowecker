@@ -102,8 +102,6 @@ OR
     <string name="brightness_offset">Helderheid standaard</string>
     <string name="bug">Een fout melden</string>
     <string name="bug_summary">Laat het ons weten als er iets mis is gegaan</string>
-    <string name="buy">Kopen</string>
-    <string name="buy_upgrade_summary">Verkrijg versie met alle opties</string>
     <string name="category_handle_power">… en als je verbonden bent met</string>
     <string name="category_handle_power_autostart_time">Starten binnen tijdsbereik</string>
     <string name="category_night_mode_display_management">Scherminstellingen</string>
@@ -151,13 +149,8 @@ OR
     <string name="decoration_style_rainbow">Regenboog</string>
     <string name="decoration_style_rust">Roest</string>
     <string name="delete">Verwijderen</string>
-    <string name="dialog_message_already_owned">Dit item is al gekocht</string>
-    <string name="dialog_message_pending_purchase">Je aankoop was nog niet bevestigd door Google Play</string>
-    <string name="dialog_message_thank_you">Hartelijk bedankt!</string>
-    <string name="dialog_title_thank_you">Bedankt</string>
     <string name="digit_emphasize_quarters">Kwartieren benadrukken</string>
     <string name="directory_background_image_select">Kies map</string>
-    <string name="donate">Doneren</string>
     <string name="doubleTapToFinishSummary">Dubbeltik op het scherm om de app te sluiten.</string>
     <string name="doubleTapToFinishTitle">Dubbeltikken om te sluiten</string>
     <string name="enable_particle_overlays">Deeltjes-overlays inschakelen</string>
@@ -166,7 +159,6 @@ OR
     <string name="export_preferences_file">Instellingen naar bestand exporteren</string>
     <string name="flashlight">Zaklamp</string>
     <string name="frequently_asked_questions">Vaak gestelde vragen</string>
-    <string name="gift_for_donors">Donatie</string>
     <string name="hand_shape_arc">Boog</string>
     <string name="hand_shape_bar">Balk</string>
     <string name="hand_shape_triangle">Driehoek</string>
@@ -191,7 +183,6 @@ OR
     <string name="import_preferences">Instellingen importeren</string>
     <string name="import_preferences_confirm">Wilt u instellingen uit dit reservekopiebestand importeren?</string>
     <string name="import_preferences_failed">Instellingen importeren mislukt.</string>
-    <string name="import_preferences_requires_pro">Instellingen importeren vereist Pro of Actions.</string>
     <string name="import_preferences_success">Instellingen met succes geïmporteerd.</string>
     <string name="inner_circle_radius">Straal van binnenste cirkel</string>
     <string name="length">Lengte</string>
@@ -283,8 +274,6 @@ OR
     <string name="preferences">Voorkeuren</string>
     <string name="prev">vorige</string>
     <string name="preview">Voorbeeld</string>
-    <string name="product_name_donation">Donatie</string>
-    <string name="product_name_pro">Volledige versie</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">verbinden</string>
     <string name="radio_muting">advertenties dempen</string>
@@ -389,7 +378,6 @@ OR
     <string name="smart_home_avm_password">Wachtwoord</string>
     <string name="smart_home_avm_username">Gebruikersnaam</string>
     <string name="smart_home_permission_denied">Toestemming voor lokale netwerktoegang geweigerd. Kan geen verbinding maken met Fritz!Box.</string>
-    <string name="smart_home_purchase_request">Bedien uw AVM smart home-apparaten met de Pro-versie</string>
     <string name="snoozeAfter">Auto snooze na</string>
     <string name="snoozeCycles">snoozeCycles</string>
     <string name="snoozeTime">Sluimertijd</string>
@@ -402,13 +390,6 @@ OR
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">binnen tijdsbereik</string>
     <string name="standbyEnabledWhileDisconnectedTitle">Standby-modus tijdens ontladen</string>
     <string name="style">Stijl</string>
-    <string name="subscribe">Abonneren</string>
-    <string name="subscription_free_trial_description">%s gratis op proef.</string>
-    <string name="subscription_offer_price_for_period">%1$s voor %2$s.</string>
-    <string name="subscription_prefix_after_period">Daarna</string>
-    <string name="subscription_prefix_subsequently">Vervolgens</string>
-    <string name="subscription_price_per_period">%1$s per %2$s.</string>
-    <string name="subscription_renewal_info">Verlengt automatisch. Op elk moment opzegbaar.</string>
     <string name="suggestions">suggesties</string>
     <string name="suggestions_summary">suggesties_samenvatting</string>
     <string name="text_size">Tekstgrootte</string>
@@ -451,14 +432,6 @@ OR
     <string name="typeface_roboto_regular">Roboto regular</string>
     <string name="typeface_roboto_thin">Roboto thin</string>
     <string name="uninstall">App verwijderen</string>
-    <string name="unit_day">Dag</string>
-    <string name="unit_days">Dagen</string>
-    <string name="unit_month">Maand</string>
-    <string name="unit_months">Maanden</string>
-    <string name="unit_week">Week</string>
-    <string name="unit_weeks">Weken</string>
-    <string name="unit_year">Jaar</string>
-    <string name="unit_years">Jaren</string>
     <string name="unlockHint">Lang indrukken om te ontgrendelen</string>
     <string name="useAlarmSwipeGesture">Alarm instellen middels veegbeweging</string>
     <string name="useAlarmSwipeGestureSummary">Toestemming om nieuw alarm in te stellen met een veeg van de linkerbenedenhoek</string>

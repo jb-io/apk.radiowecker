@@ -533,11 +533,7 @@ public class RadioStreamService extends Service implements HttpStatusCheckTask.A
         streamingMode = StreamingMode.INACTIVE;
 
         AppEventBus.publish(new OnRadioStreamStopped());
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-            stopForeground(Service.STOP_FOREGROUND_DETACH);
-        } else {
-            stopForeground(Service.STOP_FOREGROUND_DETACH);
-        }
+        stopForeground(Service.STOP_FOREGROUND_DETACH);
     }
 
     public void setAlarmVolume(int volume, boolean useMusicStream) {
