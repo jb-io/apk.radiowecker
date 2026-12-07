@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">Über</string>
-    <string name="action_change">Ändern</string>
     <string name="action_skip">Auslassen</string>
     <string name="action_snooze">Schlummern</string>
     <string name="action_stop">Beenden</string>
@@ -27,16 +26,6 @@ OR
     <string name="add_custom_alarm_tone">Weckton hinzufügen</string>
     <string name="add_custom_font">Schriftart hinzufügen</string>
     <string name="add_new_alarm">neuen Wecker hinzufügen</string>
-    <string name="air_quality_attribution">Umweltbundesamt mit Daten der Messnetze der Länder und des Bundes</string>
-    <string name="air_quality_info_dialog_text">Der Luftqualitätsindex (LQI) des Umweltbundesamtes bewertet die aktuelle Luftqualität anhand der Schadstoffe Feinstaub (PM2.5 und PM10), Stickstoffdioxid (NO2) und Ozon (O3).\n\nEinheit: µg/m³ (Mikrogramm pro Kubikmeter).\n\n• PM10 &amp; PM2.5 (Feinstaub): Staubpartikel aus Straßenverkehr (Abgase, Reifen- und Bremsenabrieb), Verbrennung (Heizungen, Kraftwerke) und Industrie. Können in die Atemwege und Lunge gelangen.\n• NO2 (Stickstoffdioxid): Entsteht hauptsächlich durch Verbrennungsmotoren im Straßenverkehr (insbesondere Dieselfahrzeuge). Reizt die Atemwege.\n• O3 (Ozon): Entsteht an sonnigen Tagen durch chemische Reaktionen von Abgasen (Sommersmog). Kann die Schleimhäute reizen.</string>
-    <string name="air_quality_info_title">Informationen zur Luftqualität</string>
-    <string name="air_quality_lqi_1">Sehr gut</string>
-    <string name="air_quality_lqi_2">Gut</string>
-    <string name="air_quality_lqi_3">Mäßig</string>
-    <string name="air_quality_lqi_4">Schlecht</string>
-    <string name="air_quality_lqi_5">Sehr schlecht</string>
-    <string name="air_quality_lqi_unknown">Unbekannt</string>
-    <string name="air_quality_title">Luftqualität (µg/m³)</string>
     <string name="alarm">Wecker</string>
     <string name="alarmFadeIn">Ansteigende Lautstärke</string>
     <string name="alarmFadeInDurationSeconds">Dauer</string>
@@ -66,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">Ohne Hintergrundservice werden Autostart und Standby-Modus ausgeschaltet. Fortfahren?</string>
     <string name="backgroundServiceDialogTitle">Hintergrundservice beenden</string>
     <string name="backgroundServiceNotificationText">Der Hintergrundservice ist aktiv.</string>
-    <string name="backgroundServiceNotificationTextLocation">Der Standort wird bestimmt.</string>
     <string name="backgroundServiceNotificationTextNightMode">Der Nachtmodus ist aktiv.</string>
     <string name="background_auto_accent_color">Automatische Farbauswahl</string>
     <string name="background_auto_accent_summary">Die Akzentfarbe automatisch bestimmen lassen</string>
@@ -112,13 +100,6 @@ OR
     <string name="brightness">Helligkeit</string>
     <string name="brightness_night_mode">Helligkeit im Nachtmodus</string>
     <string name="brightness_offset">Helligkeits-Richtwert</string>
-    <string name="brightsky_conditions_dry">trocken</string>
-    <string name="brightsky_conditions_fog">Nebel</string>
-    <string name="brightsky_conditions_hail">Hagel</string>
-    <string name="brightsky_conditions_rain">Regen</string>
-    <string name="brightsky_conditions_sleet">Schneeregen</string>
-    <string name="brightsky_conditions_snow">Schnee</string>
-    <string name="brightsky_conditions_thunderstorm">Gewitter</string>
     <string name="bug">Fehler melden</string>
     <string name="bug_summary">Bitte lassen Sie uns wissen, wenn etwas schief gelaufen ist.</string>
     <string name="buy">Kaufen</string>
@@ -139,8 +120,8 @@ OR
     <string name="clock_layout_calendar">Digitaluhr mit Kalender</string>
     <string name="clock_layout_digit_analog">Analoguhr mit Ziffern</string>
     <string name="clock_layout_digital">Digitaluhr</string>
-    <string name="clock_layout_digital2">Digitaluhr mit Wetter</string>
-    <string name="clock_layout_digital3">Digitaluhr mit Wetter (2)</string>
+    <string name="clock_layout_digital2">Digitaluhr (2)</string>
+    <string name="clock_layout_digital3">Digitaluhr (3)</string>
     <string name="clock_layout_digital_flip">Flip-Clock</string>
     <string name="clock_layout_elegant_analog">elegante Analoguhr</string>
     <string name="clock_layout_mirror_text">Text spiegeln</string>
@@ -169,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride-Flagge</string>
     <string name="decoration_style_rainbow">Regenbogen</string>
     <string name="decoration_style_rust">Rost</string>
-    <string name="decoration_weather_icon_size">Größe der Wettericons</string>
     <string name="delete">löschen</string>
     <string name="dialog_message_already_owned">Sie besitzen dieses Product bereits.</string>
     <string name="dialog_message_pending_purchase">Ihr Kauf wird verarbeitet, wurde durch Google Play aber noch nicht bestätigt.</string>
@@ -185,7 +165,6 @@ OR
     <string name="export_preferences_email">App-Informationen per E-Mail senden</string>
     <string name="export_preferences_file">Einstellungen in Datei exportieren</string>
     <string name="flashlight">Taschenlampe</string>
-    <string name="forecast">Vorhersage</string>
     <string name="frequently_asked_questions">Häufig gestellte Fragen</string>
     <string name="gift_for_donors">Geschenk für Ihre Spende</string>
     <string name="hand_shape_arc">Bogen</string>
@@ -216,7 +195,6 @@ OR
     <string name="import_preferences_success">Einstellungen erfolgreich importiert.</string>
     <string name="inner_circle_radius">Radius des inneren Kreises</string>
     <string name="length">Länge</string>
-    <string name="location_time">Zeit der letzten Standortbestimmung</string>
     <string name="mailing_list">Öffentliche Mailingliste</string>
     <string name="manage_permissions">Berechtigungen</string>
     <string name="maxBrightness">max. Bildschirmhelligkeit</string>
@@ -275,8 +253,6 @@ OR
     <string name="numberStyleRoman">Römisch</string>
     <string name="numbers">Ziffern</string>
     <string name="only_animate_when_charging">Nur beim Laden animieren</string>
-    <string name="open_weather_map_api_key">OpenWeatherMap-API-Schlüssel</string>
-    <string name="open_weather_map_api_key_summary">Geben Sie Ihren API-Schlüssel für OpenWeatherMap ein. Holen Sie sich eine bei openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Bitte wählen Sie mindestens eine Geste aus.</string>
     <string name="options_stop_alarms_long_press">Langes Drücken</string>
     <string name="options_stop_alarms_slider">Schieberegler</string>
@@ -297,34 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Partikeleffekt</string>
     <string name="permission_request">Berechtigung benötigt</string>
-    <string name="permission_request_location_mode">Die Standortbestimmung ist zur Zeit deaktiviert.</string>
     <string name="permission_request_overlays">Damit die App richtig funktioniert, geben Sie bitte die Berechtigung \"Über anderen Apps einblenden\".</string>
     <string name="permission_request_post_notifications">Zum Senden von Benachrichtigungen wird eine Berechtigung benötigt.</string>
     <string name="permission_request_storage">Berechtigung für Medien wurde nicht erteilt.</string>
     <string name="persistent_battery_value_while_charging">Dauerhafter Akkustatus</string>
     <string name="persistent_battery_value_while_charging_summary">Zeige den Akkustand dauerhaft, wenn der Akku geladen wird.</string>
-    <string name="pollen_alder">Erle</string>
-    <string name="pollen_ambrosia">Ambrosia</string>
-    <string name="pollen_ash">Esche</string>
-    <string name="pollen_birch">Birke</string>
-    <string name="pollen_grass">Gräser</string>
-    <string name="pollen_hazelnut">Haselnuss</string>
-    <string name="pollen_mugwort">Beifuss</string>
-    <string name="pollen_rye">Roggen</string>
     <string name="play_notification_sounds">Benachrichtigungstöne erlauben</string>
     <string name="power_source">Stromquelle</string>
     <string name="preferences">Einstellungen</string>
     <string name="prev">vorheriges</string>
     <string name="preview">Vorschau</string>
-    <string name="product_description_weather">\nEin Upgrade enthält\n
-        \n- Anzeige der aktuellen Wetterbedingungen
-        \n- Pollenvorhersage für Deutschland
-        \n- Wettervorhersage
-        \n- mehr Uhrendesigns
-        </string>
     <string name="product_name_donation">Spende</string>
     <string name="product_name_pro">Vollversion</string>
-    <string name="product_name_subscription">Jahresabo</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">verbinde</string>
     <string name="radio_muting">Werbung stummschalten</string>
@@ -411,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Benachrichtigungszugriff erteilt</string>
     <string name="showNotificationsAccessNotGranted">Benachrichtigungszugriff nicht erteilt!</string>
     <string name="showNotificationsAlertText">Um Benachrichtigungen anzuzeigen, muss die Berechtigung in den Android-Einstellungen erteilt werden.</string>
-    <string name="showPollen">Pollenflug-Gefahrenindex</string>
-    <string name="showPollenIndex">Belastungsintensität</string>
-    <string name="showPollenIndex0">keine</string>
-    <string name="showPollenIndex1">keine bis gering</string>
-    <string name="showPollenIndex2">gering</string>
-    <string name="showPollenIndex3">gering bis mittel</string>
-    <string name="showPollenIndex4">mittel</string>
-    <string name="showPollenIndex5">mittel bis hoch</string>
-    <string name="showPollenIndex6">hoch</string>
-    <string name="showPollenNoData">Keine Daten für dieses Gebiet verfügbar. Der Pollenflug-Gefahrenindex ist nur für Deutschland verfügbar.</string>
-    <string name="showPollenSummary">Datenquelle: Deutscher Wetterdienst</string>
     <string name="show_alarm">Wecker anzeigen</string>
-    <string name="show_apparent_temperature">mit gefühlter Temperatur</string>
     <string name="show_calendar_events">Ereignisse hervorheben</string>
     <string name="show_date">Datum anzeigen</string>
     <string name="show_divider">Trennlinie anzeigen</string>
     <string name="show_second_hand">Sekundenzeiger anzeigen</string>
     <string name="show_seconds">Sekunden anzeigen</string>
-    <string name="show_temperature">Temperatur anzeigen</string>
-    <string name="show_weather">Wetter anzeigen</string>
-    <string name="show_wind_speed">Windgeschwindigkeit anzeigen</string>
     <string name="sleep_time_dialog_title">Sleep Timer</string>
     <string name="slideshow_center_animated">animiert</string>
     <string name="slideshow_center_crop">Bild beschneiden</string>
@@ -452,7 +397,6 @@ OR
     <string name="speakTime">Es ist</string>
     <string name="speakTimeSummary">Aktuelle Uhrzeit vorlesen lassen durch langes Drücken auf den Bildschirm.</string>
     <string name="speakTimeTitle">Aktuelle Uhrzeit vorlesen</string>
-    <string name="speedUnit">Einheit der Windgeschwindigkeit</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">mit Bildschirm nach oben</string>
     <string name="standbyEnabledWhileDisconnectedSummary">Diese Funktion entlädt den Akku sehr schnell!</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">im Zeitraum</string>
@@ -467,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Automatische Verlängerung. Jederzeit kündbar.</string>
     <string name="suggestions">Ideen</string>
     <string name="suggestions_summary">Ideen für kommende Versionen melden</string>
-    <string name="temperatureUnit">Temperatureinheit</string>
     <string name="text_size">Schriftgröße</string>
     <string-array name="themeEntries">
         <item>Standard</item>
@@ -517,27 +460,11 @@ OR
     <string name="unit_year">Jahr</string>
     <string name="unit_years">Jahre</string>
     <string name="unlockHint">Lange Drücken zum Entsperren</string>
-    <string name="upgrade_now">Jetzt kaufen!</string>
     <string name="useAlarmSwipeGesture">Alarm stellen via Wischgeste</string>
     <string name="useAlarmSwipeGestureSummary">Einmalige Weckzeiten können schnell per Wischen aus der unteren linken Ecke eingestellt werden.</string>
     <string name="useDeviceLock">Gerät sperren</string>
     <string name="useDeviceLockDescription">Diese Funktion benötigt die Berechtigung als Geräteadministrator. Falls Sie die App deinstallieren möchten, muss diese Funktion deaktiviert werden.</string>
     <string name="useDeviceLockExplanation">Gerät sperren während die Nachtuhr aktiv ist. Falls Sie die App deinstallieren möchten, muss diese Berechtigung zuvor entzogen werden.</string>
-    <string name="weather">Wetter</string>
-    <string name="weatherProvider">Anbieter für Wetterdaten</string>
-    <string name="weather_calculation_time">Zeit der Wetterdatenberechnung</string>
-    <string name="weather_city_id_title">Standort suchen</string>
-    <string name="weather_current_location">Aktueller Standort</string>
-    <string name="weather_icon">Wettersymbol</string>
-    <string name="weather_icon_animated">Animiert (Android 6+)</string>
-    <string name="weather_icon_colored">Farbig</string>
-    <string name="weather_icon_default">Standard</string>
-    <string name="weather_info_title">Informationen</string>
-    <string name="weather_sun_rise">Sonnenaufgang</string>
-    <string name="weather_sun_set">Sonnenuntergang</string>
-    <string name="wind_direction_flow">Windströmungsrichtung</string>
-    <string name="wind_direction_icon">Windrichtungssymbol</string>
-    <string name="wind_direction_origin">Windrichtung (Herkunft)</string>
     <string name="weekdays">Wochentage</string>
     <string name="width">Breite</string>
 </resources>

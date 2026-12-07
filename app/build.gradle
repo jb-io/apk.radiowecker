@@ -7,16 +7,6 @@ jacoco {
     toolVersion = "0.8.12"
 }
 
-def getApiKeyOWM() {
-    Properties properties = new Properties()
-    File localPropertiesFile = project.rootProject.file('local.properties')
-    if (localPropertiesFile.exists()) {
-        properties.load(localPropertiesFile.newDataInputStream())
-    }
-
-    return properties.getProperty("apikey.owm", "")
-}
-
 def isMediaLocationEnabled() {
     Properties properties = new Properties()
     File localPropertiesFile = project.rootProject.file('local.properties')
@@ -55,7 +45,6 @@ android {
         versionName "2.11.49"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
-        buildConfigField "String", "API_KEY_OWM", "\""+getApiKeyOWM()+"\""
         boolean enableMediaLocation = isMediaLocationEnabled()
         buildConfigField "boolean", "ENABLE_MEDIA_LOCATION", "${enableMediaLocation}"
         manifestPlaceholders = [

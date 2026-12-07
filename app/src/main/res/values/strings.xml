@@ -16,7 +16,6 @@ OR
 -->
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="about">About</string>
-    <string name="action_change">Change</string>
     <string name="action_skip">Skip</string>
     <string name="action_snooze">Snooze</string>
     <string name="action_stop">Stop</string>
@@ -27,16 +26,6 @@ OR
     <string name="add_custom_alarm_tone">Add a custom alarm tone</string>
     <string name="add_custom_font">Add a custom typeface</string>
     <string name="add_new_alarm">add new alarm</string>
-    <string name="air_quality_attribution" tools:ignore="MissingTranslation">Umweltbundesamt mit Daten der Messnetze der Länder und des Bundes</string>
-    <string name="air_quality_info_dialog_text" tools:ignore="MissingTranslation">The German Federal Environment Agency Air Quality Index (LQI) evaluates current air quality based on particulate matter (PM2.5 and PM10), nitrogen dioxide (NO2), and ozone (O3).\n\nUnit: µg/m³ (micrograms per cubic meter).\n\n• PM10 &amp; PM2.5 (Particulate Matter): Tiny particles from road traffic (exhaust, tire and brake wear), combustion (heating, power plants), and industry. Can penetrate deep into lungs.\n• NO2 (Nitrogen Dioxide): Formed mainly by combustion engines in road traffic (especially diesel vehicles). Irritates respiratory tracts.\n• O3 (Ozone): Formed on sunny days through photochemical reactions of air pollutants (summer smog). Can cause respiratory discomfort.</string>
-    <string name="air_quality_info_title" tools:ignore="MissingTranslation">Air Quality Information</string>
-    <string name="air_quality_lqi_1" tools:ignore="MissingTranslation">Very good</string>
-    <string name="air_quality_lqi_2" tools:ignore="MissingTranslation">Good</string>
-    <string name="air_quality_lqi_3" tools:ignore="MissingTranslation">Moderate</string>
-    <string name="air_quality_lqi_4" tools:ignore="MissingTranslation">Poor</string>
-    <string name="air_quality_lqi_5" tools:ignore="MissingTranslation">Very poor</string>
-    <string name="air_quality_lqi_unknown" tools:ignore="MissingTranslation">Unknown</string>
-    <string name="air_quality_title" tools:ignore="MissingTranslation">Air Quality (µg/m³)</string>
     <string name="alarm">Alarm</string>
     <string name="alarmFadeIn">Increasing volume</string>
     <string name="alarmFadeInDurationSeconds">fade in duration</string>
@@ -70,7 +59,6 @@ OR
     <string name="backgroundServiceDialogMessage">Stopping the background service will disable the autostart and standby mode. Proceed?</string>
     <string name="backgroundServiceDialogTitle">Stop background service</string>
     <string name="backgroundServiceNotificationText">Background service is running.</string>
-    <string name="backgroundServiceNotificationTextLocation">Location update is in progress.</string>
     <string name="backgroundServiceNotificationTextNightMode">Night mode service is running.</string>
     <string name="background_auto_accent_color">Automatic color selection</string>
     <string name="background_auto_accent_summary">Automatically select an appropriate accent color.</string>
@@ -116,13 +104,6 @@ OR
     <string name="brightness">Brightness</string>
     <string name="brightness_night_mode">Brightness in night mode</string>
     <string name="brightness_offset">Brightness offset</string>
-    <string name="brightsky_conditions_dry">dry</string>
-    <string name="brightsky_conditions_fog">fog</string>
-    <string name="brightsky_conditions_hail">hail</string>
-    <string name="brightsky_conditions_rain">rain</string>
-    <string name="brightsky_conditions_sleet">sleet</string>
-    <string name="brightsky_conditions_snow">snow</string>
-    <string name="brightsky_conditions_thunderstorm">thunderstorm</string>
     <string name="bug">Report a bug</string>
     <string name="bug_summary">Please let us know if something went wrong.</string>
     <string name="buy">Buy</string>
@@ -143,8 +124,8 @@ OR
     <string name="clock_layout_calendar">digital clock with calendar</string>
     <string name="clock_layout_digit_analog">analog clock with digits</string>
     <string name="clock_layout_digital">digital clock</string>
-    <string name="clock_layout_digital2">digital clock with weather</string>
-    <string name="clock_layout_digital3">digital clock with weather (2)</string>
+    <string name="clock_layout_digital2">digital clock (2)</string>
+    <string name="clock_layout_digital3">digital clock (3)</string>
     <string name="clock_layout_digital_flip">digital flip clock</string>
     <string name="clock_layout_elegant_analog">elegant analog clock</string>
     <string name="clock_layout_mirror_text">Mirror text</string>
@@ -173,7 +154,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">Rainbow</string>
     <string name="decoration_style_rust">Rust</string>
-    <string name="decoration_weather_icon_size">Weather icon size</string>
     <string name="delete">delete</string>
     <string name="dialog_message_already_owned">This item was already bought.</string>
     <string name="dialog_message_pending_purchase">Your purchase was not yet confirmed by Google Play.</string>
@@ -189,7 +169,6 @@ OR
     <string name="export_preferences_email">Send app info via email</string>
     <string name="export_preferences_file">Export settings to file</string>
     <string name="flashlight">Flashlight</string>
-    <string name="forecast">Weather Forecast</string>
     <string name="frequently_asked_questions">frequently asked questions</string>
     <string name="gift_for_donors">Gift for your donation</string>
     <string name="hand_shape_arc">Arc</string>
@@ -220,7 +199,6 @@ OR
     <string name="import_preferences_success">Settings imported successfully.</string>
     <string name="inner_circle_radius">Inner circle radius</string>
     <string name="length">Length</string>
-    <string name="location_time">location time</string>
     <string name="mailing_list">Public mailing list</string>
     <string name="manage_permissions">Manage permissions</string>
     <string name="maxBrightness">Maximum screen brightness</string>
@@ -281,8 +259,6 @@ OR
     <string name="numberStyleRoman">Roman</string>
     <string name="numbers">Numbers</string>
     <string name="only_animate_when_charging">Only Animate When Charging</string>
-    <string name="open_weather_map_api_key">OpenWeatherMap API Key</string>
-    <string name="open_weather_map_api_key_summary">Enter your API key for OpenWeatherMap. Get one at openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Please select at least one gesture.</string>
     <string name="options_stop_alarms_long_press">long press</string>
     <string name="options_stop_alarms_slider">slider</string>
@@ -303,34 +279,19 @@ OR
     </string-array>
     <string name="particle_effect">Particle Effect</string>
     <string name="permission_request">Permission request</string>
-    <string name="permission_request_location_mode">The currently enabled location mode does not allow scanning the current location.</string>
     <string name="permission_request_overlays">The permission for showing over all apps is not granted. Please grant this permission now!</string>
     <string name="permission_request_post_notifications">Please grant the permission to post notifications.</string>
     <string name="permission_request_storage">The permission for storage access was not granted.</string>
     <string name="persistent_battery_value_while_charging">Persistent battery status</string>
     <string name="persistent_battery_value_while_charging_summary">Show the battery status permanently while charging.</string>
     <string name="play_notification_sounds">Allow to play notification sounds</string>
-    <string name="pollen_alder">Alder</string>
-    <string name="pollen_ambrosia">Ambrosia</string>
-    <string name="pollen_ash">Ash</string>
-    <string name="pollen_birch">Birch</string>
-    <string name="pollen_grass">Grass</string>
-    <string name="pollen_hazelnut">Hazelnut</string>
-    <string name="pollen_mugwort">Mugwort</string>
-    <string name="pollen_rye">Rye</string>
     <string name="power_nap" tools:ignore="MissingTranslation">Power nap</string>
     <string name="power_source">power source</string>
     <string name="preferences">Preferences</string>
     <string name="prev">previous</string>
     <string name="preview">Preview</string>
-    <string name="product_description_weather">An upgrade includes\n
-        \n- a weather status line shown below the clock
-        \n- a weather forecast
-        \n- more clock faces
-        </string>
     <string name="product_name_donation">Donation</string>
     <string name="product_name_pro">Full version</string>
-    <string name="product_name_subscription">one-year subscription</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">connecting</string>
     <string name="radio_muting">muting ads</string>
@@ -417,27 +378,12 @@ OR
     <string name="showNotificationsAccessGranted">Access granted</string>
     <string name="showNotificationsAccessNotGranted">Access not granted!</string>
     <string name="showNotificationsAlertText">Notification access must be granted to show notifications.</string>
-    <string name="showPollen">Pollen risk index</string>
-    <string name="showPollenIndex">Stress level</string>
-    <string name="showPollenIndex0">none</string>
-    <string name="showPollenIndex1">none to low</string>
-    <string name="showPollenIndex2">low</string>
-    <string name="showPollenIndex3">low to moderate</string>
-    <string name="showPollenIndex4">moderate</string>
-    <string name="showPollenIndex5">moderate to high</string>
-    <string name="showPollenIndex6">high</string>
-    <string name="showPollenNoData">No data for this area. Pollen risk index only available for German locations.</string>
-    <string name="showPollenSummary">only available for German locations</string>
     <string name="show_alarm">Show alarms</string>
-    <string name="show_apparent_temperature">include apparent temperature</string>
     <string name="show_calendar_events">Highlight events</string>
     <string name="show_date">Show date</string>
     <string name="show_divider">Show divider</string>
     <string name="show_second_hand">show second hand</string>
     <string name="show_seconds">Show seconds</string>
-    <string name="show_temperature">Show temperature</string>
-    <string name="show_weather">Show local weather</string>
-    <string name="show_wind_speed">Show wind speed</string>
     <string name="sleep_time_dialog_title">Sleep timer</string>
     <string name="slideshow_center_animated">animated</string>
     <string name="slideshow_center_crop">crop borders</string>
@@ -458,7 +404,6 @@ OR
     <string name="speakTime">It is</string>
     <string name="speakTimeSummary">Speaks the current time on long pressing the screen.</string>
     <string name="speakTimeTitle">Speak the current time</string>
-    <string name="speedUnit">Wind speed unit</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">with screen up</string>
     <string name="standbyEnabledWhileDisconnectedSummary">This feature quickly drains your battery!</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">within the time range</string>
@@ -473,7 +418,6 @@ OR
     <string name="subscription_renewal_info">Auto-renews. Cancel anytime.</string>
     <string name="suggestions">Suggestions</string>
     <string name="suggestions_summary">Let us know if you have any suggestions upcoming versions.</string>
-    <string name="temperatureUnit">Temperature unit</string>
     <string name="text_size">Text size</string>
     <string-array name="themeEntries">
         <item>Standard</item>
@@ -523,30 +467,11 @@ OR
     <string name="unit_year">Year</string>
     <string name="unit_years">Years</string>
     <string name="unlockHint">Long press to unlock</string>
-    <string name="upgrade_now">Upgrade now!</string>
     <string name="useAlarmSwipeGesture">Set alarm via swipe gesture</string>
     <string name="useAlarmSwipeGestureSummary">Allows to set a new alarm with a swipe from the lower left corner.</string>
     <string name="useDeviceLock">Lock device</string>
     <string name="useDeviceLockDescription">The screen lock feature needs the device administrator permission. In order to uninstall the app please disable this feature.</string>
     <string name="useDeviceLockExplanation">Lock the device while the app is active. In order to uninstall the app please revoke this permission.</string>
-    <string name="weather">Weather</string>
-    <string name="weatherProvider">Weather Provider</string>
-    <string name="weather_calculation_time">weather calculation time</string>
-    <string name="weather_city_id_title">Search location</string>
-    <string name="weather_current_location">Current location</string>
-    <string name="weather_icon">Weather Icon</string>
-    <string name="weather_icon_animated">Animated (Android 6+)</string>
-    <string name="weather_icon_colored">Colored</string>
-    <string name="weather_icon_default">Default</string>
-    <string name="weather_info_title">Information</string>
-    <string name="weather_moon_phase" tools:ignore="MissingTranslation">Moon phase</string>
-    <string name="weather_moon_rise" tools:ignore="MissingTranslation">Moonrise</string>
-    <string name="weather_moon_set" tools:ignore="MissingTranslation">Moonset</string>
-    <string name="weather_sun_rise">Sunrise</string>
-    <string name="weather_sun_set">Sunset</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
-    <string name="wind_direction_flow">Wind flow direction</string>
-    <string name="wind_direction_icon">Wind direction icon</string>
-    <string name="wind_direction_origin">Wind origin direction</string>
 </resources>

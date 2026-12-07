@@ -29,8 +29,6 @@ import android.content.res.Resources;
 import android.graphics.Color;
 import android.graphics.Point;
 import android.graphics.Typeface;
-import android.location.Location;
-import android.location.LocationManager;
 import android.os.Build;
 import android.text.format.DateFormat;
 import android.util.Log;
@@ -42,22 +40,16 @@ import de.jbio.radiowecker.events.OnSleepTimeChanged;
 import de.jbio.radiowecker.models.BatteryValue;
 import de.jbio.radiowecker.models.FontCache;
 import de.jbio.radiowecker.models.SimpleTime;
-import de.jbio.radiowecker.services.ScreenWatcherService;
-import de.jbio.radiowecker.ui.DirectionIconView;
 import de.jbio.radiowecker.ui.ClockLayout;
-import de.jbio.radiowecker.openweathermapapi.models.City;
-import de.jbio.radiowecker.openweathermapapi.models.WeatherEntry;
 import de.jbio.radiowecker.radiostreamapi.models.FavoriteRadioStations;
 import de.jbio.radiowecker.radiostreamapi.models.RadioStation;
 
 import de.jbio.radiowecker.events.AppEventBus;
 import org.json.JSONException;
 
-import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Calendar;
 import java.util.HashSet;
-import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 
@@ -74,13 +66,6 @@ public class Settings {
     public final static int NIGHT_MODE_ACTIVATION_MANUAL = 0;
     public final static int NIGHT_MODE_ACTIVATION_AUTOMATIC = 1;
     public final static int NIGHT_MODE_ACTIVATION_SCHEDULED = 2;
-
-    public final static int WEATHER_ICON_MODE_DEFAULT = 1;
-    public final static int WEATHER_ICON_MODE_COLORED = 2;
-    public final static int WEATHER_ICON_MODE_ANIMATED = 3;
-
-    public final static int WIND_DIRECTION_ICON_HEADING = DirectionIconView.MODE_HEADING;
-    public final static int WIND_DIRECTION_ICON_ORIGIN = DirectionIconView.MODE_ORIGIN;
 
     private final static String TAG = "NightDream.Settings";
     private static final String FAVORITE_RADIO_STATIONS_KEY = "favoriteRadioStations";
@@ -109,12 +94,6 @@ public class Settings {
     public boolean persistentBatteryValueWhileCharging = true;
     public ScreenProtectionModes screenProtection = ScreenProtectionModes.MOVE;
     public boolean showDate = true;
-    private boolean showWeather = false;
-    public boolean showApparentTemperature = false;
-    public boolean showTemperature = true;
-    public boolean showWindSpeed = true;
-    public int windDirectionIconMode = WIND_DIRECTION_ICON_HEADING;
-    public boolean showPollen = false;
     private boolean useDeviceLock = false;
     public boolean stopAlarmOnTap = true;
     public boolean stopAlarmOnLongPress = false;
@@ -133,10 +112,6 @@ public class Settings {
     private float nightModeBrightness = 0.f;
     public float maxBrightness = 1.f;
     public float maxBrightnessBattery = 1.f;
-    public double location_lon = 0.d;
-    public double location_lat = 0.d;
-    public long location_time = -1L;
-    public String location_provider = LocationManager.NETWORK_PROVIDER;
     public float minIlluminance = 15.f; // lux
     public float scaleClock = 1.f;
     public float scaleClockPortrait = -1.f;
@@ -155,7 +130,6 @@ public class Settings {
     public boolean background_movein = false;
     public boolean background_exif = false;
     public int background_movein_style = 1;
-    public int weather_icon = 1;
     public int background_filter = 1;
     public boolean background_mode_auto_color = false;
     public int clockColor;
@@ -172,8 +146,6 @@ public class Settings {
     public int gradientStartColor;
     public int gradientEndColor;
     public int sensitivity = 1;
-    public int temperatureUnit = WeatherEntry.CELSIUS;
-    public int speedUnit = WeatherEntry.METERS_PER_SECOND;
     public int screenOrientation = ActivityInfo.SCREEN_ORIENTATION_FULL_SENSOR;
     public int alwaysOnBatteryLevel = 0;
     public int alwaysOnTimeRangeStartInMinutes = -1;
@@ -199,7 +171,6 @@ public class Settings {
     public String backgroundImageURI = "";
     public String dateFormat;
     public String timeFormat;
-    private WeatherEntry weatherEntry;
     public Set<Integer> autostartWeekdays;
     public Set<Integer> alwaysOnWeekdays;
     public Set<Integer> scheduledAutostartWeekdays;
@@ -272,37 +243,6 @@ public class Settings {
         }
         return new FavoriteRadioStations();
 
-    }
-
-    static void setFavoriteWeatherLocations(Context context, List<City> cities) {
-        SharedPreferences preferences = getDefaultSharedPreferences(context);
-        SharedPreferences.Editor edit = preferences.edit();
-        while (cities.size() > 5) {
-            cities.remove(0);
-        }
-        for (int i = 0; i < 5; i++) {
-            String key = String.format("favoriteWeatherLocation_%d", i);
-            City city = (i < cities.size()) ? cities.get(i) : null;
-            if (city == null) {
-                edit.putString(key, "");
-            } else {
-                edit.putString(key, city.toJson());
-            }
-        }
-        edit.apply();
-    }
-
-    static ArrayList<City> getFavoriteWeatherLocations(Context context) {
-        SharedPreferences preferences = getDefaultSharedPreferences(context);
-        ArrayList<City> cities = new ArrayList<>();
-        for (int i = 0; i < 5; i++) {
-            String key = String.format("favoriteWeatherLocation_%d", i);
-            String json = preferences.getString(key, "");
-            if (!json.isEmpty()) {
-                cities.add(City.fromJson(json));
-            }
-        }
-        return cities;
     }
 
     public static long getSnoozeTimeMillis(Context context) {
@@ -443,24 +383,6 @@ public class Settings {
         return preferences.getBoolean("flashlightIsOn", false);
     }
 
-    public String getWeatherProviderString() {
-        return settings.getString("weatherProvider", "3");
-    }
-
-    public WeatherProvider getWeatherProvider() {
-        String provider = settings.getString("weatherProvider", "3");
-        switch (provider) {
-            case "1":
-            case "2":
-                return WeatherProvider.BRIGHT_SKY;
-            case "3":
-                return WeatherProvider.MET_NO;
-            case "0":
-            default:
-                return WeatherProvider.OPEN_WEATHER_MAP;
-        }
-    }
-
     public void reload() {
         String defaultAlarmUri = "";
         try {
@@ -528,10 +450,6 @@ public class Settings {
         clockColor = settings.getInt("clockColor", Color.parseColor(defaultColorString));
         clockColorNight = settings.getInt("primaryColorNight", Color.parseColor("#1E3A8A"));
         clockLayout = Integer.parseInt(settings.getString("clockLayout", "0"));
-        location_lat = getDouble("location_lat", 0.d);
-        location_lon = getDouble("location_lon", 0.d);
-        location_time = settings.getLong("location_time", -1L);
-        location_provider = settings.getString("location_provider", LocationManager.NETWORK_PROVIDER);
         minIlluminance = settings.getFloat("minIlluminance", 15.f);
         muteRinger = settings.getBoolean("Night.muteRinger", false);
 
@@ -567,11 +485,6 @@ public class Settings {
         showBattery = settings.getBoolean("showBattery", true);
         showBatteryWarning = settings.getBoolean("showBatteryWarning", false);
         showDate = settings.getBoolean("showDate", true);
-        showWeather = settings.getBoolean("showWeather", false);
-        showApparentTemperature = settings.getBoolean("showApparentTemperature", false);
-        showPollen = settings.getBoolean("showPollen", false);
-        showTemperature = settings.getBoolean("showTemperature", true);
-        showWindSpeed = settings.getBoolean("showWindSpeed", true);
         snoozeTimeInMillis = 60000L * settings.getInt("snoozeTimeInMinutes", 5);
         snoozeUsingVolumeButtons = settings.getBoolean("snoozeUsingVolumeButtons", false);
         autoSnoozeTimeInMillis = 60000L * settings.getInt("autoSnoozeTimeInMinutes", 2);
@@ -581,10 +494,7 @@ public class Settings {
         sleepTimeInMinutesDefaultValue = time.isEmpty() ? -1 : Integer.parseInt(time);
         sleepTimeInMillis = settings.getLong("sleepTimeInMillis", 0L);
 
-        speedUnit = Integer.parseInt(settings.getString("speedUnit", "1"));
-        windDirectionIconMode = Integer.parseInt(settings.getString("windDirectionIconMode", "0"));
         screenOrientation = Integer.parseInt(settings.getString("screenOrientation", "-1"));
-        temperatureUnit = Integer.parseInt(settings.getString("temperatureUnit", "1"));
         useDeviceLock = settings.getBoolean("useDeviceLock", false);
         nightModeActivationMode = Integer.parseInt(settings.getString("nightModeActivationMode", "0"));
         useAlarmSwipeGesture = settings.getBoolean("useAlarmSwipeGesture", false);
@@ -596,13 +506,10 @@ public class Settings {
         isUIlocked = settings.getBoolean("isUIlocked", false);
         dateFormat = settings.getString("dateFormat", getDefaultDateFormat());
         timeFormat = settings.getString("timeFormat", getDefaultTimeFormat());
-        weather_icon = Integer.parseInt(settings.getString("weatherIconMode", "1"));
         batteryTimeout = getBatteryTimeoutMinutes();
 
         NOISE_AMPLITUDE_SLEEP *= sensitivity;
         NOISE_AMPLITUDE_WAKE *= sensitivity;
-
-        weatherEntry = getWeatherEntry();
 
         HashSet<String> defaultOptions = new HashSet<>(Arrays.asList("0", "1"));
         if (mContext != null) {
@@ -843,16 +750,6 @@ public class Settings {
     public int getGlowRadius(int clockLayoutId) {
         String key = getKeyForClockLayout("glowRadius", clockLayoutId);
         return settings.getInt(key, 0);
-    }
-
-    public void setWeatherIconSizeFactor(int radius, int clockLayoutId) {
-        String key = getKeyForClockLayout("weatherIconSizeFactor", clockLayoutId);
-        settings.edit().putInt(key, radius).apply();
-    }
-
-    public int getWeatherIconSizeFactor(int clockLayoutId) {
-        String key = getKeyForClockLayout("weatherIconSizeFactor", clockLayoutId);
-        return settings.getInt(key, 4);
     }
 
     public void setShowDivider(boolean showDivider, int clockLayoutId) {
@@ -1437,98 +1334,6 @@ public class Settings {
         prefEditor.apply();
     }
 
-    public boolean shallShowWeather() {
-        if (!purchaseManager.isPurchased(PurchaseManager.ITEM_WEATHER_DATA)) {
-            return false;
-        }
-        return showWeather;
-    }
-
-    public Location getLocation() {
-        Location l = new Location(location_provider);
-        l.setLongitude(location_lon);
-        l.setLatitude(location_lat);
-        l.setTime(location_time);
-        return l;
-    }
-
-    private double getDouble(final String key, final double defaultValue){
-        if ( !settings.contains(key))
-            return defaultValue;
-
-        try {
-            return Double.longBitsToDouble(settings.getLong(key, 0));
-        }catch (Exception ex){
-            return settings.getFloat(key, 0.f);
-        }
-    }
-
-    public void setLocation(Location location) {
-        if (location == null) return;
-        location_lon = location.getLongitude();
-        location_lat = location.getLatitude();
-        location_time = location.getTime();
-        location_provider = location.getProvider();
-        SharedPreferences.Editor prefEditor = settings.edit();
-        prefEditor.putLong("location_lon", Double.doubleToRawLongBits(location.getLongitude()));
-        prefEditor.putLong("location_lat", Double.doubleToRawLongBits(location.getLatitude()));
-        prefEditor.putLong("location_time", location.getTime());
-        prefEditor.putString("location_provider", location.getProvider());
-        prefEditor.apply();
-    }
-
-    public City getCityForWeather() {
-        String json = settings.getString("weatherCityID_json", "");
-        if (json.isEmpty()) return null;
-        return City.fromJson(json);
-    }
-
-    void initWeatherAutoLocationEnabled() {
-        if (!settings.contains("weatherAutoLocationEnabled") && showWeather) {
-            City city = getCityForWeather();
-            boolean on = (city == null);
-            setWeatherAutoLocationEnabled(on);
-        }
-    }
-
-    public boolean getWeatherAutoLocationEnabled() {
-        return settings.getBoolean("weatherAutoLocationEnabled", false);
-    }
-
-    void setWeatherAutoLocationEnabled(boolean on) {
-        SharedPreferences.Editor edit = settings.edit();
-        edit.putBoolean("weatherAutoLocationEnabled", on);
-        edit.apply();
-    }
-
-    void setWeatherLocation(City city) {
-        SharedPreferences.Editor prefEditor = settings.edit();
-        if (city != null) {
-            prefEditor.putString("weatherCityID_name", city.name);
-            prefEditor.putString("weatherCityID_json", city.toJson());
-        } else {
-            prefEditor.putString("weatherCityID_name", "");
-            prefEditor.putString("weatherCityID_json", "");
-        }
-        prefEditor.apply();
-    }
-
-    public WeatherEntry getWeatherEntry() {
-        String json = settings.getString("weather_json", null);
-        WeatherEntry entry = WeatherEntry.fromJson(json);
-        if (entry != null && entry.isValid()) {
-            return entry;
-        }
-        return new WeatherEntry();
-    }
-
-    public void setWeatherEntry(WeatherEntry entry) {
-        this.weatherEntry = entry;
-        SharedPreferences.Editor prefEditor = settings.edit();
-        prefEditor.putString("weather_json", entry.toJson());
-        prefEditor.apply();
-    }
-
     public boolean hasPermission(String permission) {
         return (
             ContextCompat.checkSelfPermission(mContext, permission) == PackageManager.PERMISSION_GRANTED
@@ -1612,8 +1417,6 @@ public class Settings {
         prefEditor.putString("batteryReference", bv.toJson());
         prefEditor.apply();
     }
-
-    public enum WeatherProvider {OPEN_WEATHER_MAP, DARK_SKY, BRIGHT_SKY, MET_NO}
 
     public enum ScreenProtectionModes {NONE, MOVE, FADE}
 }

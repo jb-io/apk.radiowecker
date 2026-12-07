@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">À propos</string>
-    <string name="action_change">Modifier</string>
     <string name="action_skip">Passer</string>
     <string name="action_snooze">Journaliste l\'alarme (Snooze)</string>
     <string name="action_stop">Arrêter</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">L\'arrêt du service d\'arrière-plan désactive les modes de démarrage automatique et de veille, ainsi que la prédiction de la batterie. Procéder?</string>
     <string name="backgroundServiceDialogTitle">Arrêter le service d\'arrière-plan</string>
     <string name="backgroundServiceNotificationText">Service d\'arrière plan en cours</string>
-    <string name="backgroundServiceNotificationTextLocation">Le service de localisation est en cours</string>
     <string name="backgroundServiceNotificationTextNightMode">Mode nuit activé</string>
     <string name="background_auto_accent_color">Sélection automatique des couleurs</string>
     <string name="background_auto_accent_summary">Sélectionnez automatiquement une couleur d\'accentuation appropriée.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">Luminosité</string>
     <string name="brightness_night_mode">Luminosité en mode nuit</string>
     <string name="brightness_offset">Compensation de la luminosité</string>
-    <string name="brightsky_conditions_dry">sec</string>
-    <string name="brightsky_conditions_fog">brouillard</string>
-    <string name="brightsky_conditions_hail">grêle</string>
-    <string name="brightsky_conditions_rain">pluie</string>
-    <string name="brightsky_conditions_sleet">grésil</string>
-    <string name="brightsky_conditions_snow">neige</string>
-    <string name="brightsky_conditions_thunderstorm">orage</string>
     <string name="bug">Rapporter un bug</string>
     <string name="bug_summary">Nous monter un problème</string>
     <string name="buy">Acheter</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">Horloge digitale avec calendrier</string>
     <string name="clock_layout_digit_analog">Horloge analogique digitale</string>
     <string name="clock_layout_digital">Numérique</string>
-    <string name="clock_layout_digital2">horloge numérique avec grandes icônes météo</string>
-    <string name="clock_layout_digital3">Horloge digitale avec température (2)</string>
+    <string name="clock_layout_digital2">Numérique (2)</string>
+    <string name="clock_layout_digital3">Numérique (3)</string>
     <string name="clock_layout_digital_flip">Horloge digitale basculante</string>
     <string name="clock_layout_elegant_analog">Visuel horloge analogique élégante</string>
     <string name="clock_layout_mirror_text">Texte en miroir</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Drapeau Progress Pride</string>
     <string name="decoration_style_rainbow">Arc-en-ciel</string>
     <string name="decoration_style_rust">Rouille</string>
-    <string name="decoration_weather_icon_size">Taille de l\'icône météo</string>
     <string name="delete">Effacer</string>
     <string name="dialog_message_already_owned">Cet article a déjà été acheté.</string>
     <string name="dialog_message_pending_purchase">Votre achat n\'a pas encore été confirmé par Google Play</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">Envoyer les informations de l\'application par e-mail</string>
     <string name="export_preferences_file">Exporter les paramètres vers un fichier</string>
     <string name="flashlight">lampe de poche</string>
-    <string name="forecast">Prévisions météo sur 5 jours</string>
     <string name="frequently_asked_questions">Questions fréquemment posées</string>
     <string name="gift_for_donors">Cadeau pour votre don</string>
     <string name="hand_shape_arc">Arc</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">Paramètres importés avec succès.</string>
     <string name="inner_circle_radius">Rayon cercle intérieur</string>
     <string name="length">Hauteur</string>
-    <string name="location_time">Localisation déterminée à:</string>
     <string name="mailing_list">Liste publique de mailing</string>
     <string name="manage_permissions">Gestion des permissions</string>
     <string name="maxBrightness">Luminosité maximale</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">Romain</string>
     <string name="numbers">Nombre</string>
     <string name="only_animate_when_charging">Animer uniquement lors de la charge</string>
-    <string name="open_weather_map_api_key">Clé API OpenWeatherMap</string>
-    <string name="open_weather_map_api_key_summary">Entrez votre clé API pour OpenWeatherMap. Obtenez-en une sur openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Veuillez sélectionner au moins un geste.</string>
     <string name="options_stop_alarms_long_press">Appui long</string>
     <string name="options_stop_alarms_slider">curseur</string>
@@ -287,33 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Effet de particules</string>
     <string name="permission_request">Demande de permission</string>
-    <string name="permission_request_location_mode">Le mode de localisation actuellement activé ne permet pas de déterminer l\'emplacement actuel.</string>
     <string name="permission_request_overlays">L\'autorisation d\'afficher les superpositions (démarrage automatique) n\'est pas accordée. Veuillez accorder cette permission!</string>
     <string name="permission_request_post_notifications">Veuillez accorder la permission de publier des notifications.</string>
     <string name="permission_request_storage">L\'autorisation d\'accès au stockage n\'a pas été accordée.</string>
     <string name="persistent_battery_value_while_charging">État de la batterie en permanence</string>
     <string name="persistent_battery_value_while_charging_summary">Afficher l\'état de la batterie en permanence lors de la charge.</string>
-    <string name="pollen_alder">Aulne</string>
-    <string name="pollen_ambrosia">Ambroisie</string>
-    <string name="pollen_ash">Frêne</string>
-    <string name="pollen_birch">Bouleau</string>
-    <string name="pollen_grass">Gramíneas</string>
-    <string name="pollen_hazelnut">Noisetier</string>
-    <string name="pollen_mugwort">Armoise</string>
-    <string name="pollen_rye">Seigle</string>
     <string name="play_notification_sounds">Autoriser la lecture des sons de notification</string>
     <string name="power_source">Source électrique</string>
     <string name="preferences">Préférences</string>
     <string name="prev">Précédent</string>
     <string name="preview">Aperçu</string>
-    <string name="product_description_weather">Une mise à niveau comprend
-    \n
-    \n- une ligne d\'état météo affichée sous l\'horloge
-    \n- une prévision météo à 5 jours
-    \n- plus de cadrans d\'horloge</string>
     <string name="product_name_donation">Don</string>
     <string name="product_name_pro">Version complete</string>
-    <string name="product_name_subscription">abonnement annuel</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">connexion</string>
     <string name="radio_muting">couper les pubs</string>
@@ -400,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Accès autorisé</string>
     <string name="showNotificationsAccessNotGranted">Accès non autorisé!</string>
     <string name="showNotificationsAlertText">L\'accès aux notifications doit être accordé pour afficher les notifications.</string>
-    <string name="showPollen">Indice de risque pollinique</string>
-    <string name="showPollenIndex">Niveau de stress</string>
-    <string name="showPollenIndex0">aucun</string>
-    <string name="showPollenIndex1">aucun à faible</string>
-    <string name="showPollenIndex2">faible</string>
-    <string name="showPollenIndex3">faible à modéré</string>
-    <string name="showPollenIndex4">modéré</string>
-    <string name="showPollenIndex5">modéré à élevé</string>
-    <string name="showPollenIndex6">élevé</string>
-    <string name="showPollenNoData">Aucune donnée pour cette zone. L\'indice de risque pollinique n\'est disponible que pour les localités allemandes.</string>
-    <string name="showPollenSummary">disponible uniquement pour les sites allemands</string>
     <string name="show_alarm">Afficher les alarmes</string>
-    <string name="show_apparent_temperature">inclure la température apparente</string>
     <string name="show_calendar_events">Surligner les évènements</string>
     <string name="show_date">Afficher la date</string>
     <string name="show_divider">Montrer séparations</string>
     <string name="show_second_hand">Afficher la deuxième main</string>
     <string name="show_seconds">Montrer les secondes</string>
-    <string name="show_temperature">Afficher la température</string>
-    <string name="show_weather">Afficher la météo locale</string>
-    <string name="show_wind_speed">Vitesse du vent</string>
     <string name="sleep_time_dialog_title">Mode veille</string>
     <string name="slideshow_center_animated">animé</string>
     <string name="slideshow_center_crop">Réduire les bordures</string>
@@ -441,7 +397,6 @@ OR
     <string name="speakTime">Il est</string>
     <string name="speakTimeSummary">Dit l\'heure actuelle en appuyant longuement sur l\'écran.</string>
     <string name="speakTimeTitle">Dire l\'heure actuelle</string>
-    <string name="speedUnit">Unité - vitesse du vent</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">avec écran allumé</string>
     <string name="standbyEnabledWhileDisconnectedSummary">Cette fonctionnalité consomme beaucoup de batterie !</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">Dans cette plage horaire</string>
@@ -456,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Renouvellement automatique. Annulation à tout moment.</string>
     <string name="suggestions">Suggestions</string>
     <string name="suggestions_summary">Faites nous connaître vos suggestions pour les futures versions</string>
-    <string name="temperatureUnit">Unité - Température</string>
     <string name="text_size">Taille du texte</string>
     <string-array name="themeEntries">
         <item>Standard</item>
@@ -506,27 +460,11 @@ OR
     <string name="unit_year">An</string>
     <string name="unit_years">Ans</string>
     <string name="unlockHint">Pression longue pour dévérouiller</string>
-    <string name="upgrade_now">Mettre à jour maintenant!</string>
     <string name="useAlarmSwipeGesture">Régler alarme d\'un geste</string>
     <string name="useAlarmSwipeGestureSummary">Permet de définir une nouvelle alarme avec un balayage depuis le coin inférieur gauche.</string>
     <string name="useDeviceLock">Verrouiller l\'appareil</string>
     <string name="useDeviceLockDescription">Le verrouillage de l\'écran nécessite les droits administrateur. Désactiver cette fonctionnalité pour désinstaller l\'application</string>
     <string name="useDeviceLockExplanation">Verrouille l\'appareil quand l\'applicaiton est active. Révoquer cette permission pour désinstaller l\'application</string>
-    <string name="weather">Météo</string>
-    <string name="weatherProvider">Fournisseur météo</string>
-    <string name="weather_calculation_time">Prévisions récupérées le:</string>
-    <string name="weather_city_id_title">ID de la ville</string>
-    <string name="weather_current_location">Localisation actuelle</string>
-    <string name="weather_icon">Icône météo</string>
-    <string name="weather_icon_animated">Animé (Android 6+)</string>
-    <string name="weather_icon_colored">Coloré</string>
-    <string name="weather_icon_default">Défaut</string>
-    <string name="weather_info_title">Information</string>
-    <string name="weather_sun_rise">Lever du soleil</string>
-    <string name="weather_sun_set">Coucher du soleil</string>
-    <string name="wind_direction_flow">Direction du flux du vent</string>
-    <string name="wind_direction_icon">Icône de direction du vent</string>
-    <string name="wind_direction_origin">Direction d\'origine du vent</string>
     <string name="weekdays">jours de la semaine</string>
     <string name="width">Largeur</string>
 </resources>

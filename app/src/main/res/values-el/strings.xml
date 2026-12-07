@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">Πληροφορίες</string>
-    <string name="action_change">Change</string>
     <string name="action_skip">Παραλείπω</string>
     <string name="action_snooze">Αναβολή</string>
     <string name="action_stop">Τερματισμός</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">Stopping the background service will disable the autostart and standby mode. Proceed?</string>
     <string name="backgroundServiceDialogTitle">Stop background service</string>
     <string name="backgroundServiceNotificationText">Background service is running.</string>
-    <string name="backgroundServiceNotificationTextLocation">Location update is in progress.</string>
     <string name="backgroundServiceNotificationTextNightMode">Night mode service is running.</string>
     <string name="background_auto_accent_color">Automatic color selection</string>
     <string name="background_auto_accent_summary">Automatically select an appropriate accent color.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">Φωτεινότητα</string>
     <string name="brightness_night_mode">Brightness in night mode</string>
     <string name="brightness_offset">Αντιστάθμιση φωτεινότητας</string>
-    <string name="brightsky_conditions_dry">dry</string>
-    <string name="brightsky_conditions_fog">fog</string>
-    <string name="brightsky_conditions_hail">hail</string>
-    <string name="brightsky_conditions_rain">rain</string>
-    <string name="brightsky_conditions_sleet">sleet</string>
-    <string name="brightsky_conditions_snow">snow</string>
-    <string name="brightsky_conditions_thunderstorm">thunderstorm</string>
     <string name="bug">Report a bug</string>
     <string name="bug_summary">Please let us know if something went wrong.</string>
     <string name="buy">Αγοράστε την εφαρμογή</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">digital clock with calendar</string>
     <string name="clock_layout_digit_analog">Αναλογικό ρολόι με ψηφία</string>
     <string name="clock_layout_digital">Ψηφιακό ρολόι</string>
-    <string name="clock_layout_digital2">digital clock with weather</string>
-    <string name="clock_layout_digital3">digital clock with weather (2)</string>
+    <string name="clock_layout_digital2">Ψηφιακό ρολόι (2)</string>
+    <string name="clock_layout_digital3">Ψηφιακό ρολόι (3)</string>
     <string name="clock_layout_digital_flip">digital flip clock</string>
     <string name="clock_layout_elegant_analog">Κομψό αναλογικό ρολόι</string>
     <string name="clock_layout_mirror_text">Mirror text</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">Ουράνιο τόξο</string>
     <string name="decoration_style_rust">Rust</string>
-    <string name="decoration_weather_icon_size">Weather icon size</string>
     <string name="delete">Διαγραφή</string>
     <string name="dialog_message_already_owned">This item was already bought.</string>
     <string name="dialog_message_pending_purchase">Your purchase was not yet confirmed by Google Play.</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">Send app info via email</string>
     <string name="export_preferences_file">Export settings to file</string>
     <string name="flashlight">Flashlight</string>
-    <string name="forecast">Πρόβλεψη καιρού 5 ημερών</string>
     <string name="frequently_asked_questions">frequently asked questions</string>
     <string name="gift_for_donors">Gift for your donation</string>
     <string name="hand_shape_arc">Arc</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">Settings imported successfully.</string>
     <string name="inner_circle_radius">Inner circle radius</string>
     <string name="length">Length</string>
-    <string name="location_time">Ώρα τοποθεσίας</string>
     <string name="mailing_list">Public mailing list</string>
     <string name="manage_permissions">Manage permissions</string>
     <string name="maxBrightness">Μέγιστη ένταση φωτισμού</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">Roman</string>
     <string name="numbers">Numbers</string>
     <string name="only_animate_when_charging">Κίνηση μόνο κατά τη φόρτιση</string>
-    <string name="open_weather_map_api_key">OpenWeatherMap API Key</string>
-    <string name="open_weather_map_api_key_summary">Enter your API key for OpenWeatherMap. Get one at openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Επιλέξτε τουλάχιστον μία χειρονομία.</string>
     <string name="options_stop_alarms_long_press">long press</string>
     <string name="options_stop_alarms_slider">ρυθμιστικό</string>
@@ -287,33 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Εφέ σωματιδίων</string>
     <string name="permission_request">Permission request</string>
-    <string name="permission_request_location_mode">The currently enabled location mode does not allow scanning the current location.</string>
     <string name="permission_request_overlays">The permission for showing over all apps is not granted. Please grant this permission now!</string>
     <string name="permission_request_post_notifications">Please grant the permission to post notifications.</string>
     <string name="permission_request_storage">The permission for storage access was not granted.</string>
     <string name="persistent_battery_value_while_charging">Ποσοστό μπαταρίας</string>
     <string name="persistent_battery_value_while_charging_summary">Μόνιμη ένδειξη ποσοστού μπαταρίας όταν φορτιζει</string>
-    <string name="pollen_alder">Alder</string>
-    <string name="pollen_ambrosia">Ambrosia</string>
-    <string name="pollen_ash">Ash</string>
-    <string name="pollen_birch">Birch</string>
-    <string name="pollen_grass">Grass</string>
-    <string name="pollen_hazelnut">Hazelnut</string>
-    <string name="pollen_mugwort">Mugwort</string>
-    <string name="pollen_rye">Rye</string>
     <string name="play_notification_sounds">Να επιτρέπεται η αναπαραγωγή ήχων ειδοποίησης</string>
     <string name="power_source">power source</string>
     <string name="preferences">Preferences</string>
     <string name="prev">previous</string>
     <string name="preview">Προεπισκόπηση</string>
-    <string name="product_description_weather">An upgrade includes\n
-        \n- a weather status line shown below the clock
-        \n- a weather forecast
-        \n- more clock faces
-        </string>
     <string name="product_name_donation">Δωρεά</string>
     <string name="product_name_pro">Πλήρη έκδοση</string>
-    <string name="product_name_subscription">one-year subscription</string>
     <string name="radio">Ράδιο</string>
     <string name="radio_connecting">connecting</string>
     <string name="radio_muting">muting ads</string>
@@ -400,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Access granted</string>
     <string name="showNotificationsAccessNotGranted">Access not granted!</string>
     <string name="showNotificationsAlertText">Notification access must be granted to show notifications.</string>
-    <string name="showPollen">Pollen risk index</string>
-    <string name="showPollenIndex">Stress level</string>
-    <string name="showPollenIndex0">none</string>
-    <string name="showPollenIndex1">none to low</string>
-    <string name="showPollenIndex2">low</string>
-    <string name="showPollenIndex3">low to moderate</string>
-    <string name="showPollenIndex4">moderate</string>
-    <string name="showPollenIndex5">moderate to high</string>
-    <string name="showPollenIndex6">high</string>
-    <string name="showPollenNoData">No data for this area. Pollen risk index only available for German locations.</string>
-    <string name="showPollenSummary">only available for German locations</string>
     <string name="show_alarm">Show alarms</string>
-    <string name="show_apparent_temperature">include apparent temperature</string>
     <string name="show_calendar_events">Επισήμανση συμβάντων</string>
     <string name="show_date">Εμφάνιση Ημερομηνίας</string>
     <string name="show_divider">Show divider</string>
     <string name="show_second_hand">show second hand</string>
     <string name="show_seconds">Show seconds</string>
-    <string name="show_temperature">Εμφάνιση θερμοκρασίας</string>
-    <string name="show_weather">Εμφάνιση καιρού στην τοποθεσία σας</string>
-    <string name="show_wind_speed">Εμφάνιση ταχύτητας ανέμων</string>
     <string name="sleep_time_dialog_title">Ώρα ξυπνητηριού</string>
     <string name="slideshow_center_animated">animated</string>
     <string name="slideshow_center_crop">crop borders</string>
@@ -441,7 +397,6 @@ OR
     <string name="speakTime">It is</string>
     <string name="speakTimeSummary">Speaks the current time on long pressing the screen.</string>
     <string name="speakTimeTitle">Speak the current time</string>
-    <string name="speedUnit">Μονάδα μέτρησης ανέμου</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">with screen up</string>
     <string name="standbyEnabledWhileDisconnectedSummary">Προσοχή Αυτό θα αδειάσει γρήγορα την μπαταρία σας</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">within the time range</string>
@@ -456,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Auto-renews. Cancel anytime.</string>
     <string name="suggestions">Suggestions</string>
     <string name="suggestions_summary">Let us know if you have any suggestions upcoming versions.</string>
-    <string name="temperatureUnit">Μονάδα θερμοκρασίας</string>
     <string name="text_size">Text size</string>
     <string-array name="themeEntries">
         <item>Standard</item>
@@ -506,27 +460,11 @@ OR
     <string name="unit_year">Year</string>
     <string name="unit_years">Years</string>
     <string name="unlockHint">Long press to unlock</string>
-    <string name="upgrade_now">Upgrade now!</string>
     <string name="useAlarmSwipeGesture">Εισαγωγή ξυπνητηριού μέσω της χειρονομίας swipe </string>
     <string name="useAlarmSwipeGestureSummary">Allows to set a new alarm with a swipe from the lower left corner.</string>
     <string name="useDeviceLock">Κλείδωμα συσκευής</string>
     <string name="useDeviceLockDescription">Για να γίνει απεγκατάσταση παρακαλούμε απενεργοποιήστε τα δικαιώματα διαχειριστή συσκευής για την συγκεκριμένη εφαρμογή</string>
     <string name="useDeviceLockExplanation">Για να γίνει απεγκατάσταση πρέπει να απενεργοποιηθεί το δικαίωμα για το κλειδωμα της συσκευής </string>
-    <string name="weather">Καιρός</string>
-    <string name="weatherProvider">Weather Provider</string>
-    <string name="weather_calculation_time">Χρόνος υπολογισμού καιρού</string>
-    <string name="weather_city_id_title">Αναζήτηση τοποθεσίας</string>
-    <string name="weather_current_location">Current location</string>
-    <string name="weather_icon">Weather Icon</string>
-    <string name="weather_icon_animated">Animated (Android 6+)</string>
-    <string name="weather_icon_colored">Colored</string>
-    <string name="weather_icon_default">Default</string>
-    <string name="weather_info_title">Πληροφορίες</string>
-    <string name="weather_sun_rise">Sunrise</string>
-    <string name="weather_sun_set">Sunset</string>
-    <string name="wind_direction_flow">Κατεύθυνση ροής ανέμου</string>
-    <string name="wind_direction_icon">Εικονίδιο κατεύθυνσης ανέμου</string>
-    <string name="wind_direction_origin">Κατεύθυνση προέλευσης ανέμου</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

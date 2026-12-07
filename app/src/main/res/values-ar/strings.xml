@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">حول التطبيق</string>
-    <string name="action_change">يتغير</string>
     <string name="action_skip">تخطي</string>
     <string name="action_snooze">غفوة</string>
     <string name="action_stop">توقيف</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">سيؤدي إيقاف خدمة الخلفية إلى تعطيل وضع التشغيل التلقائي ووضع الاستعداد وكذلك التنبؤ بالبطارية.  لا يمكن تحديث الحاجيات بعد الآن.  تقدم؟</string>
     <string name="backgroundServiceDialogTitle">وقف خدمة الخلفية</string>
     <string name="backgroundServiceNotificationText">خدمة الخلفية قيد التشغيل</string>
-    <string name="backgroundServiceNotificationTextLocation">تحديث الموقع قيد التقدم</string>
     <string name="backgroundServiceNotificationTextNightMode">خدمة الوضع الليلي قيد التشغيل</string>
     <string name="background_auto_accent_color">اختيار اللون التلقائي</string>
     <string name="background_auto_accent_summary">تحديد لون التمييز المناسب تلقائيًا.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">سطوع</string>
     <string name="brightness_night_mode">السطوع في الوضع الليلي</string>
     <string name="brightness_offset">تعويض السطوع</string>
-    <string name="brightsky_conditions_dry">جاف</string>
-    <string name="brightsky_conditions_fog">ضباب</string>
-    <string name="brightsky_conditions_hail">يشيد</string>
-    <string name="brightsky_conditions_rain">مطر</string>
-    <string name="brightsky_conditions_sleet">صقيع</string>
-    <string name="brightsky_conditions_snow">ثلج</string>
-    <string name="brightsky_conditions_thunderstorm">عاصفة رعدية</string>
     <string name="bug">الإبلاغ عن خطأ</string>
     <string name="bug_summary">يرجى إعلامنا إذا حدث خطأ ما.</string>
     <string name="buy">إشتري</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">ساعة رقمية مع التقويم</string>
     <string name="clock_layout_digit_analog">ساعة عقارب مع أرقام</string>
     <string name="clock_layout_digital">ساعة رقمية</string>
-    <string name="clock_layout_digital2">الساعة الرقمية مع الطقس</string>
-    <string name="clock_layout_digital3">ساعة رقمية مع الطقس (2)</string>
+    <string name="clock_layout_digital2">ساعة رقمية (2)</string>
+    <string name="clock_layout_digital3">ساعة رقمية (3)</string>
     <string name="clock_layout_digital_flip">ساعة رقمية مقلوبة</string>
     <string name="clock_layout_elegant_analog">ساعة عقارب أنيقة</string>
     <string name="clock_layout_mirror_text">نص المرآة</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">قوس قزح</string>
     <string name="decoration_style_rust">صدأ</string>
-    <string name="decoration_weather_icon_size">حجم أيقونة الطقس</string>
     <string name="delete">حذف</string>
     <string name="dialog_message_already_owned">تم شراء هذا العنصر بالفعل</string>
     <string name="dialog_message_pending_purchase">لم يتم تأكيد عملية الشراء حتى الآن بواسطة جوجل بلاي</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">إرسال معلومات التطبيق عبر البريد الإلكتروني</string>
     <string name="export_preferences_file">إعدادات التصدير إلى الملف</string>
     <string name="flashlight">مصباح يدوي</string>
-    <string name="forecast">توقعات الطقس لمدة 5 أيام</string>
     <string name="frequently_asked_questions">الأسئلة المتداولة</string>
     <string name="gift_for_donors">هدية لتبرعك</string>
     <string name="hand_shape_arc">قوس</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">تم استيراد الإعدادات بنجاح.</string>
     <string name="inner_circle_radius">نصف القطر الداخلي للدائرة</string>
     <string name="length">الطول</string>
-    <string name="location_time">وقت الموقع</string>
     <string name="mailing_list">القائمة البريدية العامة</string>
     <string name="manage_permissions">إدارة الأذونات</string>
     <string name="maxBrightness">أقصى سطوع للشاشة</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">روماني</string>
     <string name="numbers">أرقام</string>
     <string name="only_animate_when_charging">التحريك فقط أثناء الشحن</string>
-    <string name="open_weather_map_api_key">مفتاح واجهة برمجة تطبيقات OpenWeatherMap</string>
-    <string name="open_weather_map_api_key_summary">أدخل مفتاح API الخاص بك لـ OpenWeatherMap. احصل على واحدة على openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">يرجى اختيار لفتة واحدة على الأقل.</string>
     <string name="options_stop_alarms_long_press">ضغطة مطولة</string>
     <string name="options_stop_alarms_slider">منزلق</string>
@@ -287,32 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">تأثير الجسيمات</string>
     <string name="permission_request">طلب الإذن</string>
-    <string name="permission_request_location_mode">لا يسمح وضع الموقع الممكّن حاليًا بمسح الموقع الحالي.</string>
     <string name="permission_request_overlays">لم يتم منح إذن لإظهار التراكبات (التشغيل التلقائي).  يرجى منح هذا الإذن!</string>
     <string name="permission_request_post_notifications">يرجى منح الإذن لنشر الإخطارات.</string>
     <string name="permission_request_storage">لم يتم منح إذن الوصول إلى التخزين.</string>
     <string name="persistent_battery_value_while_charging">حالات البطارية المستمرة</string>
     <string name="persistent_battery_value_while_charging_summary">إظهار حالة البطارية بشكل دائم أثناء الشحن</string>
-    <string name="pollen_alder">ألدر</string>
-    <string name="pollen_ambrosia">الطعام الشهي</string>
-    <string name="pollen_ash">رماد</string>
-    <string name="pollen_birch">البتولا</string>
-    <string name="pollen_grass">عشب</string>
-    <string name="pollen_hazelnut">البندق</string>
-    <string name="pollen_mugwort">موغورت</string>
-    <string name="pollen_rye">الجاودار</string>
     <string name="play_notification_sounds">السماح بتشغيل أصوات الإشعارات</string>
     <string name="power_source">مصدر الطاقة</string>
     <string name="preferences">تفضيلات</string>
     <string name="prev">السابق</string>
     <string name="preview">العرض</string>
-    <string name="product_description_weather">تتضمن الترقية
-- خط حالة الطقس الموضح أسفل الساعة
-- توقعات الطقس
-- المزيد من وجوه الساعة</string>
     <string name="product_name_donation">تبرع</string>
     <string name="product_name_pro">النسخة الكاملة</string>
-    <string name="product_name_subscription">اشتراك لمدة سنة واحدة</string>
     <string name="radio">راديو</string>
     <string name="radio_connecting">ربط</string>
     <string name="radio_muting">كتم الإعلانات</string>
@@ -399,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">تم منح الوصول</string>
     <string name="showNotificationsAccessNotGranted">لم يتم منح الوصول!</string>
     <string name="showNotificationsAlertText">يجب منح حق الوصول إلى الإشعارات لإظهار الإشعارات.</string>
-    <string name="showPollen">مؤشر خطر حبوب اللقاح</string>
-    <string name="showPollenIndex">مستوى التوتر</string>
-    <string name="showPollenIndex0">لا أحد</string>
-    <string name="showPollenIndex1">لا شيء إلى مستوى منخفض</string>
-    <string name="showPollenIndex2">قليل</string>
-    <string name="showPollenIndex3">منخفضة إلى معتدلة</string>
-    <string name="showPollenIndex4">معتدل</string>
-    <string name="showPollenIndex5">معتدلة إلى عالية</string>
-    <string name="showPollenIndex6">عالي</string>
-    <string name="showPollenNoData">لا توجد بيانات لهذه المنطقة. مؤشر مخاطر حبوب اللقاح متاح فقط للمواقع الألمانية.</string>
-    <string name="showPollenSummary">متاح فقط للمواقع الألمانية</string>
     <string name="show_alarm">إظهار الإنذارات</string>
-    <string name="show_apparent_temperature">تشمل درجة الحرارة الظاهرة</string>
     <string name="show_calendar_events">تسليط الضوء على أحداث التقويم</string>
     <string name="show_date">إظهار التاريخ</string>
     <string name="show_divider">إظهار الفاصل</string>
     <string name="show_second_hand">تظهر من جهة ثانية</string>
     <string name="show_seconds">عرض ثواني</string>
-    <string name="show_temperature">درجة الحرارة</string>
-    <string name="show_weather">إظهار الطقس المحلي</string>
-    <string name="show_wind_speed">سرعة الرياح</string>
     <string name="sleep_time_dialog_title">مؤقت النوم</string>
     <string name="slideshow_center_animated">متحرك</string>
     <string name="slideshow_center_crop">حدود المحاصيل</string>
@@ -440,7 +397,6 @@ OR
     <string name="speakTime">إنها</string>
     <string name="speakTimeSummary">يتحدث الوقت الحالي عن طريق الضغط لفترة طويلة على الشاشة.</string>
     <string name="speakTimeTitle">التحدث بالوقت الحالي</string>
-    <string name="speedUnit">وحدة سرعة الرياح</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">مع الشاشة لأعلي</string>
     <string name="standbyEnabledWhileDisconnectedSummary">هذه الميزة تستنزف البطارية بسرعة!</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">ضمن النطاق الزمني</string>
@@ -455,7 +411,6 @@ OR
     <string name="subscription_renewal_info">التجديد التلقائي. إلغاء في أي وقت.</string>
     <string name="suggestions">اقتراحات</string>
     <string name="suggestions_summary">اسمحوا لنا أن نعرف إذا كان لديك أي اقتراحات الإصدارات القادمة.</string>
-    <string name="temperatureUnit">وحدة درجة الحرارة</string>
     <string name="text_size">حجم النص</string>
     <string-array name="themeEntries">
         <item>معيار</item>
@@ -505,27 +460,11 @@ OR
     <string name="unit_year">سنة</string>
     <string name="unit_years">سنين</string>
     <string name="unlockHint">اضغط لفترة طويلة لفتح</string>
-    <string name="upgrade_now">الترقية الآن!</string>
     <string name="useAlarmSwipeGesture">ضبط المنبه بواسطة إيماء السحب</string>
     <string name="useAlarmSwipeGestureSummary">السماح بضبط منبه جديد بواسطة السخب من الزاوية اليسرى السفلية</string>
     <string name="useDeviceLock">قفل الجهاز</string>
     <string name="useDeviceLockDescription">تحتاج ميزة قفل الشاشة إلى إذن مسؤول الجهاز.  لإلغاء تثبيت التطبيق ، يرجى تعطيل هذه الميزة</string>
     <string name="useDeviceLockExplanation">قم بإغلاق الجهاز أثناء تنشيط التطبيق.  لإلغاء تثبيت التطبيق ، يرجى إلغاء هذا الإذن</string>
-    <string name="weather">الطقس</string>
-    <string name="weatherProvider">مزود الطقس</string>
-    <string name="weather_calculation_time">وقت حساب الطقس</string>
-    <string name="weather_city_id_title">بحث الموقع</string>
-    <string name="weather_current_location">الموقع الحالي</string>
-    <string name="weather_icon">أيقونة الطقس</string>
-    <string name="weather_icon_animated">الرسوم المتحركة (أندرويد 6+)</string>
-    <string name="weather_icon_colored">ملون</string>
-    <string name="weather_icon_default">تقصير</string>
-    <string name="weather_info_title">معلومات</string>
-    <string name="weather_sun_rise">شروق الشمس</string>
-    <string name="weather_sun_set">غروب</string>
-    <string name="wind_direction_flow">اتجاه تدفق الرياح</string>
-    <string name="wind_direction_icon">أيقونة اتجاه الرياح</string>
-    <string name="wind_direction_origin">اتجاه مصدر الرياح</string>
     <string name="weekdays">أيام الأسبوع</string>
     <string name="width">عرض</string>
 </resources>

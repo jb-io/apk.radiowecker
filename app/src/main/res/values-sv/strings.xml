@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">Om</string>
-    <string name="action_change">Ändra</string>
     <string name="action_skip">Hoppa över</string>
     <string name="action_snooze">Snooze</string>
     <string name="action_stop">Stoppa</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">Avslutad bakgrundstjänst deaktiverar också funktion för autostart, standby samt batterivisning. Widget kommer inte att uppdateras efter detta. Fortsätt?</string>
     <string name="backgroundServiceDialogTitle">Avsluta bakgrundstjänst</string>
     <string name="backgroundServiceNotificationText">Bakgrundstjänst är aktiv.</string>
-    <string name="backgroundServiceNotificationTextLocation">Platsinformation uppdateras.</string>
     <string name="backgroundServiceNotificationTextNightMode">Nattlägestjänst är aktiv.</string>
     <string name="background_auto_accent_color">Automatiskt färgval</string>
     <string name="background_auto_accent_summary">Välj automatiskt en passande färg</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">Ljusstyrka</string>
     <string name="brightness_night_mode">Ljusstyrka vid nattläge</string>
     <string name="brightness_offset">Förskjuten ljusstyrka</string>
-    <string name="brightsky_conditions_dry">torka</string>
-    <string name="brightsky_conditions_fog">dimma</string>
-    <string name="brightsky_conditions_hail">hagel</string>
-    <string name="brightsky_conditions_rain">regn</string>
-    <string name="brightsky_conditions_sleet">snöblandat regn</string>
-    <string name="brightsky_conditions_snow">snö</string>
-    <string name="brightsky_conditions_thunderstorm">åskväder</string>
     <string name="bug">Rapportera en bugg</string>
     <string name="bug_summary">Låt oss veta om något är fel</string>
     <string name="buy">Köp</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">digital klocka med kalender</string>
     <string name="clock_layout_digit_analog">analog klocka med siffror</string>
     <string name="clock_layout_digital">digital klocka</string>
-    <string name="clock_layout_digital2">digital klocka med stora ikoner för väder</string>
-    <string name="clock_layout_digital3">Digital klocka med väder</string>
+    <string name="clock_layout_digital2">digital klocka (2)</string>
+    <string name="clock_layout_digital3">digital klocka (3)</string>
     <string name="clock_layout_digital_flip">digital flipp-klocka</string>
     <string name="clock_layout_elegant_analog">elegant analog klocka</string>
     <string name="clock_layout_mirror_text">Spegelvänd text</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">Regnbåge</string>
     <string name="decoration_style_rust">Rost</string>
-    <string name="decoration_weather_icon_size">Storlek väderikon</string>
     <string name="delete">Radera</string>
     <string name="dialog_message_already_owned">Denna produkt är redan köpt.</string>
     <string name="dialog_message_pending_purchase">Ditt köp har inte bekräftats ännu av Google Play.</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">Skicka appinformation via e-post</string>
     <string name="export_preferences_file">Exportera inställningar till fil</string>
     <string name="flashlight">Lampa</string>
-    <string name="forecast">5-dagars väderprognos</string>
     <string name="frequently_asked_questions">Vanliga frågor</string>
     <string name="gift_for_donors">Gåva för din donation</string>
     <string name="hand_shape_arc">Båge</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">Inställningarna har importerats.</string>
     <string name="inner_circle_radius">Radie för inre cirkel</string>
     <string name="length">Längd</string>
-    <string name="location_time">lokal tid</string>
     <string name="mailing_list">Publik mailinglista</string>
     <string name="manage_permissions">hantera rättigheter</string>
     <string name="maxBrightness">Högsta ljusstyrka</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">Romanska</string>
     <string name="numbers">Siffror</string>
     <string name="only_animate_when_charging">Animeras endast vid laddning</string>
-    <string name="open_weather_map_api_key">OpenWeatherMap API-nyckel</string>
-    <string name="open_weather_map_api_key_summary">Ange din API-nyckel för OpenWeatherMap. Skaffa en på openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Välj minst en gest.</string>
     <string name="options_stop_alarms_long_press">långt tryck</string>
     <string name="options_stop_alarms_slider">slider</string>
@@ -287,33 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Partikeleffekt</string>
     <string name="permission_request">Begäran om tillstånd</string>
-    <string name="permission_request_location_mode">Nuvarande inställning för platsåtkomst tillåter inte platssökning.</string>
     <string name="permission_request_overlays">Rättighet för visning ovanpå (autostart) är inte beviljad. Vänligen bevilja denna rättighet!</string>
     <string name="permission_request_post_notifications">Vänligen ge tillstånd att lägga upp aviseringar.</string>
     <string name="permission_request_storage">Tillståndet för lagringsåtkomst beviljades inte.</string>
     <string name="persistent_battery_value_while_charging">Batteristatus i procent</string>
     <string name="persistent_battery_value_while_charging_summary">Visa alltid batteriets status under laddning</string>
-    <string name="pollen_alder">Al</string>
-    <string name="pollen_ambrosia">Ambrosia</string>
-    <string name="pollen_ash">Aska</string>
-    <string name="pollen_birch">Björk</string>
-    <string name="pollen_grass">Gräs</string>
-    <string name="pollen_hazelnut">Hasselnöt</string>
-    <string name="pollen_mugwort">Gråbo</string>
-    <string name="pollen_rye">Råg</string>
     <string name="play_notification_sounds">Tillåt uppspelning av aviseringsljud</string>
     <string name="power_source">Strömkälla</string>
     <string name="preferences">Förvalda</string>
     <string name="prev">Föregående</string>
     <string name="preview">Förhandsgranskning</string>
-    <string name="product_description_weather">En uppgradering inkluderar
-    \n
-    \n-Visning av väderinformation under klockan
-    \n-En 5 dagars väderprognos
-    \n-Fler bakgrunder för klockan</string>
     <string name="product_name_donation">Donation</string>
     <string name="product_name_pro">Fullständig version</string>
-    <string name="product_name_subscription">ett års abonnemang</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">ansluta</string>
     <string name="radio_muting">stänga av annonser</string>
@@ -400,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Tillträde beviljat</string>
     <string name="showNotificationsAccessNotGranted">Tillträde ej beviljat!</string>
     <string name="showNotificationsAlertText">Tillträde för meddelanden måste beviljas för att kunna visa meddelanden.</string>
-    <string name="showPollen">Pollen risk</string>
-    <string name="showPollenIndex">Stressnivå</string>
-    <string name="showPollenIndex0">ingen</string>
-    <string name="showPollenIndex1">ingen för låg</string>
-    <string name="showPollenIndex2">låg</string>
-    <string name="showPollenIndex3">låg till måttlig</string>
-    <string name="showPollenIndex4">måttlig</string>
-    <string name="showPollenIndex5">måttlig till hög</string>
-    <string name="showPollenIndex6">hög</string>
-    <string name="showPollenNoData">Inga uppgifter för detta område. Pollenriskindex endast tillgängligt för tyska platser.</string>
-    <string name="showPollenSummary">endast tillgänglig för tyska platser</string>
     <string name="show_alarm">Visa larm</string>
-    <string name="show_apparent_temperature">Inkludera temperatur</string>
     <string name="show_calendar_events">Markera händelser</string>
     <string name="show_date">Visa datum</string>
     <string name="show_divider">Visa delare</string>
     <string name="show_second_hand">Visa sekundvisare</string>
     <string name="show_seconds">Visa sekunder</string>
-    <string name="show_temperature">Visa temperatur</string>
-    <string name="show_weather">Visa lokalt väder</string>
-    <string name="show_wind_speed">Visa vindhastighet</string>
     <string name="sleep_time_dialog_title">Sovtimer</string>
     <string name="slideshow_center_animated">animerade</string>
     <string name="slideshow_center_crop">Ta bort kanter</string>
@@ -441,7 +397,6 @@ OR
     <string name="speakTime">Klockan är</string>
     <string name="speakTimeSummary">Säger klockslag vid långt tryck på skärmen</string>
     <string name="speakTimeTitle">Säg nuvarande klockslag</string>
-    <string name="speedUnit">Enhet för vindhastighet</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">När skärmen är påslagen</string>
     <string name="standbyEnabledWhileDisconnectedSummary">Denna funktion förbrukar mycket batteritid!</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">Inom angiven tid</string>
@@ -456,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Automatisk förnyelse. Avbryt när som helst.</string>
     <string name="suggestions">förslag</string>
     <string name="suggestions_summary">Låt oss veta om du har några förslag på kommande versioner.</string>
-    <string name="temperatureUnit">Temperaturenhet</string>
     <string name="text_size">Textstorlek</string>
     <string-array name="themeEntries">
         <item>Standard</item>
@@ -506,27 +460,11 @@ OR
     <string name="unit_year">År</string>
     <string name="unit_years">år</string>
     <string name="unlockHint">Tryck länge för att låsa upp</string>
-    <string name="upgrade_now">Uppgradera nu!</string>
     <string name="useAlarmSwipeGesture">Ställ alarm genom svepgest</string>
     <string name="useAlarmSwipeGestureSummary">Tillåt att nytt alarm ställs in genom att svepa från nedre vänstra hörnet.</string>
     <string name="useDeviceLock">Lås enhet</string>
     <string name="useDeviceLockDescription">Funktionen för skärmlås kräver tillstånd för enhetsadministration. Deaktivera tillstånd för att kunna avinstallera appen.</string>
     <string name="useDeviceLockExplanation">Lås enheten när appen är aktiverad. För att kunna avinstallera appen, deaktivera tillståndet.</string>
-    <string name="weather">Väder</string>
-    <string name="weatherProvider">Vädertjänst</string>
-    <string name="weather_calculation_time">Väderberäkningstid</string>
-    <string name="weather_city_id_title">Sökningsplats</string>
-    <string name="weather_current_location">Innevarande plats</string>
-    <string name="weather_icon">Väderikonen</string>
-    <string name="weather_icon_animated">Animerad (Android 6+)</string>
-    <string name="weather_icon_colored">Färgad</string>
-    <string name="weather_icon_default">Standard</string>
-    <string name="weather_info_title">Information</string>
-    <string name="weather_sun_rise">Soluppgång</string>
-    <string name="weather_sun_set">Solnedgång</string>
-    <string name="wind_direction_flow">Vindflödesriktning</string>
-    <string name="wind_direction_icon">Vindriktningsikon</string>
-    <string name="wind_direction_origin">Vindens ursprungsriktning</string>
     <string name="weekdays">Veckodagar</string>
     <string name="width">Bredd</string>
 </resources>

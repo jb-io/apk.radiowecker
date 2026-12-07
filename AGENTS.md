@@ -130,8 +130,7 @@
 
 - Release builds are minified (`minifyEnabled`, `shrinkResources`). When adding Gson models,
   reflection or similar, add the required rules to `proguard-project.txt`.
-- Never hardcode API keys or tokens. The OpenWeatherMap key comes from `local.properties`
-  via `BuildConfig.API_KEY_OWM`. Never print or commit `local.properties`.
+- Never hardcode API keys or tokens. Never print or commit `local.properties`.
 - Prefer HTTPS. Allow cleartext traffic only after asking.
 
 ## Testing

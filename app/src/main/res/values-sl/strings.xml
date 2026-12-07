@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">O programu</string>
-    <string name="action_change">Change</string>
     <string name="action_skip">Preskoči</string>
     <string name="action_snooze">Dremež</string>
     <string name="action_stop">Ustavi</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">Stopping the background service will disable the autostart and standby mode. Proceed?</string>
     <string name="backgroundServiceDialogTitle">Stop background service</string>
     <string name="backgroundServiceNotificationText">Background service is running.</string>
-    <string name="backgroundServiceNotificationTextLocation">Pridobivanje lokacije</string>
     <string name="backgroundServiceNotificationTextNightMode">Night mode service is running.</string>
     <string name="background_auto_accent_color">Automatic color selection</string>
     <string name="background_auto_accent_summary">Automatically select an appropriate accent color.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">Svetlost</string>
     <string name="brightness_night_mode">Svetlost v nočnem načinu</string>
     <string name="brightness_offset">Ofset svetlosti</string>
-    <string name="brightsky_conditions_dry">dry</string>
-    <string name="brightsky_conditions_fog">fog</string>
-    <string name="brightsky_conditions_hail">hail</string>
-    <string name="brightsky_conditions_rain">rain</string>
-    <string name="brightsky_conditions_sleet">sleet</string>
-    <string name="brightsky_conditions_snow">snow</string>
-    <string name="brightsky_conditions_thunderstorm">thunderstorm</string>
     <string name="bug">Report a bug</string>
     <string name="bug_summary">Please let us know if something went wrong.</string>
     <string name="buy">Kupi</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">digital clock with calendar</string>
     <string name="clock_layout_digit_analog">Analogna ura z številkami</string>
     <string name="clock_layout_digital">Digitalna ura</string>
-    <string name="clock_layout_digital2">digital clock with weather</string>
-    <string name="clock_layout_digital3">digital clock with weather (2)</string>
+    <string name="clock_layout_digital2">Digitalna ura (2)</string>
+    <string name="clock_layout_digital3">Digitalna ura (3)</string>
     <string name="clock_layout_digital_flip">digital flip clock</string>
     <string name="clock_layout_elegant_analog">Elegantna analogna ura</string>
     <string name="clock_layout_mirror_text">Mirror text</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">Mavrica</string>
     <string name="decoration_style_rust">Rust</string>
-    <string name="decoration_weather_icon_size">Weather icon size</string>
     <string name="delete">Izbriši</string>
     <string name="dialog_message_already_owned">This item was already bought.</string>
     <string name="dialog_message_pending_purchase">Your purchase was not yet confirmed by Google Play.</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">Send app info via email</string>
     <string name="export_preferences_file">Export settings to file</string>
     <string name="flashlight">Flashlight</string>
-    <string name="forecast">5-dnevna vremenska napoved</string>
     <string name="frequently_asked_questions">frequently asked questions</string>
     <string name="gift_for_donors">Gift for your donation</string>
     <string name="hand_shape_arc">Arc</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">Settings imported successfully.</string>
     <string name="inner_circle_radius">Inner circle radius</string>
     <string name="length">Dolžina</string>
-    <string name="location_time">Lokalni čas</string>
     <string name="mailing_list">Public mailing list</string>
     <string name="manage_permissions">Upravljaj dovoljenja</string>
     <string name="maxBrightness">Maksimalna osvetlitev zaslona</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">rimske</string>
     <string name="numbers">Številke</string>
     <string name="only_animate_when_charging">Animiraj samo med polnjenjem</string>
-    <string name="open_weather_map_api_key">OpenWeatherMap API Key</string>
-    <string name="open_weather_map_api_key_summary">Enter your API key for OpenWeatherMap. Get one at openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Izberite vsaj eno kretnjo.</string>
     <string name="options_stop_alarms_long_press">long press</string>
     <string name="options_stop_alarms_slider">drsnik</string>
@@ -287,33 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Učinek delcev</string>
     <string name="permission_request">Permission request</string>
-    <string name="permission_request_location_mode">The currently enabled location mode does not allow scanning the current location.</string>
     <string name="permission_request_overlays">The permission for showing over all apps is not granted. Please grant this permission now!</string>
     <string name="permission_request_post_notifications">Please grant the permission to post notifications.</string>
     <string name="permission_request_storage">The permission for storage access was not granted.</string>
     <string name="persistent_battery_value_while_charging">Trenutni status baterije</string>
     <string name="persistent_battery_value_while_charging_summary">Prikaži status baterije med polnjenjem</string>
-    <string name="pollen_alder">Alder</string>
-    <string name="pollen_ambrosia">Ambrosia</string>
-    <string name="pollen_ash">Ash</string>
-    <string name="pollen_birch">Birch</string>
-    <string name="pollen_grass">Grass</string>
-    <string name="pollen_hazelnut">Hazelnut</string>
-    <string name="pollen_mugwort">Mugwort</string>
-    <string name="pollen_rye">Rye</string>
     <string name="play_notification_sounds">Dovoli predvajanje zvokov obvestil</string>
     <string name="power_source">power source</string>
     <string name="preferences">Preferences</string>
     <string name="prev">prejšnji</string>
     <string name="preview">Predogled</string>
-    <string name="product_description_weather">An upgrade includes\n
-        \n- a weather status line shown below the clock
-        \n- a weather forecast
-        \n- more clock faces
-        </string>
     <string name="product_name_donation">Donacija</string>
     <string name="product_name_pro">Polna verzija</string>
-    <string name="product_name_subscription">one-year subscription</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">connecting</string>
     <string name="radio_muting">muting ads</string>
@@ -400,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Access granted</string>
     <string name="showNotificationsAccessNotGranted">Access not granted!</string>
     <string name="showNotificationsAlertText">Notification access must be granted to show notifications.</string>
-    <string name="showPollen">Pollen risk index</string>
-    <string name="showPollenIndex">Stress level</string>
-    <string name="showPollenIndex0">none</string>
-    <string name="showPollenIndex1">none to low</string>
-    <string name="showPollenIndex2">low</string>
-    <string name="showPollenIndex3">low to moderate</string>
-    <string name="showPollenIndex4">moderate</string>
-    <string name="showPollenIndex5">moderate to high</string>
-    <string name="showPollenIndex6">high</string>
-    <string name="showPollenNoData">No data for this area. Pollen risk index only available for German locations.</string>
-    <string name="showPollenSummary">only available for German locations</string>
     <string name="show_alarm">Show alarms</string>
-    <string name="show_apparent_temperature">include apparent temperature</string>
     <string name="show_calendar_events">Poudari dogodke</string>
     <string name="show_date">Prikazi datum</string>
     <string name="show_divider">Show divider</string>
     <string name="show_second_hand">show second hand</string>
     <string name="show_seconds">Show seconds</string>
-    <string name="show_temperature">Prikazi temperaturo</string>
-    <string name="show_weather">Prikazi lokalno vreme</string>
-    <string name="show_wind_speed">Prikazi hitrost vetra</string>
     <string name="sleep_time_dialog_title">Čas Dremeža</string>
     <string name="slideshow_center_animated">animated</string>
     <string name="slideshow_center_crop">crop borders</string>
@@ -441,7 +397,6 @@ OR
     <string name="speakTime">It is</string>
     <string name="speakTimeSummary">Speaks the current time on long pressing the screen.</string>
     <string name="speakTimeTitle">Speak the current time</string>
-    <string name="speedUnit">Enota za hitrost vetra</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">with screen up</string>
     <string name="standbyEnabledWhileDisconnectedSummary">Ta funkcija hitro izprazni baterijo!</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">within the time range</string>
@@ -456,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Auto-renews. Cancel anytime.</string>
     <string name="suggestions">Suggestions</string>
     <string name="suggestions_summary">Let us know if you have any suggestions upcoming versions.</string>
-    <string name="temperatureUnit">Enota za temperaturo</string>
     <string name="text_size">Text size</string>
     <string-array name="themeEntries">
         <item>Standard</item>
@@ -506,27 +460,11 @@ OR
     <string name="unit_year">Year</string>
     <string name="unit_years">Years</string>
     <string name="unlockHint">Long press to unlock</string>
-    <string name="upgrade_now">Upgrade now!</string>
     <string name="useAlarmSwipeGesture">Set alarm via swipe gesture</string>
     <string name="useAlarmSwipeGestureSummary">Allows to set a new alarm with a swipe from the lower left corner.</string>
     <string name="useDeviceLock">Zakleni napravo</string>
     <string name="useDeviceLockDescription">Dodatek za zaklep zaslona potrebuje administratorjeve pravice. Za odstranitev aplikacije prosim onemogočite ta didatek.</string>
     <string name="useDeviceLockExplanation">Zakleni zaslon pri aktivni aplikaciji. Za odstranitev aplikacije prosim prekliči te dovoljenja. </string>
-    <string name="weather">Vreme</string>
-    <string name="weatherProvider">Weather Provider</string>
-    <string name="weather_calculation_time">Vremenski preracun casa</string>
-    <string name="weather_city_id_title">Koda Mesta</string>
-    <string name="weather_current_location">Current location</string>
-    <string name="weather_icon">Weather Icon</string>
-    <string name="weather_icon_animated">Animated (Android 6+)</string>
-    <string name="weather_icon_colored">Colored</string>
-    <string name="weather_icon_default">Default</string>
-    <string name="weather_info_title">Informacije</string>
-    <string name="weather_sun_rise">Sunrise</string>
-    <string name="weather_sun_set">Sunset</string>
-    <string name="wind_direction_flow">Smer pretoka vetra</string>
-    <string name="wind_direction_icon">Ikona smeri vetra</string>
-    <string name="wind_direction_origin">Smer izvora vetra</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

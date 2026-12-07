@@ -18,8 +18,6 @@
 
 package de.jbio.radiowecker;
 
-import android.Manifest;
-import android.annotation.SuppressLint;
 import android.app.ActivityManager;
 import android.content.BroadcastReceiver;
 import android.content.Context;
@@ -30,9 +28,6 @@ import android.content.res.Configuration;
 import android.graphics.Color;
 import android.graphics.drawable.ColorDrawable;
 import android.hardware.Sensor;
-import android.location.Location;
-import android.location.LocationListener;
-import android.location.LocationManager;
 import android.media.AudioManager;
 import android.os.Build;
 import android.os.Bundle;
@@ -71,7 +66,6 @@ import de.jbio.radiowecker.events.OnRadioStreamStopped;
 import de.jbio.radiowecker.models.BatteryValue;
 import de.jbio.radiowecker.models.SimpleTime;
 import de.jbio.radiowecker.models.TimeRange;
-import de.jbio.radiowecker.receivers.LocationUpdateReceiver;
 import de.jbio.radiowecker.receivers.PowerConnectionReceiver;
 import de.jbio.radiowecker.receivers.ScheduledAutoStartReceiver;
 import de.jbio.radiowecker.repositories.BatteryStats;
@@ -79,8 +73,6 @@ import de.jbio.radiowecker.repositories.FlashlightProvider;
 import de.jbio.radiowecker.services.AlarmHandlerService;
 import de.jbio.radiowecker.services.AlarmService;
 import de.jbio.radiowecker.services.CheckChargingStateJob;
-import de.jbio.radiowecker.services.DownloadWeatherModel;
-import de.jbio.radiowecker.services.DownloadWeatherService;
 import de.jbio.radiowecker.services.RadioStreamService;
 import de.jbio.radiowecker.services.ScreenWatcherService;
 import de.jbio.radiowecker.services.SqliteIntentService;
@@ -91,8 +83,6 @@ import de.jbio.radiowecker.ui.SleepTimerDialogFragment;
 import de.jbio.radiowecker.ui.StopBackgroundServiceDialogFragment;
 import de.jbio.radiowecker.util.DevicePolicyWrapper;
 import de.jbio.radiowecker.viewmodels.BatteryReferenceViewModel;
-import de.jbio.radiowecker.openweathermapapi.models.City;
-import de.jbio.radiowecker.openweathermapapi.models.WeatherEntry;
 import de.jbio.radiowecker.radiostreamapi.models.FavoriteRadioStations;
 import com.google.android.flexbox.FlexboxLayout;
 import com.google.android.gms.cast.framework.CastContext;
@@ -107,11 +97,9 @@ import java.util.List;
 import java.util.Locale;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
-import java.util.concurrent.atomic.AtomicReference;
 
 public class NightDreamActivity extends BillingHelperActivity
         implements View.OnTouchListener,
-        LocationUpdateReceiver.AsyncResponse,
         AvmAhaRequestTask.AsyncResponse,
         SleepTimerDialogFragment.SleepTimerDialogListener {
     private static final int PENDING_INTENT_STOP_APP = 1;
@@ -171,7 +159,6 @@ public class NightDreamActivity extends BillingHelperActivity
     private boolean screenWasOn = false;
     private float last_ambient = 4.0f;
     private NotificationReceiver nReceiver = null;
-    private LocationUpdateReceiver locationReceiver = null;
     private PowerSupplyReceiver powerSupplyReceiver = null;
     private long resumeTime = -1L;
     private TextToSpeech textToSpeech;
@@ -217,40 +204,6 @@ public class NightDreamActivity extends BillingHelperActivity
             return true;
         }
     };
-    private final LocationListener locationListener = new LocationListener() {
-
-        @Override
-        public void onLocationChanged(@NonNull final Location location) {
-            if ((mySettings.getLocation().getLongitude() != location.getLongitude()) ||
-                    (mySettings.getLocation().getLatitude() != location.getLatitude())) {
-                City city = new City();
-                city.lat = location.getLatitude();
-                city.lon = location.getLongitude();
-                city.name = "current";
-                Log.i(TAG, "current location: " + city);
-                if (mySettings != null) {
-                    mySettings.setLocation(location);
-                }
-                onLocationUpdated();
-            }
-        }
-
-        @Override
-        @SuppressWarnings("deprecation")
-        public void onStatusChanged(String s, int i, Bundle bundle) {
-
-        }
-
-        @Override
-        public void onProviderEnabled(@NonNull String s) {
-
-        }
-
-        @Override
-        public void onProviderDisabled(@NonNull String s) {
-
-        }
-    };
     private final Runnable checkKeepScreenOn = () -> setKeepScreenOn(shallKeepScreenOn(mode));
     private boolean isChargingWireless = false;
     private DevicePolicyWrapper devicePolicyWrapper;
@@ -260,7 +213,6 @@ public class NightDreamActivity extends BillingHelperActivity
             devicePolicyWrapper.lockDeviceIfNeeded(mySettings);
         }
     };
-    private LocationManager locationManager = null;
     private FlashlightProvider flash = null;
     private final Runnable setScreenOff = new Runnable() {
         @Override
@@ -461,7 +413,6 @@ public class NightDreamActivity extends BillingHelperActivity
         this.isChargingWireless = batteryValue.isChargingWireless;
 
         Utility.createNotificationChannels(this);
-        locationManager = (LocationManager) getSystemService(LOCATION_SERVICE);
         Log.i(TAG, "onStart took: " + (System.currentTimeMillis() - startTime) + " ms");
     }
 
@@ -480,7 +431,6 @@ public class NightDreamActivity extends BillingHelperActivity
         return super.onKeyDown(keyCode, event);
     }
 
-    @SuppressLint("MissingPermission")
     @Override
     public void onWindowFocusChanged(boolean hasFocus) {
         Log.d(TAG, "onWindowFocusChanged()");
@@ -516,33 +466,6 @@ public class NightDreamActivity extends BillingHelperActivity
 
             showToastIfNotCharging();
 
-            if (mySettings.getWeatherAutoLocationEnabled() && hasPermission(Manifest.permission.ACCESS_COARSE_LOCATION)) {
-                ExecutorService executor = Executors.newSingleThreadExecutor();
-                Handler handler = new Handler(Looper.getMainLooper());
-                executor.execute(() -> {
-                    getLastKnownLocation();
-                    handler.post(() -> {
-                        if (hasPermission(Manifest.permission.ACCESS_COARSE_LOCATION)) {
-                            locationManager.requestLocationUpdates(
-                                    LocationManager.NETWORK_PROVIDER, 15 * 60000, 10000, locationListener
-                            );
-                        }
-                    });
-                });
-            }
-
-            if (mySettings.shallShowWeather()) {
-                AtomicReference<WeatherEntry> oldWeatherEntry = new AtomicReference<>();
-                DownloadWeatherModel.observe(this, weatherEntry -> {
-                    Log.d(TAG, "onChanged weatherEntry: " + weatherEntry);
-                    if (weatherEntry != null && (oldWeatherEntry.get() == null || !weatherEntry.toString().equals(oldWeatherEntry.get().toString()))) {
-                        Log.d(TAG, "onChanged inside weatherEntryNew: " + weatherEntry);
-                        Log.d(TAG, "onChanged inside weatherEntryOld: " + oldWeatherEntry.get());
-                        oldWeatherEntry.set(weatherEntry);
-                        nightDreamUI.weatherDataUpdated(context);
-                    }
-                });
-            }
             SqliteIntentService.scheduleAlarm(this);
         }
     }
@@ -567,7 +490,6 @@ public class NightDreamActivity extends BillingHelperActivity
         scheduleShutdown();
         nReceiver = registerNotificationReceiver();
         powerSupplyReceiver = registerShutdownReceiver();
-        locationReceiver = LocationUpdateReceiver.register(this, this);
         nReceiver.setColor((mode == MODE_NIGHT) ? mySettings.secondaryColorNight : mySettings.secondaryColor);
 
         if (AlarmHandlerService.alarmIsRunning()) {
@@ -655,7 +577,6 @@ public class NightDreamActivity extends BillingHelperActivity
         if (nReceiver != null) {
             nReceiver.unregister();
         }
-        LocationUpdateReceiver.unregister(this, locationReceiver);
 
         if (mySettings.shallActivateDoNotDisturb()) {
             AudioManage.activateDnDMode(false, mySettings.activateDoNotDisturbAllowPriority);
@@ -668,9 +589,6 @@ public class NightDreamActivity extends BillingHelperActivity
             nightDreamUI.restoreRingerMode();
         }
 
-        if (locationManager != null) {
-            locationManager.removeUpdates(locationListener);
-        }
         CheckChargingStateJob.schedule(this);
         isRunning = false;
     }
@@ -822,14 +740,6 @@ public class NightDreamActivity extends BillingHelperActivity
         sidePanelLeft.setTimerIconActive(isTimerActive);
     }
 
-    public void onLocationFailure() {
-    }
-
-    public void onLocationUpdated() {
-        Log.d("DownloadWeatherService", "onLocationUpdated()");
-        DownloadWeatherService.start(this, mySettings);
-    }
-
     private void setupAlarmClockIcon() {
         alarmClockIcon.setVisibility(View.VISIBLE);
         Utility.setIconSize(this, alarmClockIcon);
@@ -845,10 +755,6 @@ public class NightDreamActivity extends BillingHelperActivity
                 notificationActivityIcon.setVisibility(View.GONE);
             }
         }
-    }
-
-    public void onWeatherForecastClick(View v) {
-        WeatherForecastActivity.start(this);
     }
 
     public void onNotificationActivityClick(View v) {
@@ -1089,14 +995,6 @@ public class NightDreamActivity extends BillingHelperActivity
     @Override
     public void onSleepTimeDismissed() {
         nightDreamUI.reconfigure();
-    }
-
-    private void getLastKnownLocation() {
-        Location location = Utility.getLastKnownLocation(this);
-        if (location != null) {
-            mySettings.setLocation(location);
-            // onLocationUpdated();
-        }
     }
 
     class PowerSupplyReceiver extends BroadcastReceiver {

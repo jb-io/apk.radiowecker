@@ -66,7 +66,6 @@ import de.jbio.radiowecker.MNotificationListener;
 import de.jbio.radiowecker.models.AnalogClockConfig;
 import de.jbio.radiowecker.models.FontCache;
 import de.jbio.radiowecker.util.CalendarEventLoader;
-import de.jbio.radiowecker.openweathermapapi.models.WeatherEntry;
 import com.google.android.flexbox.FlexboxLayout;
 import com.kizitonwose.calendar.core.CalendarDay;
 import com.kizitonwose.calendar.view.CalendarView;
@@ -101,7 +100,6 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
     public static final int LAYOUT_ID_DIGITAL3 = 8;
     public static final int LAYOUT_ID_DIGITAL_ANIMATED = 9;
     private static final String TAG = ClockLayout.class.getSimpleName();
-    private final WeatherLayout[] weatherLayouts = {null, null, null};
     private final Context context;
     private int layoutId = LAYOUT_ID_DIGITAL;
     private CustomDigitalClock clock = null;
@@ -112,17 +110,13 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
     private AutoAdjustTextView clock_ampm = null;
     private CustomAnalogClock analog_clock = null;
     private AutoAdjustTextView date = null;
-    private WeatherLayout weatherLayout = null;
     private FlexboxLayout notificationLayout = null;
     private ConstraintLayout mediaStyleLayout = null;
-    private ConstraintLayout pollenLayout = null;
     private View divider = null;
     private boolean showDivider = true;
-    private boolean showWeather = false;
     private boolean showCalendarEvents = false;
     private boolean mirrorText = false;
     private boolean showNotifications = true;
-    private int weatherIconSizeFactor = 3;
     private int oldPrimaryColor = 0;
     private int primaryColor = 0; // Add primaryColor field
     private int dateInvisibilityMethod = GONE;
@@ -195,16 +189,11 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
         clock = findViewById(R.id.clock);
         clock_ampm = findViewById(R.id.clock_ampm);
         date = findViewById(R.id.date);
-        weatherLayout = findViewById(R.id.weatherLayout);
-        weatherLayouts[0] = weatherLayout;
-        weatherLayouts[1] = findViewById(R.id.weatherLayout2);
-        weatherLayouts[2] = findViewById(R.id.weatherLayout3);
 
         divider = findViewById(R.id.divider);
         analog_clock = findViewById(R.id.analog_clock);
         notificationLayout = findViewById(R.id.notificationbar);
         mediaStyleLayout = findViewById(R.id.notification_mediacontrol_bar);
-        pollenLayout = findViewById(R.id.pollen_container);
 
         if (calendarView != null) {
             calendarView.setDayBinder(new MonthDayBinder<DayViewContainer>() {
@@ -286,10 +275,6 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
         }
     }
 
-    public void setWeatherIconSizeFactor(int weatherIconSizeFactor) {
-        this.weatherIconSizeFactor = weatherIconSizeFactor;
-    }
-
     public void setTypeface(Typeface typeface) {
         if (clock != null) {
             clock.setTypeface(typeface);
@@ -306,11 +291,6 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
         ) {
             if (date != null) {
                 date.setTypeface(typeface);
-            }
-            for (WeatherLayout layout : weatherLayouts) {
-                if (layout != null) {
-                    layout.setTypeface(typeface);
-                }
             }
         }
     }
@@ -575,24 +555,12 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
         paint.setShader(shader);
     }
 
-    private int secondaryColor = 0;
     public void setSecondaryColor(int color) {
-        this.secondaryColor = color;
         if (date != null) {
             date.setTextColor(color);
         }
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null) {
-                layout.setColor(color);
-            }
-        }
         if (divider != null) {
             divider.setBackgroundColor(color);
-        } else {
-            View v = findViewWithTag("divider");
-            if (v != null) {
-                v.setBackgroundColor(color);
-            }
         }
 
         if (analog_clock != null) {
@@ -618,38 +586,6 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
         Utility.colorizeView(notificationLayout, color);
     }
 
-    public void setTemperature(boolean on, boolean withApparentTemperature, int unit) {
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null) {
-                layout.setTemperature(on, withApparentTemperature, unit);
-            }
-        }
-    }
-
-    public void setWindSpeed(boolean on, int unit, int windDirectionIconMode) {
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null) {
-                layout.setWindSpeed(on, unit, windDirectionIconMode);
-            }
-        }
-    }
-
-    public void setWeatherLocation(boolean on) {
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null) {
-                layout.setLocation(on);
-            }
-        }
-    }
-
-    public void setWeatherIconMode(int weatherIconMode) {
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null) {
-                layout.setWeatherIconMode(weatherIconMode);
-            }
-        }
-    }
-
     public void setShowDivider(boolean on) {
         this.showDivider = on;
     }
@@ -669,23 +605,6 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
         this.showCalendarEvents = on;
     }
 
-    public void showWeather(boolean on) {
-        this.showWeather = on;
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null) {
-                layout.setVisibility((on) ? View.VISIBLE : View.GONE);
-            }
-        }
-        toggleDivider();
-    }
-
-
-    public void showPollenExposure(boolean on) {
-        Log.d(TAG, "showPollenExposure(" + on + ");");
-        if (pollenLayout != null) {
-            pollenLayout.setVisibility((on) ? View.VISIBLE : GONE);
-        }
-    }
     public void showMediaStyleLayout(boolean on) {
         Log.d(TAG, "showMediaStyleLayout(" + on + ");");
         if (mediaStyleLayout != null) {
@@ -705,7 +624,6 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
     public void setupBackground(Drawable backgroundDrawable) {
         boolean shallHide = (
                 date != null && date.getVisibility() != VISIBLE
-                        && weatherLayout.getVisibility() != VISIBLE
         );
         if (divider != null) {
             divider.setVisibility(!showDivider || shallHide ? INVISIBLE : VISIBLE);
@@ -833,92 +751,28 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
             date.setMaxWidth((int) (widthFactor * parentWidth));
             date.setMaxFontSizesInSp(minFontSize, maxFontSize);
         }
-
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null) {
-                layout.setMaxWidth((int) (widthFactor * parentWidth));
-                layout.setMaxFontSizesInSp(minFontSize, maxFontSize);
-                layout.update();
-            }
-        }
     }
 
     void updateDigitalClock2(int parentWidth) {
         final float minFontSize = 12.f; // in sp
         float widthFactorClock = 0.25f;
         float maxFontSizeClock = 100.f;
-        float widthFactor = 0.15f;
         float maxFontSize = 20.f;
 
         if (clock != null) {
             clock.setMaxWidth((int) (widthFactorClock * parentWidth));
             clock.setMaxFontSizesInSp(minFontSize, maxFontSizeClock);
         }
-        int dateTextSize = -1;
         if (date != null) {
             date.setMaxWidth((int) (widthFactorClock * parentWidth));
             date.setMaxFontSizesInSp(minFontSize, maxFontSize);
-            dateTextSize = (int) date.getTextSize();
-        }
-
-        int iconHeight = -1;
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout == null) continue;
-            layout.setMaxWidth((int) (widthFactor * parentWidth));
-            layout.setIconSizeFactor(weatherIconSizeFactor);
-            if (dateTextSize > 0) {
-                layout.setTypeface(date.getTypeface());
-                layout.setTextSizePx(dateTextSize);
-            } else {
-                int sizePx = Utility.spToPx(context, maxFontSize);
-                layout.setTextSizePx(sizePx);
-            }
-            if (iconHeight < 0) {
-                iconHeight = layout.getIconHeight();
-            } else {
-                layout.setIconHeight(iconHeight);
-            }
-            layout.update();
         }
     }
 
     void updateDigitalClock3(final boolean displayInWidget, int parentWidth) {
         float maxWidth = displayInWidget ? 0.4f * parentWidth : 0.25f * parentWidth;
 
-        float sizeFactor = displayInWidget ? 1.f : 0.6f;
-        setSize(
-                showWeather ? (int) (sizeFactor * parentWidth) : LayoutParams.WRAP_CONTENT,
-                LayoutParams.WRAP_CONTENT
-        );
-
-        {
-            View v = findViewById(R.id.weather_container);
-            v.getLayoutParams().width = showWeather ? (int) maxWidth : 0;
-            v.requestLayout();
-            View divider = findViewWithTag("divider");
-            divider.setVisibility(showWeather ? View.VISIBLE : View.GONE);
-        }
-
-        LinearLayout timeLayout = findViewById(R.id.time_layout);
-        if (timeLayout != null) {
-            ConstraintLayout.LayoutParams params = (ConstraintLayout.LayoutParams) timeLayout.getLayoutParams();
-            if (!showWeather) {
-                // Center time_layout in parent
-                params.width = LayoutParams.MATCH_PARENT;
-                params.leftToLeft = ConstraintLayout.LayoutParams.PARENT_ID;
-                params.rightToRight = ConstraintLayout.LayoutParams.PARENT_ID;
-                params.rightToLeft = ConstraintLayout.LayoutParams.UNSET; // Remove constraint to divider2
-                params.horizontalChainStyle = 0; // CHAIN_NONE
-            } else {
-                // Restore original constraints
-                params.width = 0; // Match constraint (0dp)
-                params.leftToLeft = ConstraintLayout.LayoutParams.PARENT_ID;
-                params.rightToLeft = R.id.divider2;
-                params.rightToRight = ConstraintLayout.LayoutParams.UNSET;
-                params.horizontalChainStyle = ConstraintLayout.LayoutParams.CHAIN_SPREAD; // Restore spread chain style
-            }
-            timeLayout.setLayoutParams(params);
-        }
+        setSize(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT);
 
         if (clock != null) {
             clock.setMaxWidth((int) maxWidth);
@@ -929,27 +783,6 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
             date.setMaxWidth((int) maxWidth);
             date.setMaxFontSizesInSp(6.f, 20.f);
             date.invalidate();
-        }
-
-        float clockTextSize = (float) Utility.pixelsToDp(
-                context,
-                clock != null ? clock.getTextSize() : 24.f
-        );
-        if (weatherLayout != null) {
-            weatherLayout.setMaxWidth((int) (maxWidth));
-            weatherLayout.setMaxHeight((Utility.getHeightOfView(clock)));
-            weatherLayout.setMaxFontSizesInSp(10.f, clockTextSize/2);
-            weatherLayout.update();
-        }
-
-
-        if (weatherLayout != null) {
-            AutoAdjustTextView v = findViewById(R.id.weatherLocationText);
-            v.setTextColor(this.secondaryColor);
-            v.setVisibility(showWeather ? View.VISIBLE : View.GONE);
-            v.setMaxWidth((int) maxWidth);
-            v.setMaxFontSizesInSp(10.f, 16.f);
-            v.setText(weatherLayout.getLocationText());
         }
 
         requestLayout();
@@ -978,20 +811,6 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
             date.setMaxFontSizesInSp(6.f, 20.f);
             date.invalidate(); // must invalidate to get correct getHeightOfView below
         }
-        float fontSize = -1;
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null && layout.getVisibility() == VISIBLE) {
-                if (fontSize == -1) {
-                    layout.setMaxWidth((int) (0.9 * parentWidth));
-                    layout.setMaxFontSizesInSp(6.f, 20.f);
-                } else {
-                    layout.setTextSizePx((int) fontSize);
-                }
-                layout.update();
-                layout.invalidate();
-                fontSize = layout.getTextSize();
-            }
-        }
         int measuredHeight = Utility.getHeightOfView(this);
         Log.i(TAG, "### measuredHeight=" + measuredHeight + ", parentHeight=" + parentHeight);
 
@@ -1004,32 +823,11 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
             if (date != null) {
                 date.setMaxHeight(parentHeight / 6);
             }
-
-            for (WeatherLayout layout : weatherLayouts) {
-                if (layout != null && layout.getVisibility() == VISIBLE) {
-                    layout.setMaxWidth((int) (0.7 * parentWidth));
-                    layout.update();
-                }
-            }
         }
     }
 
     void updateDigitalFlipClock(int parentWidth) {
         setSize(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT);
-        float fontSize = -1;
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null && layout.getVisibility() == VISIBLE) {
-                if (fontSize == -1) {
-                    layout.setMaxWidth((int) (0.9 * parentWidth));
-                    layout.setMaxFontSizesInSp(6.f, 16.f);
-                } else {
-                    layout.setTextSizePx((int) fontSize);
-                }
-                layout.update();
-                layout.invalidate();
-                fontSize = layout.getTextSize();
-            }
-        }
     }
 
     void updateDigitalClockCalendar(boolean displayInWidget, int parentWidth, int parentHeight, float minFontSize) {
@@ -1044,25 +842,9 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
             updateDigitalClockInWidget(parentWidth, parentHeight);
         } else {
 
-            float sizeFactor = 0.8f;
             if (clock != null) {
                 clock.setMaxWidth((int) (0.7f * minWidth));
                 clock.setMaxFontSizesInSp(minFontSize, 50);
-            }
-
-            float fontSize = -1;
-            for (WeatherLayout layout : weatherLayouts) {
-                if (layout != null && layout.getVisibility() == VISIBLE) {
-                    if (fontSize == -1) {
-                        layout.setMaxWidth((int) (sizeFactor * parentWidth));
-                        layout.setMaxFontSizesInSp(6.f, 20.f);
-                    } else {
-                        layout.setTextSizePx((int) fontSize);
-                    }
-                    layout.update();
-                    layout.invalidate(); // must invalidate to get correct getHeightOfView below
-                    fontSize = layout.getTextSize();
-                }
             }
 
             if (calendarView != null) {
@@ -1123,8 +905,6 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
         Log.d(TAG, "1 additionalHeight = " + additionalHeight);
         additionalHeight += (mediaStyleLayout.getVisibility() == VISIBLE && mediaStyleLayout.getChildCount() > 0) ? Utility.dpToPx(context, 48) : 0;
         Log.d(TAG, "2 additionalHeight = " + additionalHeight);
-        additionalHeight += pollenLayout.getVisibility() == VISIBLE ? (int) getHeightOf(pollenLayout) : 0;
-        Log.d(TAG, "3 additionalHeight = " + additionalHeight);
         Log.d(TAG, "mediaStyleLayout = " + getHeightOf(mediaStyleLayout));
         int width = widgetSize;
         setSize(width, widgetSize + additionalHeight);
@@ -1133,14 +913,6 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
             date.setMaxWidth(widgetSize / 2);
             date.setMaxFontSizesInSp(minFontSize, maxFontSize);
             date.setTranslationY(0.2f * widgetSize);
-        }
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null) {
-                layout.setMaxWidth(widgetSize / 2);
-                layout.setMaxFontSizesInSp(minFontSize, maxFontSize);
-                layout.update();
-                layout.setTranslationY(-0.2f * widgetSize);
-            }
         }
     }
 
@@ -1183,26 +955,9 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
 
         int additionalHeight = (int) getHeightOf(date);
         Log.i(TAG, "additionalHeight=" + additionalHeight);
-        float fontSize = -1;
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null && layout.getVisibility() == VISIBLE) {
-                if (fontSize == -1) {
-                    layout.setMaxWidth(widgetSize / 3 * 2);
-                    layout.setMaxFontSizesInSp(minFontSize, maxFontSize);
-                } else {
-                    layout.setTextSizePx((int) fontSize);
-                }
-                layout.update();
-                layout.invalidate();
-                fontSize = layout.getTextSize();
-
-                additionalHeight += getHeightOf(layout);
-            }
-        }
 
         additionalHeight += notificationLayout.getVisibility() == VISIBLE ? (int) getHeightOf(notificationLayout) : 0;
         additionalHeight += (mediaStyleLayout.getVisibility() == VISIBLE && mediaStyleLayout.getChildCount() > 0) ? Utility.dpToPx(context, 48) : 0;
-        additionalHeight += pollenLayout.getVisibility() == VISIBLE ? (int) getHeightOf(pollenLayout) : 0;
         setSize(LayoutParams.WRAP_CONTENT, widgetSize + additionalHeight);
 
         int measuredHeight = Utility.getHeightOfView(this);
@@ -1273,27 +1028,6 @@ public class ClockLayout extends LinearLayout { // Implement OnDateSelectedListe
             layout.setCustomFormat(formatString);
         }
 
-    }
-
-    public void clearWeather() {
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null) {
-                layout.clear();
-            }
-        }
-    }
-
-    public void update(WeatherEntry entry, boolean displayInWidget) {
-        Log.i(TAG, "update(WeatherEntry) " + entry.cityName);
-        if (weatherLayout != null) {
-            weatherLayout.setWidget(displayInWidget);
-        }
-        for (WeatherLayout layout : weatherLayouts) {
-            if (layout != null) {
-                layout.setWidget(displayInWidget);
-                layout.update(entry);
-            }
-        }
     }
 
     public void getScaledSize(int[] size) {

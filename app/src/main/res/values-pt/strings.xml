@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">Sobre</string>
-    <string name="action_change">Mudar</string>
     <string name="action_skip">Avançar</string>
     <string name="action_snooze">Suspender</string>
     <string name="action_stop">Parar</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">Para o serviço em segundo plano irá desativar o arranque automático e o modo de espera, bem como a percentagem da bateria. Widgets não vão ser atualizados novamente. Continuar?</string>
     <string name="backgroundServiceDialogTitle">Parar serviço em segundo plano</string>
     <string name="backgroundServiceNotificationText">Serviço em segundo plano está em execução.</string>
-    <string name="backgroundServiceNotificationTextLocation">A atualização da localização está em andamento.</string>
     <string name="backgroundServiceNotificationTextNightMode">O serviço de modo noturno está em execução.</string>
     <string name="background_auto_accent_color">seleção automática da cor</string>
     <string name="background_auto_accent_summary">selecionar automaticamente uma cor de destaque apropriada.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">Brilho</string>
     <string name="brightness_night_mode">brilho no modo noite</string>
     <string name="brightness_offset">Compensação do brilho</string>
-    <string name="brightsky_conditions_dry">dry</string>
-    <string name="brightsky_conditions_fog">fog</string>
-    <string name="brightsky_conditions_hail">hail</string>
-    <string name="brightsky_conditions_rain">rain</string>
-    <string name="brightsky_conditions_sleet">sleet</string>
-    <string name="brightsky_conditions_snow">snow</string>
-    <string name="brightsky_conditions_thunderstorm">thunderstorm</string>
     <string name="bug">Informar o erro</string>
     <string name="bug_summary">Informe-nos se algo der errado</string>
     <string name="buy">comprar</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">Relógio digital com calendário</string>
     <string name="clock_layout_digit_analog">Relógio analógico com digitos</string>
     <string name="clock_layout_digital">Digital</string>
-    <string name="clock_layout_digital2">Relógio digital com ícones de meteorologia grandes</string>
-    <string name="clock_layout_digital3">relógio digital com o tempo</string>
+    <string name="clock_layout_digital2">Digital (2)</string>
+    <string name="clock_layout_digital3">Digital (3)</string>
     <string name="clock_layout_digital_flip">Relógio digital giro</string>
     <string name="clock_layout_elegant_analog">Relógio analógico elegante</string>
     <string name="clock_layout_mirror_text">Texto espelhado</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">Arco-íris</string>
     <string name="decoration_style_rust">Ferrugem</string>
-    <string name="decoration_weather_icon_size">Tamanho do icone de tempo</string>
     <string name="delete">apagar</string>
     <string name="dialog_message_already_owned">Este item já foi comprado.</string>
     <string name="dialog_message_pending_purchase">A sua compra ainda não foi confirmada pela play store.</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">Enviar informação da app por e-mail</string>
     <string name="export_preferences_file">Exportar definições para ficheiro</string>
     <string name="flashlight">Lanterna</string>
-    <string name="forecast">Previsão do tempo para 5 dias</string>
     <string name="frequently_asked_questions">perguntas frequentes</string>
     <string name="gift_for_donors">Presente pela sua doação</string>
     <string name="hand_shape_arc">arco</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">Definições importadas com sucesso.</string>
     <string name="inner_circle_radius">Raio do círculo interno</string>
     <string name="length">Comprimento</string>
-    <string name="location_time">localização do tempo</string>
     <string name="mailing_list">Lista de correio pública</string>
     <string name="manage_permissions">Rever primissões</string>
     <string name="maxBrightness">Brilho máximo do ecrã</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">Romano</string>
     <string name="numbers">Números</string>
     <string name="only_animate_when_charging">Animar apenas ao carregar</string>
-    <string name="open_weather_map_api_key">OpenWeatherMap API Key</string>
-    <string name="open_weather_map_api_key_summary">Enter your API key for OpenWeatherMap. Get one at openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Selecione pelo menos um gesto.</string>
     <string name="options_stop_alarms_long_press">Pressione e segure</string>
     <string name="options_stop_alarms_slider">seletor</string>
@@ -287,32 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Efeito de partículas</string>
     <string name="permission_request">Permission request</string>
-    <string name="permission_request_location_mode">O modo de localização atualmente ligado, não premite detetar a sua localização.</string>
     <string name="permission_request_overlays">A permissão para mostrar sobreposições (início automático) não é garantida. Pro favor conceda esta premissão!</string>
     <string name="permission_request_post_notifications">Please grant the permission to post notifications.</string>
     <string name="permission_request_storage">The permission for storage access was not granted.</string>
     <string name="persistent_battery_value_while_charging">Estado da berteria persistente</string>
     <string name="persistent_battery_value_while_charging_summary">Mostre o estado da bateria permanentemente enquanto recarrega</string>
-    <string name="pollen_alder">Alder</string>
-    <string name="pollen_ambrosia">Ambrosia</string>
-    <string name="pollen_ash">Ash</string>
-    <string name="pollen_birch">Birch</string>
-    <string name="pollen_grass">Grass</string>
-    <string name="pollen_hazelnut">Hazelnut</string>
-    <string name="pollen_mugwort">Mugwort</string>
-    <string name="pollen_rye">Rye</string>
     <string name="play_notification_sounds">Permitir reproduzir sons de notificação</string>
     <string name="power_source">fonte de energia</string>
     <string name="preferences">preferências</string>
     <string name="prev">anterior</string>
     <string name="preview">Exemplo</string>
-    <string name="product_description_weather">Uma atualização inclui:
-    \n-Uma linha do estado do tempo mostrada abaixo do relógio;
-    \n-Previsão do tempo para 5 dias;
-    \n-Mais mostradores de relógio.l</string>
     <string name="product_name_donation">Donativo</string>
     <string name="product_name_pro">Versão completa</string>
-    <string name="product_name_subscription">one-year subscription</string>
     <string name="radio">Rádio</string>
     <string name="radio_connecting">connecting</string>
     <string name="radio_muting">muting ads</string>
@@ -399,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Acesso garantido</string>
     <string name="showNotificationsAccessNotGranted">Acesso interdito</string>
     <string name="showNotificationsAlertText">O acesso a notificações tem de ser autorizado para mostrar notificações</string>
-    <string name="showPollen">Índice de risco de pólen</string>
-    <string name="showPollenIndex">Stress level</string>
-    <string name="showPollenIndex0">none</string>
-    <string name="showPollenIndex1">none to low</string>
-    <string name="showPollenIndex2">low</string>
-    <string name="showPollenIndex3">low to moderate</string>
-    <string name="showPollenIndex4">moderate</string>
-    <string name="showPollenIndex5">moderate to high</string>
-    <string name="showPollenIndex6">high</string>
-    <string name="showPollenNoData">No data for this area. Pollen risk index only available for German locations.</string>
-    <string name="showPollenSummary">Só disponível para localizações na Alemanha</string>
     <string name="show_alarm">Show alarms</string>
-    <string name="show_apparent_temperature">Incluir temperatura aparente</string>
     <string name="show_calendar_events">Destacar eventos</string>
     <string name="show_date">Mostrar a data</string>
     <string name="show_divider">Mostrar divisor</string>
     <string name="show_second_hand">Mostrar segunda mão</string>
     <string name="show_seconds">Mostrar segundos</string>
-    <string name="show_temperature">Mostrar a temperatura</string>
-    <string name="show_weather">Mostrar clima local</string>
-    <string name="show_wind_speed">Mostrar a velocidade do vento</string>
     <string name="sleep_time_dialog_title">Tempo de sono</string>
     <string name="slideshow_center_animated">animado</string>
     <string name="slideshow_center_crop">fronteiras</string>
@@ -440,7 +397,6 @@ OR
     <string name="speakTime">são</string>
     <string name="speakTimeSummary">Diz a hora atual quando pressiona prolongadamente o ecrã</string>
     <string name="speakTimeTitle">diz a hora atual</string>
-    <string name="speedUnit">Unidade de velocidade do vento</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">Com o ecrã para cima</string>
     <string name="standbyEnabledWhileDisconnectedSummary">Esta funcionalidade pode gastar muita bateria!</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">Dentro do intervalo de tempo</string>
@@ -455,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Auto-renews. Cancel anytime.</string>
     <string name="suggestions">Sugestões</string>
     <string name="suggestions_summary">Let us know if you have any suggestions upcoming versions.</string>
-    <string name="temperatureUnit">Unidade de temperatura</string>
     <string name="text_size">Text size</string>
     <string-array name="themeEntries">
         <item>Standard</item>
@@ -505,27 +460,11 @@ OR
     <string name="unit_year">Year</string>
     <string name="unit_years">Years</string>
     <string name="unlockHint">Long press to unlock</string>
-    <string name="upgrade_now">Atualizar agora!</string>
     <string name="useAlarmSwipeGesture">Definir alarmes deslizando</string>
     <string name="useAlarmSwipeGestureSummary">Premitir definir um novo alarme com um toque no canto inferior esquerdo.</string>
     <string name="useDeviceLock">Bloquear dispositivo.</string>
     <string name="useDeviceLockDescription">O recurso de bloqueio de ecrã automático precisa da premissão do administrador do dispositivo. Para desinstalar a aplicação, destive este recurso.</string>
     <string name="useDeviceLockExplanation">Bloquear o dispositivo enquanto Nigth Clock estiver ativo. Para desintalar a aplicação revoge esta premissão.</string>
-    <string name="weather">Meteorologia</string>
-    <string name="weatherProvider">Forneçedor de clima</string>
-    <string name="weather_calculation_time">tempo de cálculo da meterologia</string>
-    <string name="weather_city_id_title">Procurar localização</string>
-    <string name="weather_current_location">Localização atual</string>
-    <string name="weather_icon">Weather Icon</string>
-    <string name="weather_icon_animated">Animated (Android 6+)</string>
-    <string name="weather_icon_colored">Colored</string>
-    <string name="weather_icon_default">Default</string>
-    <string name="weather_info_title">Informação</string>
-    <string name="weather_sun_rise">Sunrise</string>
-    <string name="weather_sun_set">Sunset</string>
-    <string name="wind_direction_flow">Direção do fluxo de vento</string>
-    <string name="wind_direction_icon">Ícone de direção do vento</string>
-    <string name="wind_direction_origin">Direção de origem do vento</string>
     <string name="weekdays">dias da semana</string>
     <string name="width">largura</string>
 </resources>

@@ -19,13 +19,12 @@
         -->
         <LinearLayout
             android:id="@+id/time_layout"
-            android:layout_width="0dp"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:gravity="center"
             android:orientation="horizontal"
             app:layout_constraintBottom_toTopOf="@+id/date"
-            app:layout_constraintEnd_toStartOf="@+id/divider2"
-            app:layout_constraintHorizontal_chainStyle="spread"
+            app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintVertical_bias="0.5"
@@ -88,61 +87,6 @@
             custom:fontPath="fonts/roboto_light.ttf"
             custom:format12Hr="dd. MMMM yyyy"
             custom:format24Hr="dd. MMMM yyyy" />
-
-        <!--		divider		-->
-        <View
-            android:id="@+id/divider2"
-            android:layout_width="1dp"
-            android:layout_height="0dp"
-            android:layout_marginHorizontal="6dp"
-            android:background="#C2C2C2"
-            android:tag="divider"
-            app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintEnd_toStartOf="@+id/weather_container"
-            app:layout_constraintStart_toEndOf="@+id/time_layout"
-            app:layout_constraintTop_toTopOf="parent" />
-
-        <LinearLayout
-            android:id="@+id/weather_container"
-            android:layout_width="0dp"
-            android:layout_height="0dp"
-            android:gravity="center"
-            android:orientation="horizontal"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toEndOf="@+id/divider2"
-            app:layout_constraintTop_toTopOf="@id/time_layout"
-            app:layout_constraintBottom_toBottomOf="@id/time_layout"
-            app:layout_constraintVertical_chainStyle="packed">
-
-            <de.jbio.radiowecker.ui.WeatherLayout
-                xmlns:weather="weather"
-                android:id="@+id/weatherLayout"
-                android:layout_width="wrap_content"
-                android:layout_height="match_parent"
-                android:visibility="gone"
-                weather:content="icon|temperature|wind"
-                weather:cycle="true"
-                weather:indicateEmpty="true"
-                weather:orientation="horizontal" />
-        </LinearLayout>
-
-        <de.jbio.radiowecker.ui.AutoAdjustTextView
-            android:id="@+id/weatherLocationText"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:visibility="visible"
-            android:textSize="11sp"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="@id/divider2"
-            app:layout_constraintBaseline_toBaselineOf="@id/date"
-            tools:text="Location"
-            tools:visibility="visible" />
-    </androidx.constraintlayout.widget.ConstraintLayout>
-
-    <androidx.constraintlayout.widget.ConstraintLayout
-        android:id="@+id/pollen_container"
-        android:layout_width="match_parent"
-        android:layout_height="30dp">
     </androidx.constraintlayout.widget.ConstraintLayout>
 
     <androidx.constraintlayout.widget.ConstraintLayout

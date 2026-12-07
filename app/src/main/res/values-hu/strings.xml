@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">Névjegy</string>
-    <string name="action_change">Változás</string>
     <string name="action_skip">Kihagyás</string>
     <string name="action_snooze">Szundi</string>
     <string name="action_stop">Stop</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">A háttérszolgáltatás leállítása letiltja az automatikus indítást és a készenléti módot. Folytatja?</string>
     <string name="backgroundServiceDialogTitle">A háttérszolgáltatás leállítása</string>
     <string name="backgroundServiceNotificationText">A háttérszolgáltatás fut.</string>
-    <string name="backgroundServiceNotificationTextLocation">A hely frissítése folyamatban van.</string>
     <string name="backgroundServiceNotificationTextNightMode">Éjszakai üzemmód szolgáltatás fut.</string>
     <string name="background_auto_accent_color">Automatikus színválasztás</string>
     <string name="background_auto_accent_summary">Automatikusan válassza ki a megfelelő kiemelő színt.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">Fényerő</string>
     <string name="brightness_night_mode">Fényerő éjszakai módban</string>
     <string name="brightness_offset">Fényerő kiegyenlítése</string>
-    <string name="brightsky_conditions_dry">száraz</string>
-    <string name="brightsky_conditions_fog">köd</string>
-    <string name="brightsky_conditions_hail">jégeső</string>
-    <string name="brightsky_conditions_rain">eső</string>
-    <string name="brightsky_conditions_sleet">ónos eső</string>
-    <string name="brightsky_conditions_snow">hó</string>
-    <string name="brightsky_conditions_thunderstorm">zivatar</string>
     <string name="bug">Hiba bejelentése</string>
     <string name="bug_summary">Kérjük, értesítsen bennünket, ha valami hiba történt.</string>
     <string name="buy">Vásárlás.</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">digitális óra naptárral</string>
     <string name="clock_layout_digit_analog">Analóg óra számokkal</string>
     <string name="clock_layout_digital">Digitális óra</string>
-    <string name="clock_layout_digital2">digitális óra időjárással</string>
-    <string name="clock_layout_digital3">digitális óra időjárással (2)</string>
+    <string name="clock_layout_digital2">Digitális óra (2)</string>
+    <string name="clock_layout_digital3">Digitális óra (3)</string>
     <string name="clock_layout_digital_flip">digitális flip óra</string>
     <string name="clock_layout_elegant_analog">Elegáns analóg óra</string>
     <string name="clock_layout_mirror_text">Tükör szöveg</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">Szivárvány</string>
     <string name="decoration_style_rust">Rozsda</string>
-    <string name="decoration_weather_icon_size">Időjárás ikon mérete</string>
     <string name="delete">Törlés</string>
     <string name="dialog_message_already_owned">Ezt a terméket már megvásárolták.</string>
     <string name="dialog_message_pending_purchase">Vásárlását még nem erősítette meg a Google Play.</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">Alkalmazásinformációk küldése e-mailben</string>
     <string name="export_preferences_file">Beállítások exportálása fájlba</string>
     <string name="flashlight">Zseblámpa</string>
-    <string name="forecast">5 napos előrejelzés</string>
     <string name="frequently_asked_questions">gyakran ismételt kérdések</string>
     <string name="gift_for_donors">Ajándék adományodért</string>
     <string name="hand_shape_arc">Ív</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">A beállítások importálása sikeres volt.</string>
     <string name="inner_circle_radius">Belső kör sugara</string>
     <string name="length">Hossz</string>
-    <string name="location_time">Helyi idő</string>
     <string name="mailing_list">Nyilvános levelezőlista</string>
     <string name="manage_permissions">Engedélyek kezelése</string>
     <string name="maxBrightness">A képernyő maximális fényereje</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">római</string>
     <string name="numbers">Számok</string>
     <string name="only_animate_when_charging">Animáció csak töltés közben</string>
-    <string name="open_weather_map_api_key">OpenWeatherMap API kulcs</string>
-    <string name="open_weather_map_api_key_summary">Adja meg az OpenWeatherMap API-kulcsát. Szerezzen be egyet az openweathermap.org oldalon</string>
     <string name="options_stop_alarms_error_min_one">Kérjük, válasszon ki legalább egy gesztust.</string>
     <string name="options_stop_alarms_long_press">hosszan nyomja meg</string>
     <string name="options_stop_alarms_slider">csúszka</string>
@@ -287,33 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Részecske effektus</string>
     <string name="permission_request">Engedélykérés</string>
-    <string name="permission_request_location_mode">A jelenleg engedélyezett helymeghatározási mód nem teszi lehetővé az aktuális hely keresését.</string>
     <string name="permission_request_overlays">Az összes alkalmazás megjelenítésének engedélye nincs megadva. Kérem, adja meg most ezt az engedélyt!</string>
     <string name="permission_request_post_notifications">Kérjük, engedélyezze az értesítések közzétételét.</string>
     <string name="permission_request_storage">A tárhely-hozzáférési engedélyt nem adták meg.</string>
     <string name="persistent_battery_value_while_charging">Tartós akkumulátorállapot</string>
     <string name="persistent_battery_value_while_charging_summary">Az akkumulátor állapotának folyamatos megjelenítése töltés közben.</string>
-    <string name="pollen_alder">Égerfa</string>
-    <string name="pollen_ambrosia">Ambrózia</string>
-    <string name="pollen_ash">Hamu</string>
-    <string name="pollen_birch">Nyír</string>
-    <string name="pollen_grass">Fű</string>
-    <string name="pollen_hazelnut">Mogyoró</string>
-    <string name="pollen_mugwort">Mugwort</string>
-    <string name="pollen_rye">Rozs</string>
     <string name="play_notification_sounds">Értesítési hangok lejátszásának engedélyezése</string>
     <string name="power_source">áramforrás</string>
     <string name="preferences">Preferences</string>
     <string name="prev">előző</string>
     <string name="preview">Előnézet</string>
-    <string name="product_description_weather">A frissítés tartalmazza az
--et
-– az óra alatt látható időjárási állapotsor
-- időjárás előrejelzés
-- több óralap</string>
     <string name="product_name_donation">Adomány</string>
     <string name="product_name_pro">Teljes verzió</string>
-    <string name="product_name_subscription">egy éves előfizetés</string>
     <string name="radio">Rádió</string>
     <string name="radio_connecting">összekötő</string>
     <string name="radio_muting">hirdetések elnémítása</string>
@@ -400,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Hozzáférés megadva</string>
     <string name="showNotificationsAccessNotGranted">A hozzáférés nem biztosított!</string>
     <string name="showNotificationsAlertText">Az értesítések megjelenítéséhez értesítési hozzáférést kell biztosítani.</string>
-    <string name="showPollen">Pollen kockázati index</string>
-    <string name="showPollenIndex">Stressz szint</string>
-    <string name="showPollenIndex0">egyik sem</string>
-    <string name="showPollenIndex1">egyik sem alacsony</string>
-    <string name="showPollenIndex2">alacsony</string>
-    <string name="showPollenIndex3">alacsony vagy közepes</string>
-    <string name="showPollenIndex4">mérsékelt</string>
-    <string name="showPollenIndex5">közepestől magasig</string>
-    <string name="showPollenIndex6">magas</string>
-    <string name="showPollenNoData">Nincs adat erre a területre. A pollenkockázati index csak németországi helyeken érhető el.</string>
-    <string name="showPollenSummary">csak németországi helyeken érhető el</string>
     <string name="show_alarm">Riasztások megjelenítése</string>
-    <string name="show_apparent_temperature">tartalmazzák a látszólagos hőmérsékletet</string>
     <string name="show_calendar_events">Események kiemelése</string>
     <string name="show_date">Mutassa a dátumot</string>
     <string name="show_divider">Elválasztó megjelenítése</string>
     <string name="show_second_hand">mutatják használtan</string>
     <string name="show_seconds">Másodpercek megjelenítése</string>
-    <string name="show_temperature">Mutassa a hőmérsékletet</string>
-    <string name="show_weather">Mutassa a helyi időjárást</string>
-    <string name="show_wind_speed">Mutassa a szél sebességét</string>
     <string name="sleep_time_dialog_title">Ébresztő óra</string>
     <string name="slideshow_center_animated">élénk</string>
     <string name="slideshow_center_crop">termésszegélyek</string>
@@ -441,7 +397,6 @@ OR
     <string name="speakTime">Ez az</string>
     <string name="speakTimeSummary">Kimondja az aktuális időt, ha hosszan lenyomja a képernyőt.</string>
     <string name="speakTimeTitle">Mondja ki az aktuális időt</string>
-    <string name="speedUnit">Szélerősség mértékegysége</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">felfelé álló képernyővel</string>
     <string name="standbyEnabledWhileDisconnectedSummary">Ez a funkció gyorsan lemeríti az akkumulátort!</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">időtartományon belül</string>
@@ -456,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Automatikus megújítás. Bármikor lemondhatja.</string>
     <string name="suggestions">Javaslatok</string>
     <string name="suggestions_summary">Ossza meg velünk, ha bármilyen javaslata van a közelgő verziókkal kapcsolatban.</string>
-    <string name="temperatureUnit">Hőmérséklet egysége</string>
     <string name="text_size">Szöveg mérete</string>
     <string-array name="themeEntries">
         <item>Standard</item>
@@ -506,27 +460,11 @@ OR
     <string name="unit_year">Év</string>
     <string name="unit_years">Évek</string>
     <string name="unlockHint">Nyomja meg hosszan a feloldáshoz</string>
-    <string name="upgrade_now">Frissítsen most!</string>
     <string name="useAlarmSwipeGesture">Állítsa be az ébresztést az ujjmozdulattal</string>
     <string name="useAlarmSwipeGestureSummary">Lehetővé teszi új ébresztés beállítását a bal alsó sarokból történő csúsztatással.</string>
     <string name="useDeviceLock">Lezárja a készüléket</string>
     <string name="useDeviceLockDescription">A képernyőzár funkciónak szüksége van az eszköz rendszergazdájának engedélyére. Az alkalmazás eltávolításához kérjük, kapcsolja ki ezt a funkciót.</string>
     <string name="useDeviceLockExplanation">Zárja le az eszközt, amíg az alkalmazás aktív. Az alkalmazás eltávolításához kérjük, vonja vissza ezt az engedélyt.</string>
-    <string name="weather">Időjárás</string>
-    <string name="weatherProvider">Időjárás-szolgáltató</string>
-    <string name="weather_calculation_time">Időjárás számítási idő</string>
-    <string name="weather_city_id_title">Város azonosítója</string>
-    <string name="weather_current_location">Jelenlegi hely</string>
-    <string name="weather_icon">Időjárás ikon</string>
-    <string name="weather_icon_animated">Animált (Android 6+)</string>
-    <string name="weather_icon_colored">Színezett</string>
-    <string name="weather_icon_default">Alapértelmezett</string>
-    <string name="weather_info_title">Információ</string>
-    <string name="weather_sun_rise">Napkelte</string>
-    <string name="weather_sun_set">Napnyugta</string>
-    <string name="wind_direction_flow">Széláramlás iránya</string>
-    <string name="wind_direction_icon">Szélirány ikon</string>
-    <string name="wind_direction_origin">Szél eredeti iránya</string>
     <string name="weekdays">hétköznapok</string>
     <string name="width">Szélesség</string>
 </resources>

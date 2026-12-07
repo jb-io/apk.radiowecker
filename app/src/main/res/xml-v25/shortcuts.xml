@@ -20,25 +20,6 @@
     </shortcut>
 
     <shortcut
-        android:shortcutId="shortcut_weatherforecast"
-        android:icon="@drawable/ic_cloud"
-        android:enabled="true"
-        android:shortcutLongLabel="@string/weather"
-        android:shortcutShortLabel="@string/weather"
-        android:shortcutDisabledMessage="@string/weather">
-
-        <intent
-            android:action="android.intent.action.MAIN"
-            android:targetClass="de.jbio.radiowecker.NightDreamActivity"
-            android:targetPackage="de.jbio.radiowecker" />
-
-        <intent
-            android:action="android.intent.action.VIEW"
-            android:targetClass="de.jbio.radiowecker.WeatherForecastActivity"
-            android:targetPackage="de.jbio.radiowecker" />
-    </shortcut>
-
-    <shortcut
         android:shortcutId="shortcut_alarmclock"
         android:icon="@drawable/ic_alarm_clock_icon"
         android:enabled="true"

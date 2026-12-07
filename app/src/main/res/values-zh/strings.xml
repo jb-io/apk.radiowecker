@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">關关于</string>
-    <string name="action_change">改变</string>
     <string name="action_skip">跳过</string>
     <string name="action_snooze">貪睡</string>
     <string name="action_stop">停止</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">停止后台服务将禁用自动启动和待机模式。继续？</string>
     <string name="backgroundServiceDialogTitle">停止后台服务</string>
     <string name="backgroundServiceNotificationText">后台服务正在运行。</string>
-    <string name="backgroundServiceNotificationTextLocation">位置更新正在进行中。</string>
     <string name="backgroundServiceNotificationTextNightMode">夜间模式服务正在运行。</string>
     <string name="background_auto_accent_color">自动颜色选择</string>
     <string name="background_auto_accent_summary">自动选择适当的强调色。</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">螢幕亮度</string>
     <string name="brightness_night_mode">夜间模式下的亮度</string>
     <string name="brightness_offset">螢幕亮度偏移</string>
-    <string name="brightsky_conditions_dry">干燥</string>
-    <string name="brightsky_conditions_fog">多雾路段</string>
-    <string name="brightsky_conditions_hail">冰雹</string>
-    <string name="brightsky_conditions_rain">雨</string>
-    <string name="brightsky_conditions_sleet">霰</string>
-    <string name="brightsky_conditions_snow">雪</string>
-    <string name="brightsky_conditions_thunderstorm">雷雨</string>
     <string name="bug">报告错误</string>
     <string name="bug_summary">如果出现问题，请告诉我们。</string>
     <string name="buy">購買</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">带日历的数字时钟</string>
     <string name="clock_layout_digit_analog">標準類比時鐘</string>
     <string name="clock_layout_digital">數位時鐘</string>
-    <string name="clock_layout_digital2">带天气的数字时钟</string>
-    <string name="clock_layout_digital3">带天气功能的数字时钟 (2)</string>
+    <string name="clock_layout_digital2">數位時鐘 (2)</string>
+    <string name="clock_layout_digital3">數位時鐘 (3)</string>
     <string name="clock_layout_digital_flip">数字翻转时钟</string>
     <string name="clock_layout_elegant_analog">優雅類比時鐘</string>
     <string name="clock_layout_mirror_text">镜像文字</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">彩虹</string>
     <string name="decoration_style_rust">锈</string>
-    <string name="decoration_weather_icon_size">天气图标大小</string>
     <string name="delete">刪除</string>
     <string name="dialog_message_already_owned">该商品已被购买。</string>
     <string name="dialog_message_pending_purchase">Google Play 尚未确认您的购买。</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">通过电子邮件发送应用程序信息</string>
     <string name="export_preferences_file">将设置导出到文件</string>
     <string name="flashlight">手电筒</string>
-    <string name="forecast">5日天氣預報</string>
     <string name="frequently_asked_questions">常见问题</string>
     <string name="gift_for_donors">为您的捐赠献上一份礼物</string>
     <string name="hand_shape_arc">弧</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">设置导入成功。</string>
     <string name="inner_circle_radius">内圆半径</string>
     <string name="length">长度</string>
-    <string name="location_time">區域時間</string>
     <string name="mailing_list">公共邮件列表</string>
     <string name="manage_permissions">管理权限</string>
     <string name="maxBrightness">最高螢幕亮度</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">罗马</string>
     <string name="numbers">数字</string>
     <string name="only_animate_when_charging">僅在充電時播放動畫</string>
-    <string name="open_weather_map_api_key">OpenWeatherMap API 密钥</string>
-    <string name="open_weather_map_api_key_summary">输入 OpenWeatherMap 的 API 密钥。在 openweathermap.org 获取一个</string>
     <string name="options_stop_alarms_error_min_one">請至少選擇一個手勢。</string>
     <string name="options_stop_alarms_long_press">长按</string>
     <string name="options_stop_alarms_slider">滑塊</string>
@@ -287,32 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">粒子效果</string>
     <string name="permission_request">许可请求</string>
-    <string name="permission_request_location_mode">当前启用的定位模式不允许扫描当前位置。</string>
     <string name="permission_request_overlays">未授予显示所有应用程序的权限。请立即授予此权限！</string>
     <string name="permission_request_post_notifications">请授予发布通知的权限。</string>
     <string name="permission_request_storage">未授予存储访问权限。</string>
     <string name="persistent_battery_value_while_charging">永遠顯示電池狀態</string>
     <string name="persistent_battery_value_while_charging_summary">充電時永遠顯示電池狀態。</string>
-    <string name="pollen_alder">桤木</string>
-    <string name="pollen_ambrosia">豚草属</string>
-    <string name="pollen_ash">灰</string>
-    <string name="pollen_birch">桦木</string>
-    <string name="pollen_grass">草</string>
-    <string name="pollen_hazelnut">榛子</string>
-    <string name="pollen_mugwort">艾蒿</string>
-    <string name="pollen_rye">黑麦</string>
     <string name="play_notification_sounds">允许播放通知声音</string>
     <string name="power_source">电源</string>
     <string name="preferences">偏好设置</string>
     <string name="prev">以前的</string>
     <string name="preview">預覽</string>
-    <string name="product_description_weather">升级包括
-- 时钟下方显示的天气状态线
-- 天气预报
-- 更多钟面</string>
     <string name="product_name_donation">贊助</string>
     <string name="product_name_pro">完整版</string>
-    <string name="product_name_subscription">一年订阅</string>
     <string name="radio">收音機</string>
     <string name="radio_connecting">连接</string>
     <string name="radio_muting">静音广告</string>
@@ -399,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">已授予访问权限</string>
     <string name="showNotificationsAccessNotGranted">未授予访问权限！</string>
     <string name="showNotificationsAlertText">Notification access must be granted to show notifications.</string>
-    <string name="showPollen">花粉风险指数</string>
-    <string name="showPollenIndex">压力水平</string>
-    <string name="showPollenIndex0">没有任何</string>
-    <string name="showPollenIndex1">无至低</string>
-    <string name="showPollenIndex2">低的</string>
-    <string name="showPollenIndex3">low to moderate</string>
-    <string name="showPollenIndex4">缓和</string>
-    <string name="showPollenIndex5">中到高</string>
-    <string name="showPollenIndex6">高的</string>
-    <string name="showPollenNoData">No data for this area. Pollen risk index only available for German locations.</string>
-    <string name="showPollenSummary">only available for German locations</string>
     <string name="show_alarm">Show alarms</string>
-    <string name="show_apparent_temperature">include apparent temperature</string>
     <string name="show_calendar_events">突出显示活动</string>
     <string name="show_date">顯示日期</string>
     <string name="show_divider">显示分隔线</string>
     <string name="show_second_hand">show second hand</string>
     <string name="show_seconds">显示秒数</string>
-    <string name="show_temperature">顯示溫度</string>
-    <string name="show_weather">顯示本地天氣</string>
-    <string name="show_wind_speed">顯示風速</string>
     <string name="sleep_time_dialog_title">睡眠計時器</string>
     <string name="slideshow_center_animated">animated</string>
     <string name="slideshow_center_crop">作物边框</string>
@@ -440,7 +397,6 @@ OR
     <string name="speakTime">It is</string>
     <string name="speakTimeSummary">Speaks the current time on long pressing the screen.</string>
     <string name="speakTimeTitle">说出当前时间</string>
-    <string name="speedUnit">風速單位</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">with screen up</string>
     <string name="standbyEnabledWhileDisconnectedSummary">此功能將會加快電力消耗！</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">时间范围内</string>
@@ -455,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Auto-renews. Cancel anytime.</string>
     <string name="suggestions">Suggestions</string>
     <string name="suggestions_summary">Let us know if you have any suggestions upcoming versions.</string>
-    <string name="temperatureUnit">溫度單位</string>
     <string name="text_size">Text size</string>
     <string-array name="themeEntries">
         <item>Standard</item>
@@ -505,27 +460,11 @@ OR
     <string name="unit_year">Year</string>
     <string name="unit_years">Years</string>
     <string name="unlockHint">Long press to unlock</string>
-    <string name="upgrade_now">Upgrade now!</string>
     <string name="useAlarmSwipeGesture">設定鬧鐘透過滑動手勢</string>
     <string name="useAlarmSwipeGestureSummary">Allows to set a new alarm with a swipe from the lower left corner.</string>
     <string name="useDeviceLock">鎖定裝置</string>
     <string name="useDeviceLockDescription">螢幕鎖定功能需要裝置管理員權限，請先停用功能再解除安裝。</string>
     <string name="useDeviceLockExplanation">應用程式正在執行，請先取消所有權限再進行解除安裝。</string>
-    <string name="weather">天氣</string>
-    <string name="weatherProvider">Weather Provider</string>
-    <string name="weather_calculation_time">天氣計算時間</string>
-    <string name="weather_city_id_title">搜尋地區</string>
-    <string name="weather_current_location">Current location</string>
-    <string name="weather_icon">Weather Icon</string>
-    <string name="weather_icon_animated">Animated (Android 6+)</string>
-    <string name="weather_icon_colored">Colored</string>
-    <string name="weather_icon_default">Default</string>
-    <string name="weather_info_title">資訊</string>
-    <string name="weather_sun_rise">Sunrise</string>
-    <string name="weather_sun_set">Sunset</string>
-    <string name="wind_direction_flow">风流方向</string>
-    <string name="wind_direction_icon">风向图标</string>
-    <string name="wind_direction_origin">风源方向</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

@@ -31,8 +31,6 @@ import android.graphics.Bitmap;
 import android.graphics.Canvas;
 import android.graphics.Color;
 import android.graphics.drawable.GradientDrawable;
-import android.location.Location;
-import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
@@ -52,9 +50,7 @@ import de.jbio.radiowecker.R;
 import de.jbio.radiowecker.Settings;
 import de.jbio.radiowecker.Utility;
 import de.jbio.radiowecker.models.SimpleTime;
-import de.jbio.radiowecker.services.DownloadWeatherService;
 import de.jbio.radiowecker.ui.ClockLayout;
-import de.jbio.radiowecker.openweathermapapi.models.WeatherEntry;
 
 import java.util.Calendar;
 import java.util.Locale;
@@ -64,7 +60,6 @@ import java.util.concurrent.Executors;
 public class ClockWidgetProvider extends AppWidgetProvider {
 
     private static final String TAG = ClockWidgetProvider.class.getSimpleName();
-    private static final String LOG_FILE_WEATHER_UPDATE = "nightdream_weather_update_log.txt";
     private AlarmManager mAlarmManager;
     private static final int RC_UPDATE = 0x13;
 
@@ -140,11 +135,7 @@ public class ClockWidgetProvider extends AppWidgetProvider {
         int glowRadius = settings.getGlowRadius(clockLayoutId);
         int textureId = settings.getTextureResId(clockLayoutId);
         boolean showAlarm = widgetPrefs.getBoolean("showAlarm", false);
-        boolean showWeather = widgetDimension.height >= 130 && widgetDimension.width >= 130;
         boolean showDate = widgetDimension.height >= 130 && widgetDimension.width >= 130;
-        if (clockLayoutId == ClockLayout.LAYOUT_ID_DIGITAL3) {
-            showWeather = true;
-        }
 
         clockLayout.setBackgroundColor(Color.TRANSPARENT);
         clockLayout.setLayout(clockLayoutId);
@@ -160,35 +151,7 @@ public class ClockWidgetProvider extends AppWidgetProvider {
         clockLayout.showDate(showDate && widgetPrefs.getBoolean("showDate", true));
 
         clockLayout.setShowNotifications(false);
-        clockLayout.showPollenExposure(false);
         clockLayout.showMediaStyleLayout(false);
-        clockLayout.setWeatherIconSizeFactor(settings.getWeatherIconSizeFactor(clockLayoutId));
-
-        if (settings.shallShowWeather()) {
-            if (settings.getWeatherAutoLocationEnabled()) {
-                Location location = Utility.getLastKnownLocation(context);
-                settings.setLocation(location);
-            }
-
-            DownloadWeatherService.start(context, settings);
-        }
-
-        // update weather date if not outdated
-        WeatherEntry weatherEntry = settings.getWeatherEntry();
-        if (weatherEntry.isValid()) {
-            clockLayout.setTemperature(
-                    settings.showTemperature,
-                    settings.showApparentTemperature,
-                    settings.temperatureUnit
-            );
-            clockLayout.setWindSpeed(settings.showWindSpeed, settings.speedUnit, settings.windDirectionIconMode);
-            clockLayout.showWeather(showWeather && settings.shallShowWeather());
-            clockLayout.setWeatherLocation(false);
-            clockLayout.setWeatherIconMode(settings.weather_icon);
-            clockLayout.update(weatherEntry, true);
-        } else {
-            clockLayout.clearWeather();
-        }
 
         TextView alarmTime = getNextAlarm(context, settings);
         if (showAlarm && alarmTime != null) {
@@ -311,7 +274,6 @@ public class ClockWidgetProvider extends AppWidgetProvider {
     private void updateWidget(Context context, AppWidgetManager appWidgetManager,
                               int appWidgetId, WidgetDimension dimension) {
 
-        //Utility.logToFile(context, LOG_FILE_WEATHER_UPDATE, "updated widget");
         final PrepareBitmapTask task = new PrepareBitmapTask(context, appWidgetManager, appWidgetId, dimension);
         task.execute();
     }

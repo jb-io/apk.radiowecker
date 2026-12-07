@@ -18,12 +18,9 @@
 
 package de.jbio.radiowecker;
 
-import static android.content.Context.LOCATION_SERVICE;
 import static android.content.Context.POWER_SERVICE;
 import static android.text.format.DateFormat.getBestDateTimePattern;
 
-import android.Manifest;
-import android.annotation.SuppressLint;
 import android.app.Activity;
 import android.app.ActivityManager;
 import android.app.ActivityOptions;
@@ -52,8 +49,6 @@ import android.graphics.Rect;
 import android.graphics.drawable.Drawable;
 import android.hardware.Sensor;
 import android.hardware.SensorManager;
-import android.location.Location;
-import android.location.LocationManager;
 import android.media.AudioManager;
 import android.media.MediaMetadataRetriever;
 import android.media.Ringtone;
@@ -999,25 +994,6 @@ public class Utility {
         Intent intent = new Intent(android.provider.Settings.ACTION_MANAGE_OVERLAY_PERMISSION);
         intent.setData(Uri.parse("package:" + context.getPackageName()));
         context.startActivity(intent);
-    }
-
-    @SuppressLint("MissingPermission")
-    public static Location getLastKnownLocation(Context context) {
-        if (!hasPermission(context, Manifest.permission.ACCESS_COARSE_LOCATION)) {
-            return null;
-        }
-
-        LocationManager locationManager = (LocationManager) context.getSystemService(LOCATION_SERVICE);
-        if (locationManager != null) {
-            List<String> providers = locationManager.getProviders(true);
-            for (String provider : providers) {
-                if (LocationManager.GPS_PROVIDER.equals(provider)) {
-                    continue;
-                }
-                return locationManager.getLastKnownLocation(provider);
-            }
-        }
-        return null;
     }
 
     public static long millisToTimeTick(long lowerThreshold) {

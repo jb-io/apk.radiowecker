@@ -23,7 +23,6 @@ import android.net.Uri;
 import android.util.AttributeSet;
 import android.view.LayoutInflater;
 import android.view.View;
-import android.widget.CompoundButton;
 import android.widget.LinearLayout;
 import android.widget.SeekBar;
 import android.widget.TextView;
@@ -139,28 +138,6 @@ public class CustomDigitalClockPreferencesLayout extends LinearLayout implements
             }
         });
 
-
-        if (layoutId == ClockLayout.LAYOUT_ID_DIGITAL2) {
-            SeekBar iconSizeFactorSeekbar = child.findViewById(R.id.weatherIconSizeFactor);
-            iconSizeFactorSeekbar.setProgress(settings.getWeatherIconSizeFactor(layoutId) - 1);
-            iconSizeFactorSeekbar.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
-                @Override
-                public void onProgressChanged(SeekBar seekBar, int progress, boolean b) {
-                }
-
-                @Override
-                public void onStartTrackingTouch(SeekBar seekBar) {}
-
-                @Override
-                public void onStopTrackingTouch(SeekBar seekBar) {
-                    int progress = seekBar.getProgress();
-                    settings.setWeatherIconSizeFactor(progress + 1, layoutId);
-                    if (mListener != null) {
-                        mListener.onConfigChanged();
-                    }
-                }
-            });
-        }
 
         TextView fontButton = child.findViewById(R.id.typeface_preference);
         String fontButtonText = fontButton.getText().toString();

@@ -22,6 +22,8 @@ Quellcode: <https://github.com/jb-io/apk.radiowecker>
 - Paket / Application-ID: `de.jbio.radiowecker` (statt `com.firebirdberlin.nightdream`),
   lässt sich parallel zur Original-App installieren
 - Neues Launcher-Icon (Quelle: [`misc/icon/foreground.svg`](misc/icon/foreground.svg))
+- Wetterfunktion entfernt (inkl. Wettervorhersage, Pollenflug, Luftqualität und
+  Standortberechtigung); die App kontaktiert keine Wetterdienste mehr
 
 Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der Git-Historie.
 
@@ -30,7 +32,7 @@ Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der G
 - Digitale und analoge Uhr mit automatischer Helligkeit, Nachtmodus (AMOLED-schwarz)
 - Bildschirmschoner (Daydream)
 - Wecker mit Internetradio-Sendern als Weckton
-- Widgets, Wetter, Benachrichtigungen, Akkustatus, AVM Smart Home
+- Widgets, Benachrichtigungen, Akkustatus, AVM Smart Home
 
 ## Bauen
 
@@ -38,8 +40,6 @@ Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der G
 ./gradlew assembleFullDebug    # mit Google Play Services
 ./gradlew assembleNoGmsDebug   # ohne Google Play Services
 ```
-
-Optional in `local.properties`: `apikey.owm=<OpenWeatherMap-API-Key>`.
 
 ## Upstream-Änderungen übernehmen
 

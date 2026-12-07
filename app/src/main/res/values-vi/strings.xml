@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">Giới thiệu</string>
-    <string name="action_change">Thay đổi</string>
     <string name="action_skip">Nhảy</string>
     <string name="action_snooze">Ngủ thêm</string>
     <string name="action_stop">Dừng</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">Dừng dịch vụ nền sẽ tắt chế độ tự khởi động và chế độ chờ. Tiếp tục?</string>
     <string name="backgroundServiceDialogTitle">Dừng dịch vụ nền</string>
     <string name="backgroundServiceNotificationText">Dịch vụ nền đang chạy.</string>
-    <string name="backgroundServiceNotificationTextLocation">Đang cập nhật vị trí.</string>
     <string name="backgroundServiceNotificationTextNightMode">Dịch vụ chế độ ban đêm đang chạy.</string>
     <string name="background_auto_accent_color">Lựa chọn màu sắc tự động</string>
     <string name="background_auto_accent_summary">Tự động chọn màu nhấn thích hợp.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">Độ sáng</string>
     <string name="brightness_night_mode">Độ sáng ở chế độ ban đêm</string>
     <string name="brightness_offset">Độ sáng offset</string>
-    <string name="brightsky_conditions_dry">dry</string>
-    <string name="brightsky_conditions_fog">sương mù</string>
-    <string name="brightsky_conditions_hail">kêu</string>
-    <string name="brightsky_conditions_rain">cơn mưa</string>
-    <string name="brightsky_conditions_sleet">mưa tuyết</string>
-    <string name="brightsky_conditions_snow">tuyết</string>
-    <string name="brightsky_conditions_thunderstorm">thunderstorm</string>
     <string name="bug">Báo cáo lỗi</string>
     <string name="bug_summary">Please let us know if something went wrong.</string>
     <string name="buy">Mua</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">đồng hồ kỹ thuật số với lịch</string>
     <string name="clock_layout_digit_analog">đồng hồ kim với chữ số</string>
     <string name="clock_layout_digital">Đồng hồ số</string>
-    <string name="clock_layout_digital2">đồng hồ kỹ thuật số với thời tiết</string>
-    <string name="clock_layout_digital3">đồng hồ kỹ thuật số với thời tiết (2)</string>
+    <string name="clock_layout_digital2">Đồng hồ số (2)</string>
+    <string name="clock_layout_digital3">Đồng hồ số (3)</string>
     <string name="clock_layout_digital_flip">đồng hồ lật kỹ thuật số</string>
     <string name="clock_layout_elegant_analog">đồng hồ thanh lịch</string>
     <string name="clock_layout_mirror_text">Văn bản phản chiếu</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">Cầu vồng</string>
     <string name="decoration_style_rust">Rust</string>
-    <string name="decoration_weather_icon_size">Kích thước biểu tượng thời tiết</string>
     <string name="delete">xoá</string>
     <string name="dialog_message_already_owned">This item was already bought.</string>
     <string name="dialog_message_pending_purchase">Giao dịch mua hàng của bạn chưa được Google Play xác nhận.</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">Gửi thông tin ứng dụng qua email</string>
     <string name="export_preferences_file">Xuất cài đặt sang tập tin</string>
     <string name="flashlight">Flashlight</string>
-    <string name="forecast">Dự báo thời tiết 5 ngày</string>
     <string name="frequently_asked_questions">frequently asked questions</string>
     <string name="gift_for_donors">Gift for your donation</string>
     <string name="hand_shape_arc">vòng cung</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">Cài đặt đã được nhập thành công.</string>
     <string name="inner_circle_radius">Inner circle radius</string>
     <string name="length">Length</string>
-    <string name="location_time">Múi giờ</string>
     <string name="mailing_list">Public mailing list</string>
     <string name="manage_permissions">Manage permissions</string>
     <string name="maxBrightness">Độ sáng tối đa</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">Roman</string>
     <string name="numbers">Numbers</string>
     <string name="only_animate_when_charging">Chỉ hoạt ảnh khi đang sạc</string>
-    <string name="open_weather_map_api_key">OpenWeatherMap API Key</string>
-    <string name="open_weather_map_api_key_summary">Enter your API key for OpenWeatherMap. Get one at openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Vui lòng chọn ít nhất một cử chỉ.</string>
     <string name="options_stop_alarms_long_press">long press</string>
     <string name="options_stop_alarms_slider">thanh trượt</string>
@@ -287,33 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Hiệu ứng hạt</string>
     <string name="permission_request">Permission request</string>
-    <string name="permission_request_location_mode">The currently enabled location mode does not allow scanning the current location.</string>
     <string name="permission_request_overlays">The permission for showing over all apps is not granted. Please grant this permission now!</string>
     <string name="permission_request_post_notifications">Please grant the permission to post notifications.</string>
     <string name="permission_request_storage">The permission for storage access was not granted.</string>
     <string name="persistent_battery_value_while_charging">Trạng thái pin liên tục</string>
     <string name="persistent_battery_value_while_charging_summary">Luôn hiển thị trạng thái pin khi sạc.</string>
-    <string name="pollen_alder">Alder</string>
-    <string name="pollen_ambrosia">Ambrosia</string>
-    <string name="pollen_ash">Ash</string>
-    <string name="pollen_birch">Birch</string>
-    <string name="pollen_grass">Grass</string>
-    <string name="pollen_hazelnut">Hazelnut</string>
-    <string name="pollen_mugwort">Mugwort</string>
-    <string name="pollen_rye">Rye</string>
     <string name="play_notification_sounds">Cho phép phát âm thanh thông báo</string>
     <string name="power_source">power source</string>
     <string name="preferences">Preferences</string>
     <string name="prev">previous</string>
     <string name="preview">Xem lại</string>
-    <string name="product_description_weather">An upgrade includes\n
-        \n- a weather status line shown below the clock
-        \n- a weather forecast
-        \n- more clock faces
-        </string>
     <string name="product_name_donation">Quyên góp</string>
     <string name="product_name_pro">Full ver</string>
-    <string name="product_name_subscription">one-year subscription</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">connecting</string>
     <string name="radio_muting">muting ads</string>
@@ -400,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Access granted</string>
     <string name="showNotificationsAccessNotGranted">Access not granted!</string>
     <string name="showNotificationsAlertText">Notification access must be granted to show notifications.</string>
-    <string name="showPollen">Pollen risk index</string>
-    <string name="showPollenIndex">Stress level</string>
-    <string name="showPollenIndex0">none</string>
-    <string name="showPollenIndex1">none to low</string>
-    <string name="showPollenIndex2">low</string>
-    <string name="showPollenIndex3">low to moderate</string>
-    <string name="showPollenIndex4">moderate</string>
-    <string name="showPollenIndex5">moderate to high</string>
-    <string name="showPollenIndex6">high</string>
-    <string name="showPollenNoData">No data for this area. Pollen risk index only available for German locations.</string>
-    <string name="showPollenSummary">only available for German locations</string>
     <string name="show_alarm">Show alarms</string>
-    <string name="show_apparent_temperature">include apparent temperature</string>
     <string name="show_calendar_events">Nổi bật sự kiện</string>
     <string name="show_date">Hiển thị ngày</string>
     <string name="show_divider">Show divider</string>
     <string name="show_second_hand">show second hand</string>
     <string name="show_seconds">Show seconds</string>
-    <string name="show_temperature">Hiển thị nhiệt độ</string>
-    <string name="show_weather">Hiển thị thời tiết địa phương</string>
-    <string name="show_wind_speed">Hiển thị tốc độ gió</string>
     <string name="sleep_time_dialog_title">Hẹn giờ ngủ</string>
     <string name="slideshow_center_animated">animated</string>
     <string name="slideshow_center_crop">crop borders</string>
@@ -441,7 +397,6 @@ OR
     <string name="speakTime">It is</string>
     <string name="speakTimeSummary">Speaks the current time on long pressing the screen.</string>
     <string name="speakTimeTitle">Speak the current time</string>
-    <string name="speedUnit">Wind speed unit</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">with screen up</string>
     <string name="standbyEnabledWhileDisconnectedSummary">This feature quickly drains your battery!</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">within the time range</string>
@@ -456,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Auto-renews. Cancel anytime.</string>
     <string name="suggestions">Suggestions</string>
     <string name="suggestions_summary">Let us know if you have any suggestions upcoming versions.</string>
-    <string name="temperatureUnit">Temperature unit</string>
     <string name="text_size">Text size</string>
     <string-array name="themeEntries">
         <item>Standard</item>
@@ -506,27 +460,11 @@ OR
     <string name="unit_year">Year</string>
     <string name="unit_years">Years</string>
     <string name="unlockHint">Long press to unlock</string>
-    <string name="upgrade_now">Upgrade now!</string>
     <string name="useAlarmSwipeGesture">Set alarm via swipe gesture</string>
     <string name="useAlarmSwipeGestureSummary">Allows to set a new alarm with a swipe from the lower left corner.</string>
     <string name="useDeviceLock">Lock device</string>
     <string name="useDeviceLockDescription">The screen lock feature needs the device administrator permission. In order to uninstall the app please disable this feature.</string>
     <string name="useDeviceLockExplanation">Lock the device while the app is active. In order to uninstall the app please revoke this permission.</string>
-    <string name="weather">Weather</string>
-    <string name="weatherProvider">Weather Provider</string>
-    <string name="weather_calculation_time">weather calculation time</string>
-    <string name="weather_city_id_title">Search location</string>
-    <string name="weather_current_location">Current location</string>
-    <string name="weather_icon">Weather Icon</string>
-    <string name="weather_icon_animated">Animated (Android 6+)</string>
-    <string name="weather_icon_colored">Colored</string>
-    <string name="weather_icon_default">Default</string>
-    <string name="weather_info_title">Information</string>
-    <string name="weather_sun_rise">Sunrise</string>
-    <string name="weather_sun_set">Sunset</string>
-    <string name="wind_direction_flow">Hướng dòng gió</string>
-    <string name="wind_direction_icon">Biểu tượng hướng gió</string>
-    <string name="wind_direction_origin">Hướng nguồn gốc của gió</string>
     <string name="weekdays">weekdays</string>
     <string name="width">Width</string>
 </resources>

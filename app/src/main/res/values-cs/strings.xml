@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">O aplikaci</string>
-    <string name="action_change">Změnit</string>
     <string name="action_skip">Přeskočit</string>
     <string name="action_snooze">Odložení buzení</string>
     <string name="action_stop">Zastavení</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">Zastavení služby na pozadí zakáže automatické spouštění, stand-by režim a odhady výdrže na baterii. Widgety nebudou nadále aktualizovány. Pokračovat?</string>
     <string name="backgroundServiceDialogTitle">Zastavit službu na pozadí</string>
     <string name="backgroundServiceNotificationText">Služba na pozadí běží.</string>
-    <string name="backgroundServiceNotificationTextLocation">Probíhá aktualizace polohy.</string>
     <string name="backgroundServiceNotificationTextNightMode">Služba nočního režimu běží.</string>
     <string name="background_auto_accent_color">Automatický výběr barvy</string>
     <string name="background_auto_accent_summary">Automaticky vybrat vhodnou barvu akcentu.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">Jas</string>
     <string name="brightness_night_mode">Jas v nočním režimu</string>
     <string name="brightness_offset">Úprava jasu</string>
-    <string name="brightsky_conditions_dry">sucho</string>
-    <string name="brightsky_conditions_fog">mlha</string>
-    <string name="brightsky_conditions_hail">kroupy</string>
-    <string name="brightsky_conditions_rain">déšť</string>
-    <string name="brightsky_conditions_sleet">déšť se sněhem</string>
-    <string name="brightsky_conditions_snow">sníh</string>
-    <string name="brightsky_conditions_thunderstorm">bouřka</string>
     <string name="bug">Nahlásit chybu</string>
     <string name="bug_summary">Dejte nám prosím vědět, pokud se něco pokazilo.</string>
     <string name="buy">koupit</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">digitální s kalendářem</string>
     <string name="clock_layout_digit_analog">analogové s číslicemi</string>
     <string name="clock_layout_digital">digitální</string>
-    <string name="clock_layout_digital2">digitální hodiny s počasím</string>
-    <string name="clock_layout_digital3">digitální hodiny s počasím (2)</string>
+    <string name="clock_layout_digital2">digitální (2)</string>
+    <string name="clock_layout_digital3">digitální (3)</string>
     <string name="clock_layout_digital_flip">digitální s překlápěním</string>
     <string name="clock_layout_elegant_analog">elegantní analogové</string>
     <string name="clock_layout_mirror_text">Zrcadlit text</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">Duha</string>
     <string name="decoration_style_rust">Rezavá</string>
-    <string name="decoration_weather_icon_size">Velikost ikony počasí</string>
     <string name="delete">smazat</string>
     <string name="dialog_message_already_owned">Tato položka byla již zakoupena.</string>
     <string name="dialog_message_pending_purchase">Váš nákup ještě nebyl potvrzen Google Play</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">Odeslat informace o aplikaci e-mailem</string>
     <string name="export_preferences_file">Exportovat nastavení do souboru</string>
     <string name="flashlight">Svítilna</string>
-    <string name="forecast">5 denní předpověď počasí</string>
     <string name="frequently_asked_questions">často kladené dotazy</string>
     <string name="gift_for_donors">Dárek za podporu</string>
     <string name="hand_shape_arc">Oblouk</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">Nastavení byla úspěšně importována.</string>
     <string name="inner_circle_radius">Poloměr vnitřního kruhu</string>
     <string name="length">Délka</string>
-    <string name="location_time">místní čas</string>
     <string name="mailing_list">Veřejný e-mailový seznam</string>
     <string name="manage_permissions">Spravovat oprávnění</string>
     <string name="maxBrightness">Maximální jas</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">Římská</string>
     <string name="numbers">Čísla</string>
     <string name="only_animate_when_charging">Animovat pouze při nabíjení</string>
-    <string name="open_weather_map_api_key">Klíč API OpenWeatherMap</string>
-    <string name="open_weather_map_api_key_summary">Zadejte svůj klíč API pro OpenWeatherMap. Získejte jej na openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Vyberte prosím alespoň jedno gesto.</string>
     <string name="options_stop_alarms_long_press">dlouhý stisk</string>
     <string name="options_stop_alarms_slider">posuvník</string>
@@ -287,32 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Částicový efekt</string>
     <string name="permission_request">Žádost o povolení</string>
-    <string name="permission_request_location_mode">Aktuálně povolený režim polohy neumožňuje skenování aktuální polohy.</string>
     <string name="permission_request_overlays">Oprávnění k zobrazování překryvů nebylo uděleno. Prosím o povolení.</string>
     <string name="permission_request_post_notifications">Udělte prosím povolení k zasílání oznámení.</string>
     <string name="permission_request_storage">Povolení pro přístup k úložišti nebylo uděleno.</string>
     <string name="persistent_battery_value_while_charging">Trvalý stav baterie</string>
     <string name="persistent_battery_value_while_charging_summary">Neustále zobrazovat stav baterie během nabíjení.</string>
-    <string name="pollen_alder">Olše</string>
-    <string name="pollen_ambrosia">Ambrozie</string>
-    <string name="pollen_ash">Jasan</string>
-    <string name="pollen_birch">Bříza</string>
-    <string name="pollen_grass">Tráva</string>
-    <string name="pollen_hazelnut">Líska</string>
-    <string name="pollen_mugwort">Pelyněk</string>
-    <string name="pollen_rye">Žito</string>
     <string name="play_notification_sounds">Povolit přehrávání zvuků oznámení</string>
     <string name="power_source">zdroj napájení</string>
     <string name="preferences">Předvolby</string>
     <string name="prev">předchozí</string>
     <string name="preview">Náhled</string>
-    <string name="product_description_weather">Upgrade obsahuje
-    - stavový řádek s počasím zobrazený pod hodinami
-    - předpověď počasí
-    - více ciferníků</string>
     <string name="product_name_donation">Dar</string>
     <string name="product_name_pro">Plná verze</string>
-    <string name="product_name_subscription">roční předplatné</string>
     <string name="radio">Rádio</string>
     <string name="radio_connecting">připojování</string>
     <string name="radio_muting">ztlumení reklam</string>
@@ -399,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Přístup udělen</string>
     <string name="showNotificationsAccessNotGranted">Přístup nebyl udělen!</string>
     <string name="showNotificationsAlertText">Pro zobrazení oznámení musí být udělen přístup k oznámením.</string>
-    <string name="showPollen">Index pylového rizika</string>
-    <string name="showPollenIndex">Úroveň zátěže</string>
-    <string name="showPollenIndex0">žádná</string>
-    <string name="showPollenIndex1">žádná až nízká</string>
-    <string name="showPollenIndex2">nízká</string>
-    <string name="showPollenIndex3">nízká až mírná</string>
-    <string name="showPollenIndex4">mírná</string>
-    <string name="showPollenIndex5">mírná až vysoká</string>
-    <string name="showPollenIndex6">vysoká</string>
-    <string name="showPollenNoData">Žádná data pro tuto oblast. Index pylového rizika je k dispozici pouze pro německé lokality.</string>
-    <string name="showPollenSummary">k dispozici pouze pro německé lokality</string>
     <string name="show_alarm">Zobrazit budíky</string>
-    <string name="show_apparent_temperature">zahrnout pocitovou teplotu</string>
     <string name="show_calendar_events">Zvýraznit události</string>
     <string name="show_date">Zobrazit datum</string>
     <string name="show_divider">Rozdělit linkou</string>
     <string name="show_second_hand">zobrazit vteřinovou ručičku</string>
     <string name="show_seconds">Zobrazit sekundy</string>
-    <string name="show_temperature">Zobrazit teplotu</string>
-    <string name="show_weather">Zobrazit místní počasí</string>
-    <string name="show_wind_speed">Zobrazit rychlost větru</string>
     <string name="sleep_time_dialog_title">Časovač spánku</string>
     <string name="slideshow_center_animated">animované</string>
     <string name="slideshow_center_crop">oříznout okraje</string>
@@ -440,7 +397,6 @@ OR
     <string name="speakTime">Je</string>
     <string name="speakTimeSummary">Vysloví aktuální čas při dlouhém stisknutí obrazovky.</string>
     <string name="speakTimeTitle">Vyslovit aktuální čas</string>
-    <string name="speedUnit">Jednotky pro rychlost větru</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">s obrazovkou nahoru</string>
     <string name="standbyEnabledWhileDisconnectedSummary">Tato funkce má velkou spostřebu!</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">v časovém rozsahu</string>
@@ -455,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Automaticky se obnovuje. Kdykoli zrušte.</string>
     <string name="suggestions">Návrhy</string>
     <string name="suggestions_summary">Dejte nám vědět, pokud máte nějaké návrhy pro nadcházející verze.</string>
-    <string name="temperatureUnit">Jednotky pro teplotu</string>
     <string name="text_size">Velikost textu</string>
     <string-array name="themeEntries">
         <item>Norma</item>
@@ -505,27 +460,11 @@ OR
     <string name="unit_year">Rok</string>
     <string name="unit_years">Roky</string>
     <string name="unlockHint">Dlouhým stisknutím odemknete</string>
-    <string name="upgrade_now">Upgradovat nyní!</string>
     <string name="useAlarmSwipeGesture">Nastavit budík posunutím</string>
     <string name="useAlarmSwipeGestureSummary">Povolit nastavení nového budíku vysunutím z levého dolního rohu.</string>
     <string name="useDeviceLock">Zamknout zařízení</string>
     <string name="useDeviceLockDescription">Zamykání obrazovky vyžaduje práva administrátora. Zrušte toto nastavení, abyste mohli odinstalovat aplikaci.</string>
     <string name="useDeviceLockExplanation">Zamknout zařízení, zatímco je aplikace aktivní. Zrušte toto nastavení, abyste mohli odinstalovat.</string>
-    <string name="weather">Počasí</string>
-    <string name="weatherProvider">Zdroj počasí</string>
-    <string name="weather_calculation_time">čas předpovědi počasí</string>
-    <string name="weather_city_id_title">Vyhledat lokalitu</string>
-    <string name="weather_current_location">Aktuální poloha</string>
-    <string name="weather_icon">Ikona počasí</string>
-    <string name="weather_icon_animated">Animovaná (Android 6+)</string>
-    <string name="weather_icon_colored">Barevnou</string>
-    <string name="weather_icon_default">Výchozí</string>
-    <string name="weather_info_title">Informace</string>
-    <string name="weather_sun_rise">Východ slunce</string>
-    <string name="weather_sun_set">Západ slunce</string>
-    <string name="wind_direction_flow">Směr proudění větru</string>
-    <string name="wind_direction_icon">Ikona směru větru</string>
-    <string name="wind_direction_origin">Směr odkud vítr vane</string>
     <string name="weekdays">všední dny</string>
     <string name="width">Šířka</string>
 </resources>

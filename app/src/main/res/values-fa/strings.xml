@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">درباره</string>
-    <string name="action_change">تغییر دهید</string>
     <string name="action_skip">پرش کنید</string>
     <string name="action_snooze">تعویق انداختن</string>
     <string name="action_stop">ایست</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">با توقف سرویس پس‌زمینه، حالت شروع خودکار و حالت آماده به کار غیرفعال می‌شود. ادامه دهید؟</string>
     <string name="backgroundServiceDialogTitle">سرویس پس زمینه را متوقف کنید</string>
     <string name="backgroundServiceNotificationText">سرویس پس زمینه در حال اجرا است.</string>
-    <string name="backgroundServiceNotificationTextLocation">به روز رسانی مکان در حال انجام است.</string>
     <string name="backgroundServiceNotificationTextNightMode">سرویس حالت شب در حال اجرا است.</string>
     <string name="background_auto_accent_color">انتخاب رنگ خودکار</string>
     <string name="background_auto_accent_summary">به طور خودکار یک رنگ تاکیدی مناسب را انتخاب کنید.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">روشنایی</string>
     <string name="brightness_night_mode">روشنایی در حالت شب</string>
     <string name="brightness_offset">تعدیل روشنایی</string>
-    <string name="brightsky_conditions_dry">خشک</string>
-    <string name="brightsky_conditions_fog">مه</string>
-    <string name="brightsky_conditions_hail">تگرگ</string>
-    <string name="brightsky_conditions_rain">باران</string>
-    <string name="brightsky_conditions_sleet">باران</string>
-    <string name="brightsky_conditions_snow">برف</string>
-    <string name="brightsky_conditions_thunderstorm">رعد و برق</string>
     <string name="bug">گزارش یک اشکال</string>
     <string name="bug_summary">لطفاً اگر مشکلی پیش آمد به ما اطلاع دهید.</string>
     <string name="buy">خرید کنید</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">ساعت دیجیتال با تقویم</string>
     <string name="clock_layout_digit_analog">ساعت آنالوگ با اعداد</string>
     <string name="clock_layout_digital">دیجیتال</string>
-    <string name="clock_layout_digital2">ساعت دیجیتال با آب و هوا</string>
-    <string name="clock_layout_digital3">ساعت دیجیتال با آب و هوا (2)</string>
+    <string name="clock_layout_digital2">دیجیتال (2)</string>
+    <string name="clock_layout_digital3">دیجیتال (3)</string>
     <string name="clock_layout_digital_flip">ساعت چرخشی دیجیتال</string>
     <string name="clock_layout_elegant_analog">ساعت آنالوگ زیبا</string>
     <string name="clock_layout_mirror_text">متن آینه ای</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">رنگین کمان</string>
     <string name="decoration_style_rust">زنگ زدگی</string>
-    <string name="decoration_weather_icon_size">اندازه نماد آب و هوا</string>
     <string name="delete">حذف کنید</string>
     <string name="dialog_message_already_owned">این مورد قبلا خریداری شده است.</string>
     <string name="dialog_message_pending_purchase">خرید شما هنوز توسط Google Play تایید نشده است.</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">ارسال اطلاعات برنامه از طریق ایمیل</string>
     <string name="export_preferences_file">تنظیمات را به فایل صادر کنید</string>
     <string name="flashlight">چراغ قوه</string>
-    <string name="forecast">پیش بینی آب و هوا</string>
     <string name="frequently_asked_questions">سوالات متداول</string>
     <string name="gift_for_donors">هدیه برای اهدای شما</string>
     <string name="hand_shape_arc">قوس</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">تنظیمات با موفقیت وارد شد.</string>
     <string name="inner_circle_radius">شعاع دایره داخلی</string>
     <string name="length">طول</string>
-    <string name="location_time">زمان موقعیت</string>
     <string name="mailing_list">لیست پستی عمومی</string>
     <string name="manage_permissions">مجوزها را مدیریت کنید</string>
     <string name="maxBrightness">حداکثر نور صفحه</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">رومی</string>
     <string name="numbers">اعداد</string>
     <string name="only_animate_when_charging">پویانمایی فقط هنگام شارژ</string>
-    <string name="open_weather_map_api_key">کلید OpenWeatherMap API</string>
-    <string name="open_weather_map_api_key_summary">کلید API خود را برای OpenWeatherMap وارد کنید. یکی را در openweathermap.org دریافت کنید</string>
     <string name="options_stop_alarms_error_min_one">لطفا حداقل یک ژست را انتخاب کنید.</string>
     <string name="options_stop_alarms_long_press">فشار طولانی</string>
     <string name="options_stop_alarms_slider">لغزنده</string>
@@ -287,33 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">جلوه ذرات</string>
     <string name="permission_request">درخواست مجوز</string>
-    <string name="permission_request_location_mode">حالت موقعیت مکانی فعال در حال حاضر امکان اسکن مکان فعلی را نمی دهد.</string>
     <string name="permission_request_overlays">اجازه نمایش روی همه برنامه‌ها داده نمی‌شود. لطفا همین الان این اجازه را بدهید!</string>
     <string name="permission_request_post_notifications">لطفاً اجازه ارسال اعلان‌ها را بدهید.</string>
     <string name="permission_request_storage">اجازه دسترسی به فضای ذخیره سازی داده نشد.</string>
     <string name="persistent_battery_value_while_charging">نشانگر مداوم وضعیت باطری</string>
     <string name="persistent_battery_value_while_charging_summary">وضعیت باطری را طی شارژ کردن به طور مداوم نشان بده</string>
-    <string name="pollen_alder">توسکا</string>
-    <string name="pollen_ambrosia">آمبروزیا</string>
-    <string name="pollen_ash">خاکستر</string>
-    <string name="pollen_birch">توس</string>
-    <string name="pollen_grass">چمن</string>
-    <string name="pollen_hazelnut">فندق</string>
-    <string name="pollen_mugwort">ماگورت</string>
-    <string name="pollen_rye">چاودار</string>
     <string name="play_notification_sounds">اجازه دادن به پخش صداهای اعلان</string>
     <string name="power_source">منبع برق</string>
     <string name="preferences">ترجیحات</string>
     <string name="prev">قبلی</string>
     <string name="preview">پیش نمایش</string>
-    <string name="product_description_weather">ارتقاء شامل
-است
-- یک خط وضعیت آب و هوا که در زیر ساعت نشان داده شده است
-- پیش بینی آب و هوا
-- صفحه های ساعت بیشتر</string>
     <string name="product_name_donation">اهداء</string>
     <string name="product_name_pro">نسخه کامل</string>
-    <string name="product_name_subscription">اشتراک یک ساله</string>
     <string name="radio">رادیو</string>
     <string name="radio_connecting">اتصال</string>
     <string name="radio_muting">بی صدا کردن تبلیغات</string>
@@ -400,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">دسترسی داده شد</string>
     <string name="showNotificationsAccessNotGranted">دسترسی داده نشد!</string>
     <string name="showNotificationsAlertText">برای نمایش اعلان‌ها باید دسترسی به اعلان داده شود.</string>
-    <string name="showPollen">شاخص خطر گرده</string>
-    <string name="showPollenIndex">سطح استرس</string>
-    <string name="showPollenIndex0">هیچ کدام</string>
-    <string name="showPollenIndex1">هیچکدام به پایین</string>
-    <string name="showPollenIndex2">پایین</string>
-    <string name="showPollenIndex3">کم تا متوسط</string>
-    <string name="showPollenIndex4">متوسط</string>
-    <string name="showPollenIndex5">متوسط به بالا</string>
-    <string name="showPollenIndex6">بالا</string>
-    <string name="showPollenNoData">هیچ داده ای برای این منطقه وجود ندارد. شاخص خطر گرده فقط برای مکان های آلمانی موجود است.</string>
-    <string name="showPollenSummary">فقط برای مکان های آلمانی موجود است</string>
     <string name="show_alarm">نمایش آلارم ها</string>
-    <string name="show_apparent_temperature">شامل دمای ظاهری</string>
     <string name="show_calendar_events">برجسته کردن رویدادها</string>
     <string name="show_date">نمایش تاریخ</string>
     <string name="show_divider">نمایش تقسیم کننده</string>
     <string name="show_second_hand">دست دوم را نشان می دهد</string>
     <string name="show_seconds">نمایش ثانیه ها</string>
-    <string name="show_temperature">نمایش دما</string>
-    <string name="show_weather">نمایش آب و هوای محلی</string>
-    <string name="show_wind_speed">نمایش سرعت باد</string>
     <string name="sleep_time_dialog_title">تایمر خواب</string>
     <string name="slideshow_center_animated">متحرک</string>
     <string name="slideshow_center_crop">مرزهای محصول</string>
@@ -441,7 +397,6 @@ OR
     <string name="speakTime">هست</string>
     <string name="speakTimeSummary">با فشار دادن طولانی صفحه، زمان فعلی را بیان می کند.</string>
     <string name="speakTimeTitle">زمان فعلی صحبت کنید</string>
-    <string name="speedUnit">واحد سرعت باد</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">با صفحه نمایش بالا</string>
     <string name="standbyEnabledWhileDisconnectedSummary">این ویژگی به سرعت باطری را تخلیه میکند</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">در محدوده زمانی</string>
@@ -456,7 +411,6 @@ OR
     <string name="subscription_renewal_info">تمدید خودکار هر زمان خواستید لغو کنید.</string>
     <string name="suggestions">پیشنهادات</string>
     <string name="suggestions_summary">اگر پیشنهادی برای نسخه های آینده دارید به ما اطلاع دهید.</string>
-    <string name="temperatureUnit">واحد دما</string>
     <string name="text_size">اندازه متن</string>
     <string-array name="themeEntries">
         <item>استاندارد</item>
@@ -506,27 +460,11 @@ OR
     <string name="unit_year">سال</string>
     <string name="unit_years">سالها</string>
     <string name="unlockHint">برای باز کردن قفل، طولانی فشار دهید</string>
-    <string name="upgrade_now">اکنون ارتقا دهید!</string>
     <string name="useAlarmSwipeGesture">تنظیم زنگ از طریق ژست کشیدن انگشت</string>
     <string name="useAlarmSwipeGestureSummary">امکان تنظیم زنگ هشدار جدید با کشیدن انگشت از گوشه پایین سمت چپ.</string>
     <string name="useDeviceLock">قفل دستگاه</string>
     <string name="useDeviceLockDescription">ویژگی قفل صفحه به اجازه سرپرست دستگاه نیاز دارد. به منظور حذف برنامه لطفا این ویژگی را غیرفعال کنید.</string>
     <string name="useDeviceLockExplanation">وقتی برنامه فعال است دستگاه را قفل کنید. به منظور حذف برنامه لطفا این مجوز را لغو کنید.</string>
-    <string name="weather">آب و هوا</string>
-    <string name="weatherProvider">ارائه دهنده آب و هوا</string>
-    <string name="weather_calculation_time">زمان محاسبه آب و هوا</string>
-    <string name="weather_city_id_title">جستوجوی موقعیت</string>
-    <string name="weather_current_location">مکان فعلی</string>
-    <string name="weather_icon">نماد آب و هوا</string>
-    <string name="weather_icon_animated">متحرک (Android 6+)</string>
-    <string name="weather_icon_colored">رنگی</string>
-    <string name="weather_icon_default">پیش فرض</string>
-    <string name="weather_info_title">اطلاعات</string>
-    <string name="weather_sun_rise">طلوع آفتاب</string>
-    <string name="weather_sun_set">غروب آفتاب</string>
-    <string name="wind_direction_flow">جهت جریان باد</string>
-    <string name="wind_direction_icon">آیکون جهت باد</string>
-    <string name="wind_direction_origin">جهت مبدأ باد</string>
     <string name="weekdays">روزهای هفته</string>
     <string name="width">عرض</string>
 </resources>

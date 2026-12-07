@@ -18,7 +18,6 @@
 
 package de.jbio.radiowecker.services;
 
-import android.annotation.SuppressLint;
 import android.app.Notification;
 import android.app.PendingIntent;
 import android.app.Service;
@@ -31,7 +30,6 @@ import android.util.Log;
 
 import androidx.annotation.Nullable;
 import androidx.core.app.NotificationCompat;
-import androidx.core.app.NotificationManagerCompat;
 
 import de.jbio.radiowecker.Config;
 import de.jbio.radiowecker.NightDreamActivity;
@@ -41,7 +39,6 @@ import de.jbio.radiowecker.Utility;
 import de.jbio.radiowecker.receivers.PowerConnectionReceiver;
 import de.jbio.radiowecker.receivers.ScreenReceiver;
 import de.jbio.radiowecker.receivers.StopServiceReceiver;
-import de.jbio.radiowecker.openweathermapapi.models.WeatherEntry;
 
 
 public class ScreenWatcherService extends Service {
@@ -81,47 +78,11 @@ public class ScreenWatcherService extends Service {
         powerConnectionReceiver = PowerConnectionReceiver.register(this);
     }
 
-    public static void updateNotification(Context context, WeatherEntry weatherEntry, int temperatureUnit) {
-        if (ScreenWatcherService.isRunning) {
-            if (weatherEntry != null ) {
-                Settings settings = new Settings(context);
-                String title = String.format(
-                        "%s | %s",
-                        weatherEntry.formatTemperatureText(
-                                temperatureUnit, settings.showApparentTemperature),
-                        weatherEntry.cityName
-                );
-                String desc = weatherEntry.description;
-                ScreenWatcherService.updateNotification(context, title, desc,
-                        weatherEntry.timestamp * 1000, R.drawable.ic_cloud);
-            } else {
-                Notification note = buildDefaultNotification(context);
-                updateNotification(context, note);
-            }
-        }
-    }
-
     private static Notification buildDefaultNotification(Context context) {
         String title = context.getString(R.string.app_name);
         String text = context.getString(R.string.backgroundServiceNotificationText);
         long now = System.currentTimeMillis();
         return buildNotification(context, title, text, now, R.drawable.ic_expert);
-    }
-
-    public static void updateNotification(Context context, String title, String text,
-                                          long when, int iconId) {
-        Notification note = buildNotification(context, title, text, when, iconId);
-        updateNotification(context, note);
-    }
-
-    @SuppressLint("MissingPermission")
-    public static void updateNotification(Context context, Notification notification) {
-        NotificationManagerCompat mNotificationManager = NotificationManagerCompat.from(context);
-        try {
-            mNotificationManager.notify(Config.NOTIFICATION_ID_FOREGROUND_SERVICES, notification);
-        } catch (SecurityException e) {
-            Log.e(TAG, "Missing notification permission", e);
-        }
     }
 
     private static Notification buildNotification(Context context, String title, String text,

@@ -21,7 +21,6 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
 
     <!-- Dangerous and Special Permissions: Require runtime user approval -->
-    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
     <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
@@ -170,12 +169,6 @@
             android:configChanges="orientation|keyboard|screenSize"
             android:excludeFromRecents="true"
             android:parentActivityName=".SmartHomeActivity"
-            android:theme="@style/PreferencesTheme" />
-        <activity
-            android:name=".WeatherPreferenceActivity"
-            android:configChanges="orientation|keyboard|screenSize"
-            android:excludeFromRecents="true"
-            android:parentActivityName=".WeatherForecastActivity"
             android:theme="@style/PreferencesTheme" />
 
         <activity
@@ -331,12 +324,6 @@
                 android:resource="@xml/alarm_widget_info" />
         </receiver>
 
-        <activity
-            android:name=".WeatherForecastActivity"
-            android:excludeFromRecents="true"
-            android:label="@string/forecast"
-            android:parentActivityName=".NightDreamActivity"
-            android:theme="@style/SecondaryActivityTheme" />
         <activity
             android:name=".SetAlarmClockActivity"
             android:configChanges="keyboardHidden|orientation|screenSize"

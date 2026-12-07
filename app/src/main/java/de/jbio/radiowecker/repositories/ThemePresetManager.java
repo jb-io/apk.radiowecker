@@ -23,7 +23,6 @@ import android.content.SharedPreferences;
 import android.graphics.Color;
 import android.util.Log;
 
-import de.jbio.radiowecker.BuildConfig;
 import de.jbio.radiowecker.PurchaseManager;
 import de.jbio.radiowecker.Settings;
 import de.jbio.radiowecker.Utility;
@@ -387,7 +386,6 @@ public class ThemePresetManager {
             "timeFormat",
             "textureId",
             "glowRadius",
-            "weatherIconSizeFactor",
             "showDivider",
             "showSeconds",
             "showCalendarEvents",
@@ -571,7 +569,7 @@ public class ThemePresetManager {
                 SharedPreferences.Editor editor = sp.edit();
 
                 // Remove only the theme keys. Keys missing in the snapshot fall back to their
-                // defaults; everything else (alarms, radio, weather, purchases, ...) stays as is.
+                // defaults; everything else (alarms, radio, purchases, ...) stays as is.
                 for (String existingKey : new ArrayList<>(sp.getAll().keySet())) {
                     if (isThemeKey(prefName, existingKey)) {
                         editor.remove(existingKey);

@@ -204,16 +204,6 @@ vi - Phong Nguyen"/>
 
         <Preference
             app:iconSpaceReserved="false"
-            app:key="about_meteocons"
-            app:summary="by Alessio Atzeni"
-            app:title="Meteocons Font">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="http://www.alessioatzeni.com/meteocons/"/>
-        </Preference>
-
-        <Preference
-            app:iconSpaceReserved="false"
             app:key="about_7segment"
             app:summary="by Jan Bobrowski"
             app:title="7-Segment Digital Font">
@@ -334,16 +324,6 @@ vi - Phong Nguyen"/>
                 android:data="https://github.com/shred/commons-suncalc/tree/v2"
                 />
         </Preference>
-        <Preference
-            app:iconSpaceReserved="false"
-            app:key="about_commons_suncalc"
-            app:summary="based on AMCHARTS"
-            app:title="animated weather icons">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://www.amcharts.com/free-animated-svg-weather-icons/"
-                />
-        </Preference>
 
         <Preference
             app:iconSpaceReserved="false"
@@ -358,90 +338,6 @@ vi - Phong Nguyen"/>
 
     </PreferenceCategory>
 
-    <PreferenceCategory
-        app:iconSpaceReserved="false"
-        app:title="Pollen exposure icons">
-        <Preference
-            app:iconSpaceReserved="true"
-            app:icon="@drawable/ic_ash"
-            app:key="about_flaticon_ash"
-            app:title="Icon made by Freepik from FlatIcon"
-            app:summary="flaticon.com">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://www.flaticon.com/free-icon/american-mountain-ash_105468" />
-        </Preference>
-        <Preference
-            app:iconSpaceReserved="true"
-            app:icon="@drawable/ic_rye"
-            app:key="about_flaticon_rye"
-            app:title="Icon made by Freepik from FlatIcon"
-            app:summary="flaticon.com">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://www.flaticon.com/free-icon/rye_99058" />
-        </Preference>
-        <Preference
-            app:iconSpaceReserved="true"
-            app:icon="@drawable/ic_alder"
-            app:key="about_flaticon_alder"
-            app:title="Icon made by Freepik from FlatIcon"
-            app:summary="flaticon.com">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://www.flaticon.com/free-icon/alder_577440" />
-        </Preference>
-        <Preference
-            app:iconSpaceReserved="true"
-            app:icon="@drawable/ic_birch"
-            app:key="about_flaticon_birch"
-            app:title="Icon made by Freepik from FlatIcon"
-            app:summary="flaticon.com">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://www.flaticon.com/free-icon/birch_577469" />
-        </Preference>
-        <Preference
-            app:iconSpaceReserved="true"
-            app:icon="@drawable/ic_ambrosia"
-            app:key="about_flaticon_ambrosia"
-            app:title="Icon made by Freepik from FlatIcon"
-            app:summary="flaticon.com">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://www.flaticon.com/free-icon/leaf_859256"/>
-        </Preference>
-        <Preference
-            app:iconSpaceReserved="true"
-            app:icon="@drawable/ic_grass"
-            app:key="about_flaticon_grass"
-            app:title="Icon made by Freepik from FlatIcon"
-            app:summary="flaticon.com">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://www.flaticon.com/free-icon/grass_2950452"/>
-        </Preference>
-        <Preference
-            app:iconSpaceReserved="true"
-            app:icon="@drawable/ic_hazelnut"
-            app:key="about_flaticon_hazelnut"
-            app:title="Icon made by Freepik from FlatIcon"
-            app:summary="flaticon.com">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://www.flaticon.com/free-icon/hazelnut_2591373" />
-        </Preference>
-        <Preference
-            app:iconSpaceReserved="true"
-            app:icon="@drawable/ic_mugwort"
-            app:key="about_flaticon_mugwort"
-            app:title="Icon made by Smashicons from FlatIcon"
-            app:summary="flaticon.com">
-            <intent
-                android:action="android.intent.action.VIEW"
-                android:data="https://www.flaticon.com/de/kostenloses-icon/rosmarin_1237579"/>
-        </Preference>
-    </PreferenceCategory>
 
 
 </PreferenceScreen>

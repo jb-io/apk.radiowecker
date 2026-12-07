@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">Sobre</string>
-    <string name="action_change">Canviar</string>
     <string name="action_skip">Passa</string>
     <string name="action_snooze">Snooze</string>
     <string name="action_stop">Atura</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">Aturar el servei en segon pla desactivarà l\'inici automàtic i el mode d\'espera. Procedir?</string>
     <string name="backgroundServiceDialogTitle">Atura el servei en segon pla</string>
     <string name="backgroundServiceNotificationText">S\'està executant el servei de fons.</string>
-    <string name="backgroundServiceNotificationTextLocation">L\'actualització de la ubicació està en curs.</string>
     <string name="backgroundServiceNotificationTextNightMode">El servei de mode nocturn s\'està executant.</string>
     <string name="background_auto_accent_color">Selecció automàtica de colors</string>
     <string name="background_auto_accent_summary">Seleccioneu automàticament un color d\'accent adequat.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">Brillantor</string>
     <string name="brightness_night_mode">Brillantor en mode nocturn</string>
     <string name="brightness_offset">Compensació de brillantor</string>
-    <string name="brightsky_conditions_dry">sec</string>
-    <string name="brightsky_conditions_fog">boira</string>
-    <string name="brightsky_conditions_hail">calamarsa</string>
-    <string name="brightsky_conditions_rain">pluja</string>
-    <string name="brightsky_conditions_sleet">nevisc</string>
-    <string name="brightsky_conditions_snow">neu</string>
-    <string name="brightsky_conditions_thunderstorm">tempesta</string>
     <string name="bug">Informar d\'un error</string>
     <string name="bug_summary">Si us plau, fes-nos saber si alguna cosa ha anat malament.</string>
     <string name="buy">Compra</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">rellotge digital amb calendari</string>
     <string name="clock_layout_digit_analog">rellotge analògic amb dígits</string>
     <string name="clock_layout_digital">rellotge digital</string>
-    <string name="clock_layout_digital2">rellotge digital amb temps</string>
-    <string name="clock_layout_digital3">rellotge digital amb temps (2)</string>
+    <string name="clock_layout_digital2">rellotge digital (2)</string>
+    <string name="clock_layout_digital3">rellotge digital (3)</string>
     <string name="clock_layout_digital_flip">rellotge digital giratori</string>
     <string name="clock_layout_elegant_analog">elegant rellotge analògic</string>
     <string name="clock_layout_mirror_text">Text mirall</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">Arc de Sant Martí</string>
     <string name="decoration_style_rust">Rovell</string>
-    <string name="decoration_weather_icon_size">Mida de la icona del temps</string>
     <string name="delete">esborrar</string>
     <string name="dialog_message_already_owned">Aquest article ja estava comprat.</string>
     <string name="dialog_message_pending_purchase">Google Play encara no ha confirmat la teva compra.</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">Envia informació de l\'aplicació per correu electrònic</string>
     <string name="export_preferences_file">Exporta la configuració al fitxer</string>
     <string name="flashlight">Llanterna</string>
-    <string name="forecast">Previsió meteorològica</string>
     <string name="frequently_asked_questions">preguntes freqüents</string>
     <string name="gift_for_donors">Regal per la teva donació</string>
     <string name="hand_shape_arc">Arc</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">La configuració s\'ha importat correctament.</string>
     <string name="inner_circle_radius">Radi del cercle interior</string>
     <string name="length">Longitud</string>
-    <string name="location_time">hora de localització</string>
     <string name="mailing_list">Llista de correu pública</string>
     <string name="manage_permissions">Gestionar els permisos</string>
     <string name="maxBrightness">Màxima brillantor de la pantalla</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">romà</string>
     <string name="numbers">Nombres</string>
     <string name="only_animate_when_charging">Anima només en carregar</string>
-    <string name="open_weather_map_api_key">Clau de l\'API OpenWeatherMap</string>
-    <string name="open_weather_map_api_key_summary">Introduïu la vostra clau API per a OpenWeatherMap. Obteniu-ne un a openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Seleccioneu almenys un gest.</string>
     <string name="options_stop_alarms_long_press">premsa llarga</string>
     <string name="options_stop_alarms_slider">lliscador</string>
@@ -287,32 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Efecte de partícules</string>
     <string name="permission_request">Sol·licitud de permís</string>
-    <string name="permission_request_location_mode">El mode d\'ubicació activat actualment no permet escanejar la ubicació actual.</string>
     <string name="permission_request_overlays">No es concedeix el permís per mostrar-se a totes les aplicacions. Si us plau, concediu aquest permís ara!</string>
     <string name="permission_request_post_notifications">Doneu permís per publicar notificacions.</string>
     <string name="permission_request_storage">No s\'ha concedit el permís per accedir a l\'emmagatzematge.</string>
     <string name="persistent_battery_value_while_charging">Estat persistent de la bateria</string>
     <string name="persistent_battery_value_while_charging_summary">Mostra l\'estat de la bateria de manera permanent mentre es carrega.</string>
-    <string name="pollen_alder">Vern</string>
-    <string name="pollen_ambrosia">Ambrosia</string>
-    <string name="pollen_ash">Ash</string>
-    <string name="pollen_birch">Bedoll</string>
-    <string name="pollen_grass">Herba</string>
-    <string name="pollen_hazelnut">Avellana</string>
-    <string name="pollen_mugwort">Artemisia</string>
-    <string name="pollen_rye">Sègol</string>
     <string name="play_notification_sounds">Permetre reproduir sons de notificació</string>
     <string name="power_source">font d\'energia</string>
     <string name="preferences">Preferències</string>
     <string name="prev">anterior</string>
     <string name="preview">Vista prèvia</string>
-    <string name="product_description_weather">Una actualització inclou
-: una línia d\'estat del temps que es mostra a sota del rellotge
-- una previsió meteorològica
-: més esferes de rellotge</string>
     <string name="product_name_donation">Donació</string>
     <string name="product_name_pro">Versió completa</string>
-    <string name="product_name_subscription">subscripció d\'un any</string>
     <string name="radio">Ràdio</string>
     <string name="radio_connecting">connectant</string>
     <string name="radio_muting">silenciar anuncis</string>
@@ -399,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Accés concedit</string>
     <string name="showNotificationsAccessNotGranted">Accés no concedit!</string>
     <string name="showNotificationsAlertText">S\'ha de concedir l\'accés a les notificacions per mostrar les notificacions.</string>
-    <string name="showPollen">Índex de risc de pol·len</string>
-    <string name="showPollenIndex">Nivell d\'estrès</string>
-    <string name="showPollenIndex0">cap</string>
-    <string name="showPollenIndex1">cap a baix</string>
-    <string name="showPollenIndex2">baix</string>
-    <string name="showPollenIndex3">baixa a moderada</string>
-    <string name="showPollenIndex4">moderada</string>
-    <string name="showPollenIndex5">moderada a alta</string>
-    <string name="showPollenIndex6">alt</string>
-    <string name="showPollenNoData">No hi ha dades per a aquesta zona. L\'índex de risc de pol·len només està disponible per a ubicacions alemanyes.</string>
-    <string name="showPollenSummary">només disponible per a ubicacions alemanyes</string>
     <string name="show_alarm">Mostra les alarmes</string>
-    <string name="show_apparent_temperature">inclou la temperatura aparent</string>
     <string name="show_calendar_events">Destacar esdeveniments</string>
     <string name="show_date">Mostra la data</string>
     <string name="show_divider">Mostra el divisor</string>
     <string name="show_second_hand">mostrar de segona mà</string>
     <string name="show_seconds">Mostra els segons</string>
-    <string name="show_temperature">Mostra la temperatura</string>
-    <string name="show_weather">Mostra el temps local</string>
-    <string name="show_wind_speed">Mostra la velocitat del vent</string>
     <string name="sleep_time_dialog_title">Temporitzador de son</string>
     <string name="slideshow_center_animated">animat</string>
     <string name="slideshow_center_crop">vores de cultiu</string>
@@ -440,7 +397,6 @@ OR
     <string name="speakTime">Ho és</string>
     <string name="speakTimeSummary">Parla l\'hora actual en prémer llargament la pantalla.</string>
     <string name="speakTimeTitle">Parla l\'hora actual</string>
-    <string name="speedUnit">Unitat de velocitat del vent</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">amb la pantalla amunt</string>
     <string name="standbyEnabledWhileDisconnectedSummary">Aquesta funció esgota ràpidament la bateria!</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">dins del interval de temps</string>
@@ -455,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Renovació automàtica. Cancel·la en qualsevol moment.</string>
     <string name="suggestions">Suggeriments</string>
     <string name="suggestions_summary">Feu-nos saber si teniu suggeriments per a les properes versions.</string>
-    <string name="temperatureUnit">Unitat de temperatura</string>
     <string name="text_size">Mida del text</string>
     <string-array name="themeEntries">
         <item>Estàndard</item>
@@ -505,27 +460,11 @@ OR
     <string name="unit_year">Any</string>
     <string name="unit_years">Anys</string>
     <string name="unlockHint">Premeu llargament per desbloquejar</string>
-    <string name="upgrade_now">Actualitza ara!</string>
     <string name="useAlarmSwipeGesture">Estableix l\'alarma amb el gest de lliscar</string>
     <string name="useAlarmSwipeGestureSummary">Permet establir una alarma nova fent lliscar el dit des de la cantonada inferior esquerra.</string>
     <string name="useDeviceLock">Bloqueja el dispositiu</string>
     <string name="useDeviceLockDescription">La funció de bloqueig de pantalla necessita el permís de l\'administrador del dispositiu. Per desinstal·lar l\'aplicació, desactiveu aquesta funció.</string>
     <string name="useDeviceLockExplanation">Bloqueja el dispositiu mentre l\'aplicació està activa. Per desinstal·lar l\'aplicació, revoca aquest permís.</string>
-    <string name="weather">El temps</string>
-    <string name="weatherProvider">Proveïdor meteorològic</string>
-    <string name="weather_calculation_time">temps de càlcul del temps</string>
-    <string name="weather_city_id_title">Cerca la ubicació</string>
-    <string name="weather_current_location">Ubicació actual</string>
-    <string name="weather_icon">Icona del temps</string>
-    <string name="weather_icon_animated">Animat (Android 6+)</string>
-    <string name="weather_icon_colored">De colors</string>
-    <string name="weather_icon_default">Per defecte</string>
-    <string name="weather_info_title">Informació</string>
-    <string name="weather_sun_rise">Sortida del sol</string>
-    <string name="weather_sun_set">Posta de sol</string>
-    <string name="wind_direction_flow">Direcció del flux del vent</string>
-    <string name="wind_direction_icon">Icona de direcció del vent</string>
-    <string name="wind_direction_origin">Direcció d\'origen del vent</string>
     <string name="weekdays">dies laborables</string>
     <string name="width">Amplada</string>
 </resources>

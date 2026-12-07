@@ -14,18 +14,6 @@
         app:flexWrap="nowrap"
         app:justifyContent="space_between">
 
-        <de.jbio.radiowecker.ui.WeatherLayout
-            xmlns:weather="weather"
-            android:id="@+id/weatherLayout"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center"
-            android:visibility="gone"
-            android:layout_marginEnd="6dp"
-            app:layout_flexBasisPercent="15%"
-            weather:content="icon|temperature"
-            weather:orientation="vertical"/>
-
         <com.google.android.flexbox.FlexboxLayout
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
@@ -101,37 +89,8 @@
                 custom:fontPath="fonts/roboto_light.ttf"
                 custom:format12Hr="dd. MMMM yyyy"
                 custom:format24Hr="dd. MMMM yyyy" />
-
         </com.google.android.flexbox.FlexboxLayout>
-
-        <de.jbio.radiowecker.ui.WeatherLayout
-            xmlns:weather="weather"
-            android:id="@+id/weatherLayout2"
-            android:layout_width="wrap_content"
-            android:layout_height="match_parent"
-            android:layout_gravity="center"
-            android:layout_marginStart="6dp"
-            android:visibility="gone"
-            app:layout_flexBasisPercent="15%"
-            weather:content="wind"
-            weather:orientation="vertical" />
     </com.google.android.flexbox.FlexboxLayout>
-
-    <de.jbio.radiowecker.ui.WeatherLayout
-        xmlns:weather="weather"
-        android:id="@+id/weatherLayout3"
-        android:layout_gravity="center"
-        android:layout_height="wrap_content"
-        android:layout_width="wrap_content"
-        android:visibility="gone"
-        weather:content="location"
-        />
-
-    <androidx.constraintlayout.widget.ConstraintLayout
-        android:id="@+id/pollen_container"
-        android:layout_width="match_parent"
-        android:layout_height="30dp">
-    </androidx.constraintlayout.widget.ConstraintLayout>
 
     <!--
         Notifications
@@ -150,5 +109,4 @@
         android:layout_width="match_parent"
         android:layout_height="24dp"
         android:layout_marginTop="2dp" />
-
 </LinearLayout>

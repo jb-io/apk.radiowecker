@@ -25,10 +25,9 @@ import android.view.View;
 
 import androidx.exifinterface.media.ExifInterface;
 
-import de.jbio.radiowecker.Utility;
 import de.jbio.radiowecker.databinding.ExifViewBinding;
-import de.jbio.radiowecker.openweathermapapi.GeocoderApi;
-import de.jbio.radiowecker.openweathermapapi.models.City;
+import de.jbio.radiowecker.geocoder.GeocoderApi;
+import de.jbio.radiowecker.geocoder.City;
 
 import java.io.File;
 import java.io.IOException;

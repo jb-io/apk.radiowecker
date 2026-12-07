@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">Despre</string>
-    <string name="action_change">Schimba</string>
     <string name="action_skip">Treci peste</string>
     <string name="action_snooze">Amânare</string>
     <string name="action_stop">Stop</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">Oprirea serviciului de fundal va dezactiva pornirea automată și modul de așteptare. Continui?</string>
     <string name="backgroundServiceDialogTitle">Opriți serviciul de fundal</string>
     <string name="backgroundServiceNotificationText">Serviciul de fundal rulează.</string>
-    <string name="backgroundServiceNotificationTextLocation">Actualizarea locației este în curs.</string>
     <string name="backgroundServiceNotificationTextNightMode">Serviciul în modul noapte rulează.</string>
     <string name="background_auto_accent_color">Selectarea automată a culorilor</string>
     <string name="background_auto_accent_summary">Selectați automat o culoare de accent adecvată.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">Iluminare</string>
     <string name="brightness_night_mode">Luminozitate în modul noapte</string>
     <string name="brightness_offset">Limita de iluminare</string>
-    <string name="brightsky_conditions_dry">uscat</string>
-    <string name="brightsky_conditions_fog">ceaţă</string>
-    <string name="brightsky_conditions_hail">grindină</string>
-    <string name="brightsky_conditions_rain">ploaie</string>
-    <string name="brightsky_conditions_sleet">lapoviţă</string>
-    <string name="brightsky_conditions_snow">zăpadă</string>
-    <string name="brightsky_conditions_thunderstorm">furtună</string>
     <string name="bug">Raportați o eroare</string>
     <string name="bug_summary">Vă rugăm să ne anunțați dacă ceva a mers prost.</string>
     <string name="buy">Cumpara</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">ceas digital cu calendar</string>
     <string name="clock_layout_digit_analog">Ceas analog cu cifre</string>
     <string name="clock_layout_digital">Ceas digital</string>
-    <string name="clock_layout_digital2">ceas digital cu vremea</string>
-    <string name="clock_layout_digital3">ceas digital cu vreme (2)</string>
+    <string name="clock_layout_digital2">Ceas digital (2)</string>
+    <string name="clock_layout_digital3">Ceas digital (3)</string>
     <string name="clock_layout_digital_flip">ceas digital cu flip</string>
     <string name="clock_layout_elegant_analog">Ceas analog elegant</string>
     <string name="clock_layout_mirror_text">Text în oglindă</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">Curcubeu</string>
     <string name="decoration_style_rust">Rugini</string>
-    <string name="decoration_weather_icon_size">Dimensiunea pictogramei meteo</string>
     <string name="delete">Sterge</string>
     <string name="dialog_message_already_owned">Acest articol a fost deja cumpărat.</string>
     <string name="dialog_message_pending_purchase">Achiziția dvs. nu a fost încă confirmată de Google Play.</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">Trimiteți informații despre aplicație prin e-mail</string>
     <string name="export_preferences_file">Exportați setările în fișier</string>
     <string name="flashlight">Lanternă</string>
-    <string name="forecast">Prognoza meteo</string>
     <string name="frequently_asked_questions">întrebări frecvente</string>
     <string name="gift_for_donors">Cadou pentru donația ta</string>
     <string name="hand_shape_arc">Arc</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">Setările au fost importate cu succes.</string>
     <string name="inner_circle_radius">Raza cercului interior</string>
     <string name="length">Lungime</string>
-    <string name="location_time">Timp - locatie</string>
     <string name="mailing_list">Lista publică de corespondență</string>
     <string name="manage_permissions">Gestionați permisiunile</string>
     <string name="maxBrightness">Luminozitatea maximă a ecranului</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">român</string>
     <string name="numbers">Numerele</string>
     <string name="only_animate_when_charging">Animează doar la încărcare</string>
-    <string name="open_weather_map_api_key">Cheia API OpenWeatherMap</string>
-    <string name="open_weather_map_api_key_summary">Introduceți cheia dvs. API pentru OpenWeatherMap. Obțineți unul la openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Selectați cel puțin un gest.</string>
     <string name="options_stop_alarms_long_press">apăsare lungă</string>
     <string name="options_stop_alarms_slider">glisor</string>
@@ -287,32 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Efect de particule</string>
     <string name="permission_request">Cerere de permisiune</string>
-    <string name="permission_request_location_mode">Modul locație activat în prezent nu permite scanarea locației curente.</string>
     <string name="permission_request_overlays">Permisiunea de afișare peste toate aplicațiile nu este acordată. Vă rugăm să acordați această permisiune acum!</string>
     <string name="permission_request_post_notifications">Vă rugăm să acordați permisiunea de a posta notificări.</string>
     <string name="permission_request_storage">Permisiunea de acces la stocare nu a fost acordată.</string>
     <string name="persistent_battery_value_while_charging">Status baterie permanent</string>
     <string name="persistent_battery_value_while_charging_summary">Afişare status baterie permanent în timpul încărcării</string>
-    <string name="pollen_alder">Arin</string>
-    <string name="pollen_ambrosia">Ambrozie</string>
-    <string name="pollen_ash">Frasin</string>
-    <string name="pollen_birch">mesteacăn</string>
-    <string name="pollen_grass">Iarbă</string>
-    <string name="pollen_hazelnut">alune</string>
-    <string name="pollen_mugwort">Aromă</string>
-    <string name="pollen_rye">Secară</string>
     <string name="play_notification_sounds">Permite redarea sunetelor de notificare</string>
     <string name="power_source">sursa de alimentare</string>
     <string name="preferences">Preferințe</string>
     <string name="prev">anterior</string>
     <string name="preview">Previzualizare</string>
-    <string name="product_description_weather">Un upgrade include
-- o linie de stare a vremii afișată sub ceas
-- o prognoză meteo
-- mai multe cadrane de ceas</string>
     <string name="product_name_donation">Donare</string>
     <string name="product_name_pro">Versiune completă</string>
-    <string name="product_name_subscription">abonament de un an</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">conectarea</string>
     <string name="radio_muting">dezactivarea reclamelor</string>
@@ -399,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Accesul acordat</string>
     <string name="showNotificationsAccessNotGranted">Accesul nu este permis!</string>
     <string name="showNotificationsAlertText">Accesul la notificări trebuie să fie acordat pentru a afișa notificările.</string>
-    <string name="showPollen">Indicele riscului de polen</string>
-    <string name="showPollenIndex">Nivelul de stres</string>
-    <string name="showPollenIndex0">nici unul</string>
-    <string name="showPollenIndex1">niciunul la scăzut</string>
-    <string name="showPollenIndex2">scăzut</string>
-    <string name="showPollenIndex3">scăzut spre moderat</string>
-    <string name="showPollenIndex4">moderat</string>
-    <string name="showPollenIndex5">moderată spre mare</string>
-    <string name="showPollenIndex6">ridicat</string>
-    <string name="showPollenNoData">Nu există date pentru această zonă. Indicele riscului de polen este disponibil numai pentru locațiile germane.</string>
-    <string name="showPollenSummary">disponibil numai pentru locațiile germane</string>
     <string name="show_alarm">Afișați alarmele</string>
-    <string name="show_apparent_temperature">includ temperatura aparentă</string>
     <string name="show_calendar_events">Evidențiați evenimente</string>
     <string name="show_date">Arata data</string>
     <string name="show_divider">Arată separator</string>
     <string name="show_second_hand">arată mâna a doua</string>
     <string name="show_seconds">Arată secunde</string>
-    <string name="show_temperature">Temperatura</string>
-    <string name="show_weather">Arata vremea locala</string>
-    <string name="show_wind_speed">Viteza vântului</string>
     <string name="sleep_time_dialog_title">Cronometru de somn</string>
     <string name="slideshow_center_animated">animat</string>
     <string name="slideshow_center_crop">marginile de cultură</string>
@@ -440,7 +397,6 @@ OR
     <string name="speakTime">Este</string>
     <string name="speakTimeSummary">Spune ora curentă la apăsarea lungă a ecranului.</string>
     <string name="speakTimeTitle">Spune ora curentă</string>
-    <string name="speedUnit">Unitate viteza vântului</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">cu ecranul sus</string>
     <string name="standbyEnabledWhileDisconnectedSummary">Această funcție îți consumă rapid bateria!</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">în intervalul de timp</string>
@@ -455,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Se reînnoiește automat. Anulați oricând.</string>
     <string name="suggestions">Sugestii</string>
     <string name="suggestions_summary">Anunțați-ne dacă aveți sugestii pentru versiunile viitoare.</string>
-    <string name="temperatureUnit">Unitate temperatura</string>
     <string name="text_size">Dimensiunea textului</string>
     <string-array name="themeEntries">
         <item>Standard</item>
@@ -505,27 +460,11 @@ OR
     <string name="unit_year">An</string>
     <string name="unit_years">ani</string>
     <string name="unlockHint">Apăsați lung pentru a debloca</string>
-    <string name="upgrade_now">Upgrade acum!</string>
     <string name="useAlarmSwipeGesture">Setați alarma prin gest de glisare</string>
     <string name="useAlarmSwipeGestureSummary">Permite setarea unei alarme noi cu o glisare din colțul din stânga jos.</string>
     <string name="useDeviceLock">Blocați dispozitivul</string>
     <string name="useDeviceLockDescription">Funcția de blocare a ecranului necesită permisiunea administratorului dispozitivului. Pentru a dezinstala aplicația, dezactivați această funcție.</string>
     <string name="useDeviceLockExplanation">Blocați dispozitivul în timp ce aplicația este activă. Pentru a dezinstala aplicația, vă rugăm să revocați această permisiune.</string>
-    <string name="weather">Vremea</string>
-    <string name="weatherProvider">Furnizor de vreme</string>
-    <string name="weather_calculation_time">Timpul de calcul al vremii</string>
-    <string name="weather_city_id_title">Cauta Locatie</string>
-    <string name="weather_current_location">Locația actuală</string>
-    <string name="weather_icon">Pictogramă vreme</string>
-    <string name="weather_icon_animated">Animat (Android 6+)</string>
-    <string name="weather_icon_colored">Colorat</string>
-    <string name="weather_icon_default">Implicit</string>
-    <string name="weather_info_title">Informatii</string>
-    <string name="weather_sun_rise">Răsărit de soare</string>
-    <string name="weather_sun_set">Apus de soare</string>
-    <string name="wind_direction_flow">Direcția fluxului de vânt</string>
-    <string name="wind_direction_icon">Pictogramă direcție vânt</string>
-    <string name="wind_direction_origin">Direcția de origine a vântului</string>
     <string name="weekdays">zilele lucrătoare</string>
     <string name="width">Lăţime</string>
 </resources>

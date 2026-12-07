@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">Про додаток</string>
-    <string name="action_change">Змінити</string>
     <string name="action_skip">Пропустити</string>
     <string name="action_snooze">Повторити пізніше</string>
     <string name="action_stop">Вимкнути</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">Зупинка фонової служби вимкне автозапуск та режим очікування. Продовжити?</string>
     <string name="backgroundServiceDialogTitle">Зупинити фонову службу</string>
     <string name="backgroundServiceNotificationText">Фонова служба працює.</string>
-    <string name="backgroundServiceNotificationTextLocation">Виконується оновлення місцезнаходження.</string>
     <string name="backgroundServiceNotificationTextNightMode">Служба нічного режиму працює.</string>
     <string name="background_auto_accent_color">Автоматичний вибір кольору</string>
     <string name="background_auto_accent_summary">Автоматично вибирати відповідний колір акценту.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">Яскравість</string>
     <string name="brightness_night_mode">Яскравість в нічному режимі</string>
     <string name="brightness_offset">Зміщення яскравості</string>
-    <string name="brightsky_conditions_dry">сухо</string>
-    <string name="brightsky_conditions_fog">туман</string>
-    <string name="brightsky_conditions_hail">град</string>
-    <string name="brightsky_conditions_rain">дождь</string>
-    <string name="brightsky_conditions_sleet">мокрий сніг</string>
-    <string name="brightsky_conditions_snow">сніг</string>
-    <string name="brightsky_conditions_thunderstorm">гроза</string>
     <string name="bug">Повідомити про помилку</string>
     <string name="bug_summary">Будь ласка, повідомте нам, якщо щось пішло не так.</string>
     <string name="buy">Купити</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">цифровий годинник з календарем</string>
     <string name="clock_layout_digit_analog">Аналоговий годинник з цифрами</string>
     <string name="clock_layout_digital">цифровий</string>
-    <string name="clock_layout_digital2">цифровий годинник з погодою</string>
-    <string name="clock_layout_digital3">цифровий годинник з погодою (2)</string>
+    <string name="clock_layout_digital2">цифровий (2)</string>
+    <string name="clock_layout_digital3">цифровий (3)</string>
     <string name="clock_layout_digital_flip">цифровий перекидний годинник</string>
     <string name="clock_layout_elegant_analog">Елегпнтний аналоговий годинник</string>
     <string name="clock_layout_mirror_text">Дзеркальний текст</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">Веселка</string>
     <string name="decoration_style_rust">Іржа</string>
-    <string name="decoration_weather_icon_size">Розмір іконки погоди</string>
     <string name="delete">Видалити</string>
     <string name="dialog_message_already_owned">Куплено!</string>
     <string name="dialog_message_pending_purchase">Ваша покупка ще не була підтверджена Google Play.</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">Надіслати інформацію про програму електронною поштою</string>
     <string name="export_preferences_file">Експортувати налаштування у файл</string>
     <string name="flashlight">Ліхтарик</string>
-    <string name="forecast">Прогноз погоди на 5 днів</string>
     <string name="frequently_asked_questions">часті запитання</string>
     <string name="gift_for_donors">Подарунок за вашу пожертву</string>
     <string name="hand_shape_arc">Дуга</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">Налаштування успішно імпортовано.</string>
     <string name="inner_circle_radius">Внутрішній радіус кола</string>
     <string name="length">Довжина</string>
-    <string name="location_time">місцевий час</string>
     <string name="mailing_list">Публічний список розсилки</string>
     <string name="manage_permissions">Керування дозволами</string>
     <string name="maxBrightness">Макс. яскравість екрану</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">Римський</string>
     <string name="numbers">Цифри</string>
     <string name="only_animate_when_charging">Анімація лише під час заряджання</string>
-    <string name="open_weather_map_api_key">API ключ OpenWeatherMap</string>
-    <string name="open_weather_map_api_key_summary">Введіть ваш API ключ для OpenWeatherMap. Отримайте його на openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Будь ласка, виберіть хоча б один жест.</string>
     <string name="options_stop_alarms_long_press">довге натискання</string>
     <string name="options_stop_alarms_slider">повзунок</string>
@@ -287,33 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Ефект частинок</string>
     <string name="permission_request">Запит дозволу</string>
-    <string name="permission_request_location_mode">Поточний увімкнений режим місцезнаходження не дозволяє сканувати поточне місцезнаходження.</string>
     <string name="permission_request_overlays">Дозвіл на показ поверх усіх програм не надано. Будь ласка, надайте цей дозвіл зараз!</string>
     <string name="permission_request_post_notifications">Будь ласка, надайте дозвіл на надсилання сповіщень.</string>
     <string name="permission_request_storage">Дозвіл на доступ до сховища не надано.</string>
     <string name="persistent_battery_value_while_charging">Відображати рівень батареї</string>
     <string name="persistent_battery_value_while_charging_summary">Відображати рівень батареї під час заряджання.</string>
-    <string name="pollen_alder">Вільха</string>
-    <string name="pollen_ambrosia">Амброзія</string>
-    <string name="pollen_ash">Ясен</string>
-    <string name="pollen_birch">Береза</string>
-    <string name="pollen_grass">Трави</string>
-    <string name="pollen_hazelnut">Ліщина</string>
-    <string name="pollen_mugwort">Полин</string>
-    <string name="pollen_rye">Жито</string>
     <string name="play_notification_sounds">Дозволити відтворення звуків сповіщень</string>
     <string name="power_source">джерело живлення</string>
     <string name="preferences">Налаштування</string>
     <string name="prev">Попередній</string>
     <string name="preview">Перегляд</string>
-    <string name="product_description_weather">Оновлення включає\\n
-        \\n- рядок стану погоди під годинником
-        \\n- прогноз погоди
-        \\n- більше циферблатів
-        </string>
     <string name="product_name_donation">Пожертва</string>
     <string name="product_name_pro">Повна версія</string>
-    <string name="product_name_subscription">річна підписка</string>
     <string name="radio">Радіо</string>
     <string name="radio_connecting">підключення</string>
     <string name="radio_muting">вимкнення реклами</string>
@@ -400,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Доступ надано</string>
     <string name="showNotificationsAccessNotGranted">Доступ не надано!</string>
     <string name="showNotificationsAlertText">Для показу сповіщень необхідно надати доступ до сповіщень.</string>
-    <string name="showPollen">Індекс ризику пилку</string>
-    <string name="showPollenIndex">Рівень навантаження</string>
-    <string name="showPollenIndex0">немає</string>
-    <string name="showPollenIndex1">відсутній до низького</string>
-    <string name="showPollenIndex2">низький</string>
-    <string name="showPollenIndex3">від низького до помірного</string>
-    <string name="showPollenIndex4">помірний</string>
-    <string name="showPollenIndex5">від помірного до високого</string>
-    <string name="showPollenIndex6">високий</string>
-    <string name="showPollenNoData">Немає даних для цієї області. Індекс ризику пилку доступний лише для місцевостей Німеччини.</string>
-    <string name="showPollenSummary">доступно лише для місцевостей Німеччини</string>
     <string name="show_alarm">Показувати будильники</string>
-    <string name="show_apparent_temperature">включаючи відчутну температуру</string>
     <string name="show_calendar_events">Виділити події</string>
     <string name="show_date">Відображати дату</string>
     <string name="show_divider">Показати розділювач</string>
     <string name="show_second_hand">показувати секундну стрілку</string>
     <string name="show_seconds">Показувати секунди</string>
-    <string name="show_temperature">Відображати температуру</string>
-    <string name="show_weather">Відображати погоду</string>
-    <string name="show_wind_speed">Відображати швидкість вітру</string>
     <string name="sleep_time_dialog_title">Таймер сну</string>
     <string name="slideshow_center_animated">анімовано</string>
     <string name="slideshow_center_crop">обрізати краї</string>
@@ -441,7 +397,6 @@ OR
     <string name="speakTime">Зараз</string>
     <string name="speakTimeSummary">Озвучує поточний час при довгому натисканні на екран.</string>
     <string name="speakTimeTitle">Озвучувати поточний час</string>
-    <string name="speedUnit">Одиниця швидкості вітру</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">екраном догори</string>
     <string name="standbyEnabledWhileDisconnectedSummary">Ця функція швидко розряджає батарею!</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">протягом часового діапазону</string>
@@ -456,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Автопродовження. Скасування в будь-який час.</string>
     <string name="suggestions">Пропозиції</string>
     <string name="suggestions_summary">Дайте нам знати, якщо у вас є пропозиції щодо майбутніх версій.</string>
-    <string name="temperatureUnit">Одиниця виміру температури</string>
     <string name="text_size">Розмір тексту</string>
     <string-array name="themeEntries">
         <item>Стандартний</item>
@@ -506,27 +460,11 @@ OR
     <string name="unit_year">Рік</string>
     <string name="unit_years">Років</string>
     <string name="unlockHint">Довге натискання для розблокування</string>
-    <string name="upgrade_now">Оновити зараз!</string>
     <string name="useAlarmSwipeGesture">Установити будильник свайпом</string>
     <string name="useAlarmSwipeGestureSummary">Дозволяє встановити новий будильник помахом з нижнього лівого кута.</string>
     <string name="useDeviceLock">Блокувати пристрій</string>
     <string name="useDeviceLockDescription">Функція блокування екрану потребує дозволів адміністратора пристрою. Перед видаленням, будь-ласка, вимкніть цю функцію.</string>
     <string name="useDeviceLockExplanation">Блокувати пристрій, коли увімкнено «Нічний годинник».</string>
-    <string name="weather">Погода</string>
-    <string name="weatherProvider">Постачальник погоди</string>
-    <string name="weather_calculation_time">час за місцем погоди</string>
-    <string name="weather_city_id_title">Пошук місцезнаходження</string>
-    <string name="weather_current_location">Поточне місцезнаходження</string>
-    <string name="weather_icon">Іконка погоди</string>
-    <string name="weather_icon_animated">Анімована (Android 6+)</string>
-    <string name="weather_icon_colored">Кольорова</string>
-    <string name="weather_icon_default">За замовчуванням</string>
-    <string name="weather_info_title">Інформація</string>
-    <string name="weather_sun_rise">Схід сонця</string>
-    <string name="weather_sun_set">Захід сонця</string>
-    <string name="wind_direction_flow">Напрямок потоку вітру</string>
-    <string name="wind_direction_icon">Значок напрямку вітру</string>
-    <string name="wind_direction_origin">Напрямок джерела вітру</string>
     <string name="weekdays">будні</string>
     <string name="width">Ширина</string>
 </resources>

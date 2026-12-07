@@ -53,7 +53,6 @@ import de.jbio.radiowecker.R;
 import de.jbio.radiowecker.Settings;
 import de.jbio.radiowecker.Utility;
 import de.jbio.radiowecker.models.AnalogClockConfig;
-import de.jbio.radiowecker.openweathermapapi.models.WeatherEntry;
 
 import java.io.BufferedReader;
 import java.io.File;
@@ -168,19 +167,8 @@ public class ClockLayoutPreviewPreference extends Preference {
         clockLayout.setScaleFactor(1.f);
         clockLayout.showDate(settings.showDate);
         clockLayout.showCalendarEvents(settings.getShowCalendarEvents(clockLayoutId));
-        clockLayout.setWeatherIconSizeFactor(settings.getWeatherIconSizeFactor(clockLayoutId));
-
-        clockLayout.setTemperature(settings.showTemperature, settings.showApparentTemperature, settings.temperatureUnit);
-        clockLayout.setWindSpeed(settings.showWindSpeed, settings.speedUnit, settings.windDirectionIconMode);
-        clockLayout.setWeatherLocation(false);
-        clockLayout.setWeatherIconMode(settings.weather_icon);
-        clockLayout.showWeather(settings.shallShowWeather());
         clockLayout.setShowNotifications(false);
-        clockLayout.showPollenExposure(false);
         clockLayout.showMediaStyleLayout(false);
-
-        WeatherEntry entry = getWeatherEntry(settings);
-        clockLayout.update(entry, false);
 
         Point size = Utility.getDisplaySize(getContext());
         Configuration config = context.getResources().getConfiguration();
@@ -386,14 +374,6 @@ public class ClockLayoutPreviewPreference extends Preference {
             Log.e(TAG, "Import failed", e);
             Toast.makeText(ctx, "Import failed: invalid file", Toast.LENGTH_SHORT).show();
         }
-    }
-
-    private WeatherEntry getWeatherEntry(Settings settings) {
-        WeatherEntry entry = settings.getWeatherEntry();
-        if (!entry.isValid()) {
-            entry.setFakeData();
-        }
-        return entry;
     }
 
     private void setupPurchaseHint(Settings settings) {

@@ -25,9 +25,6 @@ import android.content.res.Configuration;
 import android.util.Log;
 
 import de.jbio.radiowecker.widget.ClockWidgetProvider;
-import de.jbio.radiowecker.openweathermapapi.CityRequestManager;
-import de.jbio.radiowecker.openweathermapapi.ForecastRequestTask;
-import de.jbio.radiowecker.openweathermapapi.ForecastRequestTaskToday;
 
 /**
  * A global Application instance which notifies widgets to update its content on orientation
@@ -63,12 +60,4 @@ public class NightDreamApplication extends Application {
         // update all widget instances via intent
         ClockWidgetProvider.updateAllWidgets(this);
     }
-
-     @Override
-     public void onTerminate() {
-         super.onTerminate();
-         CityRequestManager.shutdownExecutor();
-         ForecastRequestTask.shutdownExecutor();
-         ForecastRequestTaskToday.shutdownExecutor();
-     }
 }

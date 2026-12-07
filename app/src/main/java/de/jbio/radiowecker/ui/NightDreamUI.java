@@ -72,7 +72,6 @@ import android.widget.RelativeLayout;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.core.app.NotificationCompat;
 import androidx.core.content.ContextCompat;
 
@@ -102,8 +101,6 @@ import de.jbio.radiowecker.ui.background.BackgroundBurnInProtectionHelper;
 import de.jbio.radiowecker.ui.background.ImageViewExtended;
 import de.jbio.radiowecker.ui.background.PulsingStarsOverlayView;
 import de.jbio.radiowecker.ui.background.SnowOverlayView;
-import de.jbio.radiowecker.widget.ClockWidgetProvider;
-import de.jbio.radiowecker.openweathermapapi.models.WeatherEntry;
 import com.google.android.flexbox.FlexboxLayout;
 
 import java.io.File;
@@ -256,8 +253,6 @@ public class NightDreamUI {
 
             hideBatteryView(2000);
             updateClockPosition();
-
-            checkAndClearWeatherEntry();
 
             postDelayed(this, Utility.millisToTimeTick(20000));
         }
@@ -670,7 +665,6 @@ public class NightDreamUI {
         public void run() {
             setupClockLayout();
             setColor();
-            checkAndClearWeatherEntry();
 
             //Update Notifications in ClockLayout
             if (Settings.showNotification(mContext)) {
@@ -905,30 +899,6 @@ public class NightDreamUI {
         }
     }
 
-    private void checkAndClearWeatherEntry() {
-        if (!settings.shallShowWeather()) return;
-        Log.i(TAG, "checkAndClearWeatherEntry()");
-
-        // handle outdated weather data
-        WeatherEntry entry = settings.getWeatherEntry();
-        if (!entry.isValid()) {
-            clockLayout.clearWeather();
-        }
-    }
-
-    private void updatePollenExposure(WeatherEntry entry) {
-        if (settings.shallShowWeather() && settings.showPollen) {
-            ConstraintLayout pollenContainer = clockLayout.findViewById(R.id.pollen_container);
-
-            if (pollenContainer != null) {
-                Log.d(TAG, "pollenCount " + entry.cityName);
-                new PollenExposureUpdate(mContext, pollenContainer).execute(entry);
-            } else {
-                Log.d(TAG, "pollenContainer not found");
-            }
-        }
-    }
-
     public void setupClockLayout() {
         int layoutId = settings.getClockLayoutID(false);
         clockLayout.setLayout(layoutId);
@@ -942,27 +912,15 @@ public class NightDreamUI {
         clockLayout.setDateFormat(settings.dateFormat);
         String timeFormat = settings.getTimeFormat(layoutId);
         clockLayout.setTimeFormat(timeFormat, settings.is24HourFormat());
-        clockLayout.setTemperature(
-                settings.showTemperature, settings.showApparentTemperature, settings.temperatureUnit
-        );
-        clockLayout.setWindSpeed(settings.showWindSpeed, settings.speedUnit, settings.windDirectionIconMode);
-        clockLayout.setWeatherLocation(false);
-        clockLayout.setWeatherIconMode(settings.weather_icon);
 
         clockLayout.setShowDivider(settings.getShowDivider(layoutId));
         clockLayout.setMirrorText(settings.clockLayoutMirrorText);
         clockLayout.showDate(settings.showDate);
         clockLayout.showCalendarEvents(settings.getShowCalendarEvents(layoutId));
-        clockLayout.showWeather(settings.shallShowWeather());
-        clockLayout.setWeatherIconSizeFactor(settings.getWeatherIconSizeFactor(layoutId));
-        clockLayout.showPollenExposure(settings.shallShowWeather() && settings.showPollen);
         clockLayout.showMediaStyleLayout(Settings.showMediaStyleNotification(mContext));
         Configuration config = getConfiguration();
-        WeatherEntry weatherEntry = settings.getWeatherEntry();
-        clockLayout.update(weatherEntry, false);
         clockLayout.updateLayout(clockLayoutContainer.getWidth(), config);
 
-        updatePollenExposure(weatherEntry);
         setClockPosition(config);
     }
 
@@ -1331,7 +1289,6 @@ public class NightDreamUI {
     }
 
     public void onPause() {
-        PollenExposureUpdate.cancelUpdate();
         AppEventBus.removeListener(eventListener);
         if (lightSensorEventListener != null) {
             lightSensorEventListener.unregister();
@@ -2098,14 +2055,6 @@ public class NightDreamUI {
                 }
             });
         });
-    }
-
-    public void weatherDataUpdated(Context context) {
-        Log.d(TAG, "weatherDataUpdated");
-        WeatherEntry entry = settings.getWeatherEntry();
-        clockLayout.update(entry, false);
-        updatePollenExposure(entry);
-        ClockWidgetProvider.updateAllWidgets(context);
     }
 
     private void preloadImage(File file) {

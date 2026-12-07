@@ -16,7 +16,6 @@ OR
 -->
 <resources>
     <string name="about">Om</string>
-    <string name="action_change">Change</string>
     <string name="action_skip">Hopp over</string>
     <string name="action_snooze">Snooze</string>
     <string name="action_stop">Stopp</string>
@@ -56,7 +55,6 @@ OR
     <string name="backgroundServiceDialogMessage">Stopping av bakgrunnstjenesten vil stoppe autostart/standby-modus, samt batteriprediksjon. Widgets vil heller ikke bli oppdatert. Fortsette?</string>
     <string name="backgroundServiceDialogTitle">Stopp bakgrunnstjeneste</string>
     <string name="backgroundServiceNotificationText">Bakgrunnstjeneste kjører.</string>
-    <string name="backgroundServiceNotificationTextLocation">Plassering under oppdatering.</string>
     <string name="backgroundServiceNotificationTextNightMode">Nattmodustjeneste kjører.</string>
     <string name="background_auto_accent_color">Automatic color selection</string>
     <string name="background_auto_accent_summary">Automatically select an appropriate accent color.</string>
@@ -102,13 +100,6 @@ OR
     <string name="brightness">Skarphet</string>
     <string name="brightness_night_mode">Skarphet i nattmodus</string>
     <string name="brightness_offset">Offsett i skarphet</string>
-    <string name="brightsky_conditions_dry">dry</string>
-    <string name="brightsky_conditions_fog">fog</string>
-    <string name="brightsky_conditions_hail">hail</string>
-    <string name="brightsky_conditions_rain">rain</string>
-    <string name="brightsky_conditions_sleet">sleet</string>
-    <string name="brightsky_conditions_snow">snow</string>
-    <string name="brightsky_conditions_thunderstorm">thunderstorm</string>
     <string name="bug">Report a bug</string>
     <string name="bug_summary">Please let us know if something went wrong.</string>
     <string name="buy">Kjøp</string>
@@ -129,8 +120,8 @@ OR
     <string name="clock_layout_calendar">Digital klokke med kalender</string>
     <string name="clock_layout_digit_analog">analog klokke med siffer</string>
     <string name="clock_layout_digital">Digital klokke</string>
-    <string name="clock_layout_digital2">digital clock with weather</string>
-    <string name="clock_layout_digital3">digital clock with weather (2)</string>
+    <string name="clock_layout_digital2">Digital klokke (2)</string>
+    <string name="clock_layout_digital3">Digital klokke (3)</string>
     <string name="clock_layout_digital_flip">digital \'flipp\'-klokke</string>
     <string name="clock_layout_elegant_analog">Elegant analog klokke</string>
     <string name="clock_layout_mirror_text">Speil tekst</string>
@@ -159,7 +150,6 @@ OR
     <string name="decoration_style_progress_pride">Progress Pride flag</string>
     <string name="decoration_style_rainbow">Regnbue</string>
     <string name="decoration_style_rust">Rust</string>
-    <string name="decoration_weather_icon_size">Weather icon size</string>
     <string name="delete">slett</string>
     <string name="dialog_message_already_owned">Dette kjøpet er allerede gjennomført</string>
     <string name="dialog_message_pending_purchase">Kjøpet ditt er ennå ikke verifisert på Google Play</string>
@@ -175,7 +165,6 @@ OR
     <string name="export_preferences_email">Send app info via email</string>
     <string name="export_preferences_file">Export settings to file</string>
     <string name="flashlight">Lommelykt</string>
-    <string name="forecast">5-dagers værmelding</string>
     <string name="frequently_asked_questions">frequently asked questions</string>
     <string name="gift_for_donors">Donasjon</string>
     <string name="hand_shape_arc">Bue</string>
@@ -206,7 +195,6 @@ OR
     <string name="import_preferences_success">Settings imported successfully.</string>
     <string name="inner_circle_radius">Indre sirkelradius</string>
     <string name="length">Lengde</string>
-    <string name="location_time">Lokasjonstid</string>
     <string name="mailing_list">Public mailing list</string>
     <string name="manage_permissions">Rediger tillatelser</string>
     <string name="maxBrightness">Maks skjermlysstyrke</string>
@@ -265,8 +253,6 @@ OR
     <string name="numberStyleRoman">Roman</string>
     <string name="numbers">Nummer</string>
     <string name="only_animate_when_charging">Animer kun ved lading</string>
-    <string name="open_weather_map_api_key">OpenWeatherMap API Key</string>
-    <string name="open_weather_map_api_key_summary">Enter your API key for OpenWeatherMap. Get one at openweathermap.org</string>
     <string name="options_stop_alarms_error_min_one">Velg minst én bevegelse.</string>
     <string name="options_stop_alarms_long_press">Langt press</string>
     <string name="options_stop_alarms_slider">slider</string>
@@ -287,33 +273,18 @@ OR
     </string-array>
     <string name="particle_effect">Partikkeleffekt</string>
     <string name="permission_request">Permission request</string>
-    <string name="permission_request_location_mode">The currently enabled location mode does not allow scanning the current location.</string>
     <string name="permission_request_overlays">Autostart ikke tillatt. Vennligs gi programmet tillatelse.</string>
     <string name="permission_request_post_notifications">Please grant the permission to post notifications.</string>
     <string name="permission_request_storage">The permission for storage access was not granted.</string>
     <string name="persistent_battery_value_while_charging">Permanent batteristatus</string>
     <string name="persistent_battery_value_while_charging_summary">Vis batteristatus permanent under lading</string>
-    <string name="pollen_alder">Alder</string>
-    <string name="pollen_ambrosia">Ambrosia</string>
-    <string name="pollen_ash">Ash</string>
-    <string name="pollen_birch">Birch</string>
-    <string name="pollen_grass">Grass</string>
-    <string name="pollen_hazelnut">Hazelnut</string>
-    <string name="pollen_mugwort">Mugwort</string>
-    <string name="pollen_rye">Rye</string>
     <string name="play_notification_sounds">Tillat avspilling av varslingslyder</string>
     <string name="power_source">Strømkilde</string>
     <string name="preferences">Innstillinger</string>
     <string name="prev">forrige</string>
     <string name="preview">Forhåndsvisning</string>
-    <string name="product_description_weather">An upgrade includes\n
-        \n- a weather status line shown below the clock
-        \n- a weather forecast
-        \n- more clock faces
-        </string>
     <string name="product_name_donation">Donasjon</string>
     <string name="product_name_pro">Full versjon</string>
-    <string name="product_name_subscription">one-year subscription</string>
     <string name="radio">Radio</string>
     <string name="radio_connecting">connecting</string>
     <string name="radio_muting">muting ads</string>
@@ -400,27 +371,12 @@ OR
     <string name="showNotificationsAccessGranted">Access granted</string>
     <string name="showNotificationsAccessNotGranted">Access not granted!</string>
     <string name="showNotificationsAlertText">Notification access must be granted to show notifications.</string>
-    <string name="showPollen">Pollen risk index</string>
-    <string name="showPollenIndex">Stress level</string>
-    <string name="showPollenIndex0">none</string>
-    <string name="showPollenIndex1">none to low</string>
-    <string name="showPollenIndex2">low</string>
-    <string name="showPollenIndex3">low to moderate</string>
-    <string name="showPollenIndex4">moderate</string>
-    <string name="showPollenIndex5">moderate to high</string>
-    <string name="showPollenIndex6">high</string>
-    <string name="showPollenNoData">No data for this area. Pollen risk index only available for German locations.</string>
-    <string name="showPollenSummary">only available for German locations</string>
     <string name="show_alarm">Show alarms</string>
-    <string name="show_apparent_temperature">include apparent temperature</string>
     <string name="show_calendar_events">Uthev hendelser</string>
     <string name="show_date">Vis dato</string>
     <string name="show_divider">Vis horisontale mellomrom</string>
     <string name="show_second_hand">show second hand</string>
     <string name="show_seconds">Show seconds</string>
-    <string name="show_temperature">Vis temperatur</string>
-    <string name="show_weather">Vis lokalt vær</string>
-    <string name="show_wind_speed">Vis vind</string>
     <string name="sleep_time_dialog_title">Sleeptimer</string>
     <string name="slideshow_center_animated">animated</string>
     <string name="slideshow_center_crop">crop borders</string>
@@ -441,7 +397,6 @@ OR
     <string name="speakTime">It is</string>
     <string name="speakTimeSummary">Speaks the current time on long pressing the screen.</string>
     <string name="speakTimeTitle">Speak the current time</string>
-    <string name="speedUnit">Vindenhet</string>
     <string name="standbyEnabledWhileDisconnectedScreepUpTitle">med skjermen på</string>
     <string name="standbyEnabledWhileDisconnectedSummary">Denne egenskapen sluker batteri</string>
     <string name="standbyEnabledWhileDisconnectedTimeRangeTitle">Innenfor tidsrammen</string>
@@ -456,7 +411,6 @@ OR
     <string name="subscription_renewal_info">Auto-renews. Cancel anytime.</string>
     <string name="suggestions">Suggestions</string>
     <string name="suggestions_summary">Let us know if you have any suggestions upcoming versions.</string>
-    <string name="temperatureUnit">Temperaturskala</string>
     <string name="text_size">Text size</string>
     <string-array name="themeEntries">
         <item>Standard</item>
@@ -506,27 +460,11 @@ OR
     <string name="unit_year">Year</string>
     <string name="unit_years">Years</string>
     <string name="unlockHint">Long press to unlock</string>
-    <string name="upgrade_now">Upgrade now!</string>
     <string name="useAlarmSwipeGesture">Opprett alarm via swipe</string>
     <string name="useAlarmSwipeGestureSummary">Opprett alarm via swipe fra nedre venstre hjørne</string>
     <string name="useDeviceLock">Bruk enhetenslås</string>
     <string name="useDeviceLockDescription">Denne skjermlåsegenskapen trenger administrasjonssprivilegier. Skru av privilegiet for å kunne avinnstallere appen.</string>
     <string name="useDeviceLockExplanation">Enheten låses mens appen kjører. For å avinnstallere den, må denne egenskapen skrus av.</string>
-    <string name="weather">Vær</string>
-    <string name="weatherProvider">Værapplikasjon</string>
-    <string name="weather_calculation_time">vær kalkulering tid</string>
-    <string name="weather_city_id_title">Søkemotor</string>
-    <string name="weather_current_location">Current location</string>
-    <string name="weather_icon">Weather Icon</string>
-    <string name="weather_icon_animated">Animated (Android 6+)</string>
-    <string name="weather_icon_colored">Colored</string>
-    <string name="weather_icon_default">Default</string>
-    <string name="weather_info_title">Informasjon</string>
-    <string name="weather_sun_rise">Sunrise</string>
-    <string name="weather_sun_set">Sunset</string>
-    <string name="wind_direction_flow">Retning for vindstrøm</string>
-    <string name="wind_direction_icon">Vindretningsikon</string>
-    <string name="wind_direction_origin">Vindens opprinnelsesretning</string>
     <string name="weekdays">Ukedager</string>
     <string name="width">Bredde</string>
 </resources>
