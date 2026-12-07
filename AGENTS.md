@@ -27,14 +27,14 @@
 - New source files start with the GPLv3 license header used by neighbouring files,
   with "Radiowecker" as project name and "The Radiowecker contributors" as copyright holder.
 
-## Build Flavors
+## Build Variants & Google Play Services
 
-- There are two flavors: `full` (with Google Play Services) and `noGms`.
-- Shared code (`src/main`) must **not** reference Google Play Services, Billing, Cast or
-  Play Review classes. Put such code in `src/full` and provide an alternative or stub in
-  `src/noGms`.
-- The `noGms` flavor has no purchase management. All features shall be available.
-- Point out when a change compiles in only one flavor.
+- There are no product flavors. Only the build types `debug` and `release` exist
+  (e.g. `./gradlew assembleDebug`, `./gradlew testDebugUnitTest`, `./gradlew lintDebug`).
+- The app works without Google Play Services. Do **not** add Google Play Services,
+  Firebase, Play Billing, Cast, Play Review/Play Core or other proprietary Google
+  dependencies, the `google-services` plugin or `com.google.android.gms` manifest entries.
+- There is no purchase management. All features shall be available.
 
 ## Coding Standards & Utilities
 - Don't exceed a line length of 100 characters.

@@ -83,13 +83,9 @@ import de.jbio.radiowecker.ui.SleepTimerDialogFragment;
 import de.jbio.radiowecker.ui.StopBackgroundServiceDialogFragment;
 import de.jbio.radiowecker.util.DevicePolicyWrapper;
 import de.jbio.radiowecker.viewmodels.BatteryReferenceViewModel;
-import de.jbio.radiowecker.radiostreamapi.models.FavoriteRadioStations;
 import com.google.android.flexbox.FlexboxLayout;
-import com.google.android.gms.cast.framework.CastContext;
-import com.google.android.gms.cast.framework.CastSession;
-import com.google.android.gms.cast.framework.SessionManager;
-import com.google.android.gms.cast.framework.SessionManagerListener;
-import com.google.android.gms.cast.framework.media.RemoteMediaClient;
+
+
 
 import java.text.SimpleDateFormat;
 import java.util.Calendar;
@@ -102,7 +98,6 @@ public class NightDreamActivity extends BillingHelperActivity
         implements View.OnTouchListener,
         AvmAhaRequestTask.AsyncResponse,
         SleepTimerDialogFragment.SleepTimerDialogListener {
-    private static final int PENDING_INTENT_STOP_APP = 1;
     private static final int MINIMUM_APP_RUN_TIME_MILLIS = 45000;
     private NightDreamUI nightDreamUI = null;
     private final java.util.function.Consumer<Object> eventListener = event -> {
@@ -131,17 +126,15 @@ public class NightDreamActivity extends BillingHelperActivity
         return false;
     }
 
-    private boolean handleAlarmEvent(Object event) {
+    private void handleAlarmEvent(Object event) {
         if (event instanceof OnAlarmStarted || event instanceof OnAlarmStopped) {
             if (nightDreamUI != null) {
                 nightDreamUI.showAlarmClock();
             }
         }
-        return false;
     }
     private static final String TAG = NightDreamActivity.class.getSimpleName();
     public static boolean isRunning = false;
-    static long lastNoiseTime = System.currentTimeMillis();
     public static final int MODE_NIGHT = 0;
     public static final int MODE_DAY = 2;
     private static int mode = MODE_DAY;
@@ -149,7 +142,6 @@ public class NightDreamActivity extends BillingHelperActivity
     final private Handler handler = new Handler(Looper.getMainLooper());
     private final Runnable finishApp = this::finish;
     private final Runnable runnableSetupNightMode = this::setupNightMode;
-    public CastContext mCastContext;
     Sensor lightSensor = null;
     MAudioManager AudioManage = null;
     private ImageView alarmClockIcon;
@@ -162,8 +154,6 @@ public class NightDreamActivity extends BillingHelperActivity
     private PowerSupplyReceiver powerSupplyReceiver = null;
     private long resumeTime = -1L;
     private TextToSpeech textToSpeech;
-    private CastSession mCastSession;
-    private SessionManagerListener<CastSession> mSessionManagerListener;
     private Settings mySettings = null;
     private Configuration prevConfig;
     private final long startTime = System.currentTimeMillis();
@@ -246,72 +236,6 @@ public class NightDreamActivity extends BillingHelperActivity
         return context;
     }
 
-    private void setupCastListener() {
-        mCastContext = CastContext.getSharedInstance(this);
-        mSessionManagerListener = new SessionManagerListener<CastSession>() {
-            @Override
-            public void onSessionEnded(@NonNull CastSession session, int error) {
-                onApplicationDisconnected();
-            }
-
-            @Override
-            public void onSessionResumed(@NonNull CastSession session, boolean wasSuspended) {
-                onApplicationConnected(session);
-            }
-
-            @Override
-            public void onSessionResumeFailed(@NonNull CastSession session, int error) {
-                onApplicationDisconnected();
-            }
-
-            @Override
-            public void onSessionStarted(@NonNull CastSession session, @NonNull String sessionId) {
-                onApplicationConnected(session);
-            }
-
-            @Override
-            public void onSessionStartFailed(@NonNull CastSession session, int error) {
-                onApplicationDisconnected();
-            }
-
-            @Override
-            public void onSessionStarting(@NonNull CastSession session) {
-            }
-
-            @Override
-            public void onSessionEnding(@NonNull CastSession session) {
-            }
-
-            @Override
-            public void onSessionResuming(@NonNull CastSession session, @NonNull String sessionId) {
-            }
-
-            @Override
-            public void onSessionSuspended(@NonNull CastSession session, int reason) {
-            }
-
-            private void onApplicationConnected(CastSession castSession) {
-                mCastSession = castSession;
-                if (RadioStreamService.isRunning) {
-                    RadioStreamService.loadRemoteMediaListener(castSession);
-                }
-            }
-
-            private void onApplicationDisconnected() {
-                if (RadioStreamService.isRunning) {
-                    FavoriteRadioStations stations = mySettings.getFavoriteRadioStations();
-                    if ((stations != null) && (stations.numAvailableStations() != 0)) {
-                        int stationIndex = Settings.getLastActiveRadioStation(context);
-                        RadioStreamService.startStream(context, stationIndex);
-                    }
-                }
-            }
-        };
-        mCastContext.getSessionManager().addSessionManagerListener(
-                mSessionManagerListener, CastSession.class
-        );
-    }
-
     @Override
     @SuppressWarnings("deprecation")
     public void onCreate(Bundle savedInstanceState) {
@@ -336,7 +260,6 @@ public class NightDreamActivity extends BillingHelperActivity
         nightDreamUI = new NightDreamUI(this, window);
         AudioManage = new MAudioManager(this);
         mySettings = new Settings(this);
-        setupCastListener();
 
         alarmClockIcon = findViewById(R.id.alarm_clock_icon);
         bottomPanelLayout = findViewById(R.id.bottomPanel);
@@ -362,9 +285,9 @@ public class NightDreamActivity extends BillingHelperActivity
             executor.shutdown();
         });
 
-        String manufacturer = android.os.Build.MANUFACTURER;
+        String manufacturer = Build.MANUFACTURER;
         if (("samsung".equalsIgnoreCase(manufacturer) || "oppo".equalsIgnoreCase(manufacturer) || "oneplus".equalsIgnoreCase(manufacturer))
-                && android.os.Build.VERSION.SDK_INT >= 36) {
+                && Build.VERSION.SDK_INT >= 36) {
             getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         }
         Log.i(TAG, "onCreate took: " + (System.currentTimeMillis() - startTime) + " ms");
@@ -672,14 +595,6 @@ public class NightDreamActivity extends BillingHelperActivity
             if (RadioStreamService.isRunning) {
                 RadioStreamService.stop(this);
             }
-            if (mCastSession != null) {
-                RemoteMediaClient mRemoteMediaPlayer = mCastSession.getRemoteMediaClient();
-                if (mRemoteMediaPlayer != null) {
-                    mRemoteMediaPlayer.stop();
-                }
-                SessionManager mSessionManager = mCastContext.getSessionManager();
-                mSessionManager.endCurrentSession(true);
-            }
             RadioStreamService.isRunning = false;
 
             bottomPanelLayout.setUseAlarmSwipeGesture(true, Settings.ALARM_SWIPE_MODE_POWER_NAP);
@@ -711,14 +626,6 @@ public class NightDreamActivity extends BillingHelperActivity
                     mySettings.useAlarmSwipeGesture,
                     mySettings.alarmSwipeMode
             );
-            if (mCastSession != null) {
-                RemoteMediaClient mRemoteMediaPlayer = mCastSession.getRemoteMediaClient();
-                if (mRemoteMediaPlayer != null) {
-                    mRemoteMediaPlayer.stop();
-                }
-                SessionManager mSessionManager = mCastContext.getSessionManager();
-                mSessionManager.endCurrentSession(true);
-            }
             RadioStreamService.isRunning = false;
         } else {
             bottomPanelLayout.setActivePanel(BottomPanelLayout.Panel.WEB_RADIO);

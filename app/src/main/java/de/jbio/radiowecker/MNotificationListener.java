@@ -371,8 +371,7 @@ public class MNotificationListener extends NotificationListenerService {
 
     private boolean shallIgnoreNotification(StatusBarNotification sbn) {
         String packageName = sbn.getPackageName();
-        if ("de.jbio.radiowecker".equals(packageName)
-                || "de.jbio.radiowecker.noGms".equals(packageName)) {
+        if ("de.jbio.radiowecker".equals(packageName)) {
             Log.d(TAG, "shallIgnoreNotification: own package " + packageName);
             return true;
         }

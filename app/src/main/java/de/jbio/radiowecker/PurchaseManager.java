@@ -89,39 +89,8 @@ public class PurchaseManager {
     }
 
     public boolean isPurchased(String sku) {
-        // Check if it's a debuggable build, if so, bypass the check and return true.
-        if ("noGms".equalsIgnoreCase(BuildConfig.FLAVOR) || BuildConfig.DEBUG || Utility.isEmulator()) {
-            return true;
-        }
-
-        if (purchases != null) {
-            boolean hasDonation = Boolean.TRUE.equals(purchases.get(ITEM_DONATION));
-            boolean hasSubscription = Boolean.TRUE.equals(purchases.get(ITEM_ONE_YEAR_SUBSCRIPTION));
-            boolean hasRawPro = Boolean.TRUE.equals(purchases.get(ITEM_PRO));
-
-            // Grandfather rule: Owning all 3 legacy features grants PRO entitlement
-            boolean hasLegacyAllThree = Boolean.TRUE.equals(purchases.get(ITEM_WEATHER_DATA))
-                    && Boolean.TRUE.equals(purchases.get(ITEM_WEB_RADIO))
-                    && Boolean.TRUE.equals(purchases.get(ITEM_ACTIONS));
-
-            boolean hasProAccess = hasDonation || hasSubscription || hasRawPro || hasLegacyAllThree;
-
-            switch (sku) {
-                case ITEM_DONATION:
-                    return hasDonation;
-                case ITEM_ONE_YEAR_SUBSCRIPTION:
-                    return hasSubscription;
-                case ITEM_PRO:
-                    return hasProAccess;
-                case ITEM_WEATHER_DATA:
-                    return hasProAccess || Boolean.TRUE.equals(purchases.get(ITEM_WEATHER_DATA));
-                case ITEM_WEB_RADIO:
-                    return hasProAccess || Boolean.TRUE.equals(purchases.get(ITEM_WEB_RADIO));
-                case ITEM_ACTIONS:
-                    return hasProAccess || Boolean.TRUE.equals(purchases.get(ITEM_ACTIONS));
-            }
-        }
-        return false;
+        // There is no purchase management: all features are always available.
+        return true;
     }
 
     public boolean rawIsPurchased(String sku) {

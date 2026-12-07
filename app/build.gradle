@@ -21,22 +21,6 @@ android {
     namespace = 'de.jbio.radiowecker'
     compileSdk = 37
 
-    flavorDimensions "version"
-
-    productFlavors {
-        // Flavor for the version WITH Google Play Services
-        full {
-            dimension "version"
-        }
-
-        // Flavor for the version WITHOUT Google Play Services
-        noGms {
-            dimension "version"
-            // set a different app ID so that we can install both versions in parallel
-            applicationIdSuffix ".noGms"
-        }
-    }
-
     defaultConfig {
         applicationId "de.jbio.radiowecker"
         minSdk 24
@@ -127,11 +111,6 @@ dependencies {
     implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0'
     implementation 'org.shredzone.commons:commons-suncalc:3.11'
 
-    // Full flavor specific dependencies
-    fullImplementation 'com.android.billingclient:billing:9.1.0'
-    fullImplementation 'com.google.android.gms:play-services-cast-framework:23.0.0'
-    fullImplementation 'androidx.media3:media3-cast:1.11.1'
-    fullImplementation 'com.google.android.play:review:2.0.2'
     // Testing Libraries
     testImplementation 'junit:junit:4.13.2'
 }
@@ -141,7 +120,7 @@ tasks.withType(JavaCompile).configureEach {
 }
 
 tasks.register('jacocoTestReport', JacocoReport) {
-    dependsOn 'testFullDebugUnitTest', 'testNoGmsDebugUnitTest'
+    dependsOn 'testDebugUnitTest'
 
     reports {
         xml.required = true
@@ -157,23 +136,20 @@ tasks.register('jacocoTestReport', JacocoReport) {
             'android/**/*'
     ]
 
-    def fullClasses = files([
-            fileTree(dir: "${layout.buildDirectory.get().asFile}/intermediates/javac/fullDebug", excludes: fileFilter),
-            fileTree(dir: "${layout.buildDirectory.get().asFile}/intermediates/classes/fullDebug", excludes: fileFilter)
+    def debugClasses = files([
+            fileTree(dir: "${layout.buildDirectory.get().asFile}/intermediates/javac/debug", excludes: fileFilter),
+            fileTree(dir: "${layout.buildDirectory.get().asFile}/intermediates/classes/debug", excludes: fileFilter)
     ])
 
     def mainSrc = "${project.projectDir}/src/main/java"
-    def fullSrc = "${project.projectDir}/src/full/java"
 
-    sourceDirectories.setFrom(files([mainSrc, fullSrc]))
-    classDirectories.setFrom(files([fullClasses]))
+    sourceDirectories.setFrom(files([mainSrc]))
+    classDirectories.setFrom(files([debugClasses]))
     executionData.setFrom(fileTree(
             dir: layout.buildDirectory.get().asFile,
             includes: [
-                    'outputs/unit_test_code_coverage/fullDebugUnitTest/testFullDebugUnitTest.exec',
-                    'outputs/unit_test_code_coverage/noGmsDebugUnitTest/testNoGmsDebugUnitTest.exec',
-                    'jacoco/testFullDebugUnitTest.exec',
-                    'jacoco/testNoGmsDebugUnitTest.exec'
+                    'outputs/unit_test_code_coverage/debugUnitTest/testDebugUnitTest.exec',
+                    'jacoco/testDebugUnitTest.exec'
             ]
     ))
 }

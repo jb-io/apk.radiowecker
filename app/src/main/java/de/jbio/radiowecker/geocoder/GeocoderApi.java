@@ -19,26 +19,14 @@
 package de.jbio.radiowecker.geocoder;
 
 import android.content.Context;
-import android.location.Address;
-import android.location.Geocoder;
-import android.os.Build;
 import android.util.Log;
 
-import androidx.annotation.NonNull;
-import androidx.annotation.Nullable;
-
-import de.jbio.radiowecker.BuildConfig;
 import de.jbio.radiowecker.Utility;
 import de.jbio.radiowecker.util.HttpReader;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 
-import java.io.IOException;
-import java.util.ArrayList;
-import java.util.List;
 import java.util.Locale;
-import java.util.concurrent.CountDownLatch;
-import java.util.concurrent.TimeUnit;
 
 public class GeocoderApi {
 
@@ -46,7 +34,7 @@ public class GeocoderApi {
     private static final long CACHE_EXPIRATION_30_DAYS = 1000L * 60 * 60 * 24 * 30; // 30 days
 
     /**
-     * Finds city details based on latitude and longitude using Android's Geocoder.
+     * Finds city details based on latitude and longitude.
      *
      * @param context The application context.
      * @param lat     Latitude of the location.
@@ -55,70 +43,7 @@ public class GeocoderApi {
      *         occurs.
      */
     public static City findCityByCoordinates(Context context, double lat, double lon) {
-        if ("noGms".equals(BuildConfig.FLAVOR)) {
-            return findCityByCoordinatesOSM(context, lat, lon);
-        } else {
-            Geocoder geocoder = new Geocoder(context, Locale.getDefault());
-            Address address = null;
-
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-                CountDownLatch latch = new CountDownLatch(1);
-                List<Address> resultList = new ArrayList<>();
-                geocoder.getFromLocation(lat, lon, 1, new Geocoder.GeocodeListener() {
-                    @Override
-                    public void onGeocode(@NonNull List<Address> addressesList) {
-                        resultList.addAll(addressesList);
-                        latch.countDown();
-                    }
-
-                    @Override
-                    public void onError(@Nullable String errorMessage) {
-                        Log.e(TAG, "Error finding location for coordinates: " + lat + ", "
-                                + lon + ", " + errorMessage);
-                        latch.countDown();
-                    }
-                });
-                try {
-                    if (!latch.await(5, TimeUnit.SECONDS)) {
-                        Log.w(TAG, "Geocoder timed out for coordinates: " + lat + ", " + lon);
-                    }
-                } catch (InterruptedException e) {
-                    Thread.currentThread().interrupt();
-                    Log.e(TAG, "Geocoder interrupted for coordinates: " + lat + ", " + lon, e);
-                }
-                if (!Utility.isEmpty(resultList)) {
-                    address = resultList.get(0);
-                }
-            } else {
-                List<Address> addressList = getFromLocationLegacy(geocoder, lat, lon, 1);
-                if (!Utility.isEmpty(addressList)) {
-                    address = addressList.get(0);
-                }
-            }
-
-            if (address != null) {
-                City city = new City();
-                city.name = address.getLocality();
-                city.countryCode = address.getCountryCode();
-                city.countryName = address.getCountryName();
-                city.postalCode = address.getPostalCode();
-                city.lat = address.getLatitude();
-                city.lon = address.getLongitude();
-                return city;
-            }
-            return null;
-        }
-    }
-
-    @SuppressWarnings("deprecation")
-    private static List<Address> getFromLocationLegacy(Geocoder geocoder, double lat, double lon,
-                                                       int maxResults) {
-        try {
-            return geocoder.getFromLocation(lat, lon, maxResults);
-        } catch (IOException e) {
-            Log.e(TAG, "Error finding location for coordinates: " + lat + ", " + lon, e);
-            return null;
-        }
+        return findCityByCoordinatesOSM(context, lat, lon);
     }
 
     /**

@@ -15,6 +15,8 @@ Modifications (2026-12-07 and later):
 - Source code link in the app points to this fork.
 - Removed the weather feature (weather display and forecast, pollen and air quality
   data, location permission). The app no longer contacts any weather service.
+- Removed Google Play Services (billing, Cast, in-app review) and the build flavors.
+  All features are available without purchase.
 - See the git history for all further changes.
 
 This program is free software: you can redistribute it and/or modify

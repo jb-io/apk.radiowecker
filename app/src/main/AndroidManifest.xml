@@ -11,7 +11,6 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
-    <uses-permission android:name="com.android.vending.BILLING" />
     <uses-permission android:name="android.permission.READ_CALENDAR" />
 
     <!-- Foreground Service Permissions -->
@@ -351,10 +350,6 @@
             android:parentActivityName=".NightDreamActivity"
             android:theme="@style/AlarmClockActivityTheme"
             android:exported="false"/>
-
-        <meta-data
-            android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME"
-            android:value="de.jbio.radiowecker.CastOptionsProvider" />
     </application>
 
 </manifest>

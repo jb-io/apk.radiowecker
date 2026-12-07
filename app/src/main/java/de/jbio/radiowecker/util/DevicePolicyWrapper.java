@@ -25,25 +25,29 @@ import android.content.Context;
 import android.content.Intent;
 import android.util.Log;
 
-import de.jbio.radiowecker.receivers.AdminReceiver;
+import androidx.annotation.NonNull;
+
 import de.jbio.radiowecker.R;
 import de.jbio.radiowecker.Settings;
 import de.jbio.radiowecker.Utility;
+import de.jbio.radiowecker.receivers.AdminReceiver;
 
 /**
  * A wrapper class to encapsulate all DevicePolicyManager behavior.
  */
 public class DevicePolicyWrapper {
-    private static final String TAG = "DevicePolicyWrapper";
+    private static final String TAG = DevicePolicyWrapper.class.getSimpleName();
     private final DevicePolicyManager devicePolicyManager;
     private final KeyguardManager keyguardManager;
     private final ComponentName adminComponentName;
     private final Context context;
 
-    public DevicePolicyWrapper(Context context) {
+    public DevicePolicyWrapper(@NonNull Context context) {
         this.context = context;
-        this.devicePolicyManager = (DevicePolicyManager) context.getSystemService(Context.DEVICE_POLICY_SERVICE);
-        this.keyguardManager = (KeyguardManager) context.getSystemService(Context.KEYGUARD_SERVICE);
+        this.devicePolicyManager =
+                (DevicePolicyManager) context.getSystemService(Context.DEVICE_POLICY_SERVICE);
+        this.keyguardManager =
+                (KeyguardManager) context.getSystemService(Context.KEYGUARD_SERVICE);
         this.adminComponentName = new ComponentName(context, AdminReceiver.class);
     }
 
@@ -51,7 +55,7 @@ public class DevicePolicyWrapper {
      * Locks the device if device admin is active and the feature is enabled in settings.
      * @param settings The app settings.
      */
-    public void lockDeviceIfNeeded(Settings settings) {
+    public void lockDeviceIfNeeded(@NonNull Settings settings) {
         if (settings.shallUseDeviceLock() && !isLocked() && isAdminActive()) {
             Log.d(TAG, "Locking device now.");
             devicePolicyManager.lockNow();

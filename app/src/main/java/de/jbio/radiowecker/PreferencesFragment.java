@@ -764,10 +764,6 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
         if (Utility.isEmpty(rootKey) || "autostart".equals(rootKey)) {
             conditionallyShowSnackBar();
         }
-
-        if (isAdded() && Utility.isEmpty(rootKey)) {
-            conditionallyShowSnackBarPurchase();
-        }
     }
 
     private void initPurchasePreference(String key) {
@@ -1058,10 +1054,6 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
             return;
         }
 
-        if ("noGms".equals(BuildConfig.FLAVOR)) {
-            pref.setVisible(false);
-        }
-
         if (pref.isChecked() && !devicePolicyWrapper.isAdminActive()) {
             pref.setChecked(false);
         }
@@ -1276,56 +1268,6 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
         }
     }
 
-    private void conditionallyShowSnackBarPurchase() {
-        SharedPreferences settings = mContext.getSharedPreferences(PREFS_KEY, 0);
-        Log.d(TAG, "days: " + Utility.getDaysSinceFirstInstall(mContext));
-        long lastTimeShown = settings.getLong("purchaseSnackBarTimestamp", 0L);
-        long timeSinceShown = System.currentTimeMillis() - lastTimeShown;
-        Log.i(TAG, "timeSinceShown: " + Utility.getDaysSinceFirstInstall(mContext));
-        long daysInstalled = Utility.getDaysSinceFirstInstall(mContext);
-        if (
-                (snackbar != null && snackbar.isShown())
-                        || Utility.isAirplaneModeOn(mContext)
-                        || "noGms".equalsIgnoreCase(BuildConfig.FLAVOR)
-                        || isPurchased(PurchaseManager.ITEM_ONE_YEAR_SUBSCRIPTION)
-                        || isPurchased(PurchaseManager.ITEM_DONATION)
-                        || isPurchased(PurchaseManager.ITEM_PRO)
-                        || (isPurchased(PurchaseManager.ITEM_WEB_RADIO) && isPurchased(PurchaseManager.ITEM_WEATHER_DATA))
-                        || daysInstalled < 4
-                        || timeSinceShown < 60000 * 60 * 12 // 12 hours
-        ) {
-            return;
-        }
-        View view = getActivity().findViewById(android.R.id.content);
-        snackbar = Snackbar.make(view, R.string.buy_upgrade_summary, Snackbar.LENGTH_INDEFINITE);
-        int color = Utility.getRandomMaterialColor(mContext);
-        int textColor = Utility.getContrastColor(color);
-        View snackbarView = snackbar.getView();
-        snackbarView.setBackgroundColor(color);
-
-        // Adjust the bottom margin of the Snackbar's view.
-        // This will push the Snackbar up, revealing the content below it.
-        ViewGroup.MarginLayoutParams params = (ViewGroup.MarginLayoutParams) snackbarView.getLayoutParams();
-        if (params != null) {
-            params.bottomMargin = 75; // Example value, adjust as needed
-            snackbarView.setLayoutParams(params);
-        }
-
-        snackbar.setActionTextColor(textColor);
-
-        TextView tv = snackbarView.findViewById(R.id.snackbar_text);
-        tv.setTextColor(textColor);
-        tv.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16.0f);
-        tv.setSingleLine(false);
-
-        snackbar.setAction(android.R.string.ok, new BuyUpgradeListener());
-        snackbar.setDuration(10000);
-        snackbar.show();
-        SharedPreferences.Editor prefEditor = settings.edit();
-        prefEditor.putLong("purchaseSnackBarTimestamp", System.currentTimeMillis());
-        prefEditor.apply();
-    }
-
     void dismissSnackBar() {
         if (snackbar != null && snackbar.isShown()) {
             snackbar.dismiss();
@@ -1346,12 +1288,10 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
                 "\n\n\n--- Device Information ---\n" +
                         "Manufacturer: %s\n" +
                         "Model: %s\n" +
-                        "Flavor: %s\n" +
                         "Android Version: %s (API %d)\n" +
                         "App Version: %s (%d)\n",
                 Build.MANUFACTURER,
                 Build.MODEL,
-                BuildConfig.FLAVOR,
                 Build.VERSION.RELEASE,
                 Build.VERSION.SDK_INT,
                 BuildConfig.VERSION_NAME,
@@ -1390,17 +1330,6 @@ public class PreferencesFragment extends PreferenceFragmentCompat {
         public void onClick(View v) {
             if (isAdded()) {
                 Utility.requestPermissionCanDrawOverlays(mContext);
-            }
-        }
-    }
-
-    public class BuyUpgradeListener implements View.OnClickListener {
-        @Override
-        public void onClick(View v) {
-            if (isAdded()) {
-                PreferencesActivity activity = ((PreferencesActivity) mContext);
-                activity.showSubscriptionDialog();
-
             }
         }
     }

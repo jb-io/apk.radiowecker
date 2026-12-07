@@ -61,11 +61,7 @@ public class ImportPreferences {
     }
 
     public boolean canImport() {
-        if ("noGms".equalsIgnoreCase(BuildConfig.FLAVOR)) {
-            return true;
-        }
-        PurchaseManager pm = PurchaseManager.getInstance(context);
-        return pm.isPurchased(PurchaseManager.ITEM_ACTIONS) || pm.isPurchased(PurchaseManager.ITEM_ONE_YEAR_SUBSCRIPTION);
+        return true;
     }
 
     public void executeImport(Uri fileUri, Runnable onComplete) {

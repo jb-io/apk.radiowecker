@@ -24,6 +24,8 @@ Quellcode: <https://github.com/jb-io/apk.radiowecker>
 - Neues Launcher-Icon (Quelle: [`misc/icon/foreground.svg`](misc/icon/foreground.svg))
 - Wetterfunktion entfernt (inkl. Wettervorhersage, Pollenflug, Luftqualität und
   Standortberechtigung); die App kontaktiert keine Wetterdienste mehr
+- Ohne Google Play Services: keine Build-Flavors mehr, kein Billing, kein Chromecast,
+  keine In-App-Bewertung; alle Funktionen sind ohne Kauf verfügbar
 
 Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der Git-Historie.
 
@@ -37,8 +39,8 @@ Die vollständige Liste der Änderungen steht in [`NOTICE`](NOTICE) und in der G
 ## Bauen
 
 ```bash
-./gradlew assembleFullDebug    # mit Google Play Services
-./gradlew assembleNoGmsDebug   # ohne Google Play Services
+./gradlew assembleDebug
+./gradlew testDebugUnitTest
 ```
 
 ## Upstream-Änderungen übernehmen
