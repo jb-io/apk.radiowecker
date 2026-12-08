@@ -154,6 +154,19 @@ public class FlashlightProvider {
         );
     }
 
+    /**
+     * Time at which the torch is turned off automatically, {@link FlashlightTimer#NO_TIMER} if
+     * the torch is off or on without a running timer.
+     */
+    public long getAutoOffAtMillis() {
+        if (!isFlashlightOn()) return FlashlightTimer.NO_TIMER;
+        long offAtMillis = Settings.getFlashlightOffAtMillis(context);
+        if (!FlashlightTimer.isTimerRunning(offAtMillis, System.currentTimeMillis())) {
+            return FlashlightTimer.NO_TIMER;
+        }
+        return offAtMillis;
+    }
+
     public boolean isFlashlightOn() {
         return Settings.getFlashlightIsOn(context);
     }

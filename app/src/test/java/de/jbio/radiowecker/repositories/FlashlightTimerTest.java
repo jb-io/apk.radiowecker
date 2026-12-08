@@ -28,6 +28,7 @@ public class FlashlightTimerTest {
 
     private static final long NOW = 1_800_000_000_000L;
     private static final long MINUTE = 60_000L;
+    private static final long SECOND = 1_000L;
 
     @Test
     public void clampDurationMinutes() {
@@ -93,5 +94,54 @@ public class FlashlightTimerTest {
         assertEquals(1, FlashlightTimer.remainingMinutes(NOW + 1, NOW));
         assertEquals(0, FlashlightTimer.remainingMinutes(NOW, NOW));
         assertEquals(0, FlashlightTimer.remainingMinutes(FlashlightTimer.NO_TIMER, NOW));
+    }
+
+    @Test
+    public void remainingSecondsRoundsUp() {
+        assertEquals(300, FlashlightTimer.remainingSeconds(NOW + 5 * MINUTE, NOW));
+        assertEquals(300, FlashlightTimer.remainingSeconds(NOW + 5 * MINUTE - 999, NOW));
+        assertEquals(299, FlashlightTimer.remainingSeconds(NOW + 5 * MINUTE - 1000, NOW));
+        assertEquals(1, FlashlightTimer.remainingSeconds(NOW + 1, NOW));
+        assertEquals(0, FlashlightTimer.remainingSeconds(NOW, NOW));
+        assertEquals(0, FlashlightTimer.remainingSeconds(NOW - SECOND, NOW));
+        assertEquals(0, FlashlightTimer.remainingSeconds(FlashlightTimer.NO_TIMER, NOW));
+    }
+
+    @Test
+    public void formatSecondsUsesMinutesAndSeconds() {
+        assertEquals("0:00", FlashlightTimer.formatSeconds(0));
+        assertEquals("0:00", FlashlightTimer.formatSeconds(-5));
+        assertEquals("0:01", FlashlightTimer.formatSeconds(1));
+        assertEquals("0:59", FlashlightTimer.formatSeconds(59));
+        assertEquals("1:00", FlashlightTimer.formatSeconds(60));
+        assertEquals("4:59", FlashlightTimer.formatSeconds(299));
+        assertEquals("10:05", FlashlightTimer.formatSeconds(605));
+        assertEquals("59:59", FlashlightTimer.formatSeconds(3599));
+    }
+
+    @Test
+    public void formatSecondsAddsHoursFromOneHour() {
+        assertEquals("1:00:00", FlashlightTimer.formatSeconds(3600));
+        assertEquals("1:02:03", FlashlightTimer.formatSeconds(3723));
+        assertEquals("10:00:09", FlashlightTimer.formatSeconds(36009));
+    }
+
+    @Test
+    public void formatRemaining() {
+        assertEquals("5:00", FlashlightTimer.formatRemaining(NOW + 5 * MINUTE, NOW));
+        assertEquals("4:59", FlashlightTimer.formatRemaining(NOW + 5 * MINUTE - SECOND, NOW));
+        assertEquals("1:00:00", FlashlightTimer.formatRemaining(NOW + 60 * MINUTE, NOW));
+        assertEquals("0:01", FlashlightTimer.formatRemaining(NOW + 1, NOW));
+        assertEquals("", FlashlightTimer.formatRemaining(NOW, NOW));
+        assertEquals("", FlashlightTimer.formatRemaining(FlashlightTimer.NO_TIMER, NOW));
+    }
+
+    @Test
+    public void millisUntilNextTick() {
+        assertEquals(SECOND, FlashlightTimer.millisUntilNextTick(NOW + 5 * MINUTE, NOW));
+        assertEquals(500, FlashlightTimer.millisUntilNextTick(NOW + 4_500, NOW));
+        assertEquals(1, FlashlightTimer.millisUntilNextTick(NOW + 1, NOW));
+        assertEquals(0, FlashlightTimer.millisUntilNextTick(NOW, NOW));
+        assertEquals(0, FlashlightTimer.millisUntilNextTick(FlashlightTimer.NO_TIMER, NOW));
     }
 }

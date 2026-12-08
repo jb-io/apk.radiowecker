@@ -27,7 +27,7 @@
             android:padding="5dp"
             app:srcCompat="@drawable/ic_sun" />
 
-        <ImageView
+        <de.jbio.radiowecker.ui.TorchIconView
             android:id="@+id/flashlight_icon"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

@@ -34,6 +34,9 @@ public final class FlashlightTimer {
     public static final long NO_TIMER = 0L;
 
     private static final long MILLIS_PER_MINUTE = 60_000L;
+    private static final long MILLIS_PER_SECOND = 1_000L;
+    private static final long SECONDS_PER_MINUTE = 60L;
+    private static final long SECONDS_PER_HOUR = 3_600L;
 
     private FlashlightTimer() {
     }
@@ -81,6 +84,64 @@ public final class FlashlightTimer {
         if (!isTimerRunning(offAtMillis, nowMillis)) return 0;
         long remaining = offAtMillis - nowMillis;
         return (int) ((remaining + MILLIS_PER_MINUTE - 1) / MILLIS_PER_MINUTE);
+    }
+
+    /**
+     * Remaining seconds until the torch turns off, rounded up so that "0:01" is shown until
+     * the very end. Returns 0 if no timer is running.
+     */
+    public static long remainingSeconds(long offAtMillis, long nowMillis) {
+        if (!isTimerRunning(offAtMillis, nowMillis)) return 0;
+        long remaining = offAtMillis - nowMillis;
+        return (remaining + MILLIS_PER_SECOND - 1) / MILLIS_PER_SECOND;
+    }
+
+    /**
+     * Remaining time formatted as m:ss, or h:mm:ss if at least one hour is left. Returns an
+     * empty string if no timer is running.
+     */
+    public static String formatRemaining(long offAtMillis, long nowMillis) {
+        long seconds = remainingSeconds(offAtMillis, nowMillis);
+        if (seconds <= 0) return "";
+        return formatSeconds(seconds);
+    }
+
+    /**
+     * Formats a duration as m:ss, or h:mm:ss if it is at least one hour. Always uses ASCII
+     * digits. Negative values are treated as 0.
+     */
+    public static String formatSeconds(long totalSeconds) {
+        long value = Math.max(0, totalSeconds);
+        long hours = value / SECONDS_PER_HOUR;
+        long minutes = (value % SECONDS_PER_HOUR) / SECONDS_PER_MINUTE;
+        long seconds = value % SECONDS_PER_MINUTE;
+        StringBuilder builder = new StringBuilder();
+        if (hours > 0) {
+            builder.append(hours).append(':');
+            appendTwoDigits(builder, minutes);
+        } else {
+            builder.append(minutes);
+        }
+        builder.append(':');
+        appendTwoDigits(builder, seconds);
+        return builder.toString();
+    }
+
+    /**
+     * Delay until the formatted remaining time changes next, i.e. until the next full second of
+     * the remaining time is reached. Returns 0 if no timer is running.
+     */
+    public static long millisUntilNextTick(long offAtMillis, long nowMillis) {
+        if (!isTimerRunning(offAtMillis, nowMillis)) return 0;
+        long rest = (offAtMillis - nowMillis) % MILLIS_PER_SECOND;
+        return rest == 0 ? MILLIS_PER_SECOND : rest;
+    }
+
+    private static void appendTwoDigits(StringBuilder builder, long value) {
+        if (value < 10) {
+            builder.append('0');
+        }
+        builder.append(value);
     }
 
     private static int clamp(int value, int min, int max) {

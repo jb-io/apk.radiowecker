@@ -29,6 +29,7 @@
     <color name="material_light_blue_grey">#9CCAE0</color>
     <color name="alarm_slider_outline">#50FFFFFF</color>
     <color name="alarm_slider_track">#99000000</color>
+    <color name="flashlight_badge_background">#B3000000</color>
 
     <integer-array name="materialColors">
         <item>@color/material_red</item>

@@ -121,6 +121,7 @@ public class SidePanel extends FlexboxLayout {
 
         post(() -> setTranslationX(mSide == 0 ? -getWidth() : getWidth()));
         menuIsOpen = false;
+        setTorchCountdownTicking(false);
         handler.removeCallbacks(hideSideMenu);
         colorizeIcons();
         setIconBackgroundResource(mIconBackground);
@@ -158,6 +159,7 @@ public class SidePanel extends FlexboxLayout {
                         this, "translationX", this.getWidth(), 0
                 );
             }
+            setTorchCountdownTicking(true);
             startMenuAnimation(animation);
             handler.postDelayed(hideSideMenu, 20000);
         }
@@ -177,6 +179,7 @@ public class SidePanel extends FlexboxLayout {
             public void onAnimationEnd(@NonNull Animator animation) {
                 menuIsOpen = !menuIsOpen;
                 mLockedCLick = false;
+                setTorchCountdownTicking(menuIsOpen);
             }
 
             @Override
@@ -303,6 +306,25 @@ public class SidePanel extends FlexboxLayout {
         }
     }
 
+    /**
+     * Shows the remaining time of the flashlight auto-off timer at the torch icon.
+     * Pass {@link de.jbio.radiowecker.repositories.FlashlightTimer#NO_TIMER} to hide it.
+     */
+    public void setTorchAutoOffAtMillis(long offAtMillis) {
+        View torchIcon = findViewById(R.id.flashlight_icon);
+        if (torchIcon instanceof TorchIconView) {
+            ((TorchIconView) torchIcon).setAutoOffAtMillis(offAtMillis);
+        }
+    }
+
+    // The panel is hidden by translating it off-screen, so stop the countdown while it is closed.
+    private void setTorchCountdownTicking(boolean ticking) {
+        View torchIcon = findViewById(R.id.flashlight_icon);
+        if (torchIcon instanceof TorchIconView) {
+            ((TorchIconView) torchIcon).setTicking(ticking);
+        }
+    }
+
     public void setRadioIconActive(boolean on) {
         ImageView radioIcon = findViewById(R.id.radio_icon);
         if (on) {
@@ -349,6 +371,10 @@ public class SidePanel extends FlexboxLayout {
 
     public void setAccentColor(int accentColor) {
         this.mAccentColor = accentColor;
+        View torchIcon = findViewById(R.id.flashlight_icon);
+        if (torchIcon instanceof TorchIconView) {
+            ((TorchIconView) torchIcon).setBadgeTextColor(accentColor);
+        }
     }
 
     public void setSecondaryColor(int iconColor) {

@@ -73,6 +73,7 @@ import de.jbio.radiowecker.receivers.PowerConnectionReceiver;
 import de.jbio.radiowecker.receivers.ScheduledAutoStartReceiver;
 import de.jbio.radiowecker.repositories.BatteryStats;
 import de.jbio.radiowecker.repositories.FlashlightProvider;
+import de.jbio.radiowecker.repositories.FlashlightTimer;
 import de.jbio.radiowecker.services.AlarmHandlerService;
 import de.jbio.radiowecker.services.AlarmService;
 import de.jbio.radiowecker.services.CheckChargingStateJob;
@@ -324,7 +325,15 @@ public class NightDreamActivity extends AppCompatActivity
         sidePanelRight.post(() -> {
             sidePanelRight.setTorchIconVisibility(flash.hasCameraFlash());
             sidePanelRight.setTorchIconActive(flash.isFlashlightOn());
+            updateTorchCountdown();
         });
+    }
+
+    // Shows the auto-off countdown only while resumed, so that it does not tick in the background.
+    private void updateTorchCountdown() {
+        long offAtMillis = (isRunning && flash != null)
+                ? flash.getAutoOffAtMillis() : FlashlightTimer.NO_TIMER;
+        sidePanelRight.setTorchAutoOffAtMillis(offAtMillis);
     }
 
     @Override
@@ -411,6 +420,7 @@ public class NightDreamActivity extends AppCompatActivity
 
         isRunning = true;
         resumeTime = System.currentTimeMillis();
+        updateTorchCountdown();
         screenWasOn = false;
         mySettings = new Settings(this);
         handler.postDelayed(lockDevice, Utility.getScreenOffTimeout(this));
@@ -498,6 +508,7 @@ public class NightDreamActivity extends AppCompatActivity
         setVolumeControlStream(AudioManager.USE_DEFAULT_STREAM_TYPE);
 
         nightDreamUI.onPause();
+        sidePanelRight.setTorchAutoOffAtMillis(FlashlightTimer.NO_TIMER);
 
         handler.removeCallbacks(finishApp);
         handler.removeCallbacks(runnableSetupNightMode);
