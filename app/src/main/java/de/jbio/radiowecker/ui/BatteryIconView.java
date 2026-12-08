@@ -41,11 +41,10 @@ import de.jbio.radiowecker.Utility;
 import de.jbio.radiowecker.models.BatteryValue;
 import de.jbio.radiowecker.repositories.BatteryStats;
 import de.jbio.radiowecker.viewmodels.BatteryReferenceViewModel;
-import de.jbio.radiowecker.viewmodels.RSSViewModel;
 
 
 public class BatteryIconView extends View {
-    private static final String TAG = "BatteryIconView";
+    private static final String TAG = BatteryIconView.class.getSimpleName();
     private static final float VALUE_FULLY_CHARGED = 95.f;
 
     Context context;
@@ -137,9 +136,21 @@ public class BatteryIconView extends View {
         batteryIconWidth = Utility.getNearestEvenIntValue((aspectRatio * batteryIconHeight));
 
         batteryTextOffsetX = batteryIconWidth + getPaddingLeft() + getPaddingRight();
-        batteryTextLayout.measure(widthMeasureSpec - (int) batteryIconWidth, heightMeasureSpec);
+        // batteryTextLayout is not attached to the view hierarchy, so text changes do not
+        // reliably invalidate its measure cache. Without this a stale width (e.g. measured for
+        // an empty text) is reused when the measure spec changes and the text gets clipped.
+        batteryTextLayout.forceLayout();
+        batteryTextLayout.measure(getTextWidthMeasureSpec(widthMeasureSpec), heightMeasureSpec);
         final int measuredWidth = (int) (batteryTextLayout.getMeasuredWidth() + batteryTextOffsetX);
         setMeasuredDimension(measuredWidth, batteryTextLayout.getMeasuredHeight());
+    }
+
+    private int getTextWidthMeasureSpec(int widthMeasureSpec) {
+        int mode = MeasureSpec.getMode(widthMeasureSpec);
+        if (mode == MeasureSpec.UNSPECIFIED) return widthMeasureSpec;
+
+        int size = Math.max(0, MeasureSpec.getSize(widthMeasureSpec) - (int) batteryTextOffsetX);
+        return MeasureSpec.makeMeasureSpec(size, mode);
     }
 
     @Override
