@@ -81,6 +81,8 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.app.NotificationCompat;
 import androidx.core.app.NotificationManagerCompat;
 import androidx.core.content.ContextCompat;
+import androidx.core.view.DisplayCutoutCompat;
+import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.core.view.WindowInsetsControllerCompat;
@@ -111,7 +113,7 @@ import java.util.concurrent.TimeUnit;
 public class Utility {
     private static final String SCREENSAVER_ENABLED = "screensaver_enabled";
     private static final String SCREENSAVER_COMPONENTS = "screensaver_components";
-    private static final String TAG = "NightDreamUtility";
+    private static final String TAG = Utility.class.getSimpleName();
 
     public static void prepareDirectory(File directory) {
         if (directory.exists()) {
@@ -605,26 +607,29 @@ public class Utility {
         }
     }
 
-    public static Rect getSafeWindowRect(Activity context) {
-        Rect rect = new Rect();
-        Point displaySize = getDisplaySize(context);
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
-            WindowInsets insets = context.getWindow().getDecorView().getRootWindowInsets();
-            if (insets != null) {
-                DisplayCutout displayCutout = insets.getDisplayCutout();
-                if (displayCutout != null) {
-                    rect.bottom = displaySize.y - displayCutout.getSafeInsetBottom();
-                    rect.left = displayCutout.getSafeInsetLeft();
-                    rect.right = displaySize.x - displayCutout.getSafeInsetRight();
-                    rect.top = displayCutout.getSafeInsetTop();
-                    return rect;
-                }
-            }
-        }
-        rect.left = 0;
-        rect.top = 0;
-        rect.bottom = displaySize.y;
-        rect.right = displaySize.x;
+    @NonNull
+    public static Rect getSafeWindowRect(@NonNull Activity context) {
+        WindowInsetsCompat insets =
+                ViewCompat.getRootWindowInsets(context.getWindow().getDecorView());
+        DisplayCutoutCompat cutout = (insets == null) ? null : insets.getDisplayCutout();
+        return getSafeWindowRect(getDisplaySize(context), cutout);
+    }
+
+    /**
+     * Returns the part of the display that is not covered by the display cutout. System bars
+     * are deliberately ignored: the app runs immersive and they only appear temporarily.
+     */
+    @NonNull
+    public static Rect getSafeWindowRect(
+            @NonNull Point displaySize, @Nullable DisplayCutoutCompat cutout
+    ) {
+        Rect rect = new Rect(0, 0, displaySize.x, displaySize.y);
+        if (cutout == null) return rect;
+
+        rect.left = cutout.getSafeInsetLeft();
+        rect.top = cutout.getSafeInsetTop();
+        rect.right = displaySize.x - cutout.getSafeInsetRight();
+        rect.bottom = displaySize.y - cutout.getSafeInsetBottom();
         return rect;
     }
 

@@ -48,11 +48,8 @@ import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.PopupMenu;
 import androidx.core.content.ContextCompat;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
 import de.jbio.radiowecker.receivers.NotificationReceiver;
 import androidx.core.view.WindowCompat;
-import androidx.core.view.WindowInsetsCompat;
 import androidx.fragment.app.FragmentManager;
 
 import de.jbio.radiowecker.events.AppEventBus;
@@ -275,13 +272,6 @@ public class NightDreamActivity extends AppCompatActivity
         sidePanelLeft = findViewById(R.id.side_menu_left);
         sidePanelRight = findViewById(R.id.side_menu_right);
         findViewById(R.id.flashlight_icon).setOnLongClickListener(this::onTorchLongClick);
-
-        View topPanel = findViewById(R.id.topPanel);
-        ViewCompat.setOnApplyWindowInsetsListener(topPanel, (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, v.getPaddingBottom());
-            return insets;
-        });
 
         ImageView background_image = findViewById(R.id.background_view);
         background_image.setOnTouchListener(this);

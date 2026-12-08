@@ -71,6 +71,8 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
 
 import de.jbio.radiowecker.Config;
 import de.jbio.radiowecker.Graphics;
@@ -516,6 +518,10 @@ public class NightDreamUI {
         radioIcon = rootView.findViewById(R.id.radio_icon);
         sidePanelLeft = rootView.findViewById(R.id.side_menu_left);
         sidePanelRight = rootView.findViewById(R.id.side_menu_right);
+        ViewCompat.setOnApplyWindowInsetsListener(topPanel, (v, insets) -> {
+            onApplyWindowInsets(insets);
+            return insets;
+        });
 
         backgroundImages[0] = rootView.findViewById(R.id.background_view);
         backgroundImages[1] = rootView.findViewById(R.id.background_view2);
@@ -611,9 +617,26 @@ public class NightDreamUI {
     };
 
     private void configureSafeRect() {
-        Point displaySize = Utility.getDisplaySize(mContext);
-        Rect safeRect = Utility.getSafeWindowRect((Activity) mContext);
+        if (applySafeRect(Utility.getSafeWindowRect((Activity) mContext))) {
+            // reposition the clock
+            setClockPosition(getConfiguration());
+        }
+    }
 
+    private void onApplyWindowInsets(WindowInsetsCompat insets) {
+        // Only the display cutout is taken into account. The system bars are hidden and must not
+        // shift the panels while they are shown temporarily (rotation, popups, side panel).
+        Point displaySize = Utility.getDisplaySize(mContext);
+        applySafeRect(Utility.getSafeWindowRect(displaySize, insets.getDisplayCutout()));
+    }
+
+    /**
+     * Pads the panels so that they stay clear of the display cutout.
+     *
+     * @return true if the safe area is smaller than the display
+     */
+    private boolean applySafeRect(Rect safeRect) {
+        Point displaySize = Utility.getDisplaySize(mContext);
         sidePanelLeft.setPaddingLeft(safeRect.left);
         sidePanelRight.setPaddingRight(displaySize.x - safeRect.right);
 
@@ -622,14 +645,9 @@ public class NightDreamUI {
         bottomPanelLayout.setPaddingHorizontal(paddingHorizontal);
         bottomPanelLayout.getLayoutParams().height = baseHeight + (displaySize.y - safeRect.bottom);
         topPanel.setPadding(paddingHorizontal, safeRect.top, paddingHorizontal, 0);
-        if (
-                safeRect.left > 0 || safeRect.top > 0
-                        || (displaySize.y - safeRect.bottom) > 0
-                        || (displaySize.x - safeRect.right) > 0
-        ) {
-            // reposition the clock
-            setClockPosition(getConfiguration());
-        }
+        return safeRect.left > 0 || safeRect.top > 0
+                || (displaySize.y - safeRect.bottom) > 0
+                || (displaySize.x - safeRect.right) > 0;
     }
 
     private void postBackgroundImageChange() {
