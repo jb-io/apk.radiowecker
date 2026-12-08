@@ -67,6 +67,21 @@ public class AlarmClock extends RelativeLayout {
     private AlarmSliderView alarmSliderView = null;
     private boolean useAlarmStopSlider = false;
     private String alarmSliderOrientation = Settings.ALARM_SLIDER_ORIENTATION_HORIZONTAL;
+    private final int[] sliderLocation = new int[2];
+    private final int[] ownLocation = new int[2];
+    private final Runnable updateLabelRunnable = this::updateLabel;
+    // true while the label is placed by an estimate instead of the real slider bounds
+    private boolean sliderLeftEstimated = false;
+    // the slider positions itself, so its bounds may change without a change of this view
+    private final OnLayoutChangeListener sliderLayoutListener =
+            (v, l, t, r, b, oldL, oldT, oldR, oldB) -> {
+                // a slider shown again keeps its old bounds, so check the estimate too
+                if (l != oldL || r != oldR || sliderLeftEstimated) {
+                    // never change layout params during a layout pass
+                    removeCallbacks(updateLabelRunnable);
+                    post(updateLabelRunnable);
+                }
+            };
 
     public AlarmClock(Context context) {
         super(context);
@@ -249,6 +264,7 @@ public class AlarmClock extends RelativeLayout {
     protected void onDetachedFromWindow() {
         super.onDetachedFromWindow();
         AppEventBus.removeListener(eventListener);
+        removeCallbacks(updateLabelRunnable);
     }
 
     public void setLocked(boolean on) {
@@ -317,9 +333,11 @@ public class AlarmClock extends RelativeLayout {
     public void setAlarmSliderView(@Nullable AlarmSliderView sliderView) {
         if (alarmSliderView != null) {
             alarmSliderView.setOnSlideListener(null);
+            alarmSliderView.removeOnLayoutChangeListener(sliderLayoutListener);
         }
         alarmSliderView = sliderView;
         if (sliderView != null) {
+            sliderView.addOnLayoutChangeListener(sliderLayoutListener);
             sliderView.setOnSlideListener(new AlarmSliderView.OnSlideListener() {
                 @Override
                 public void onSlideStop() {
@@ -368,20 +386,18 @@ public class AlarmClock extends RelativeLayout {
         if (isHorizontalSliderShown()) {
             int w = getWidth();
             if (w == 0) {
-                post(this::updateLabel);
+                removeCallbacks(updateLabelRunnable);
+                post(updateLabelRunnable);
                 return;
             }
 
-            int maxSliderWidth =
-                    getResources().getDimensionPixelSize(R.dimen.alarm_slider_max_length);
-            int actualSliderWidth = Math.min(w, maxSliderWidth);
-            int sliderLeft = (w - actualSliderWidth) / 2;
+            int sliderLeft = getSliderLeft(w);
 
             alarmTimeTextView.measure(MeasureSpec.UNSPECIFIED, MeasureSpec.UNSPECIFIED);
             int textWidth = alarmTimeTextView.getMeasuredWidth();
             int margin = Utility.dpToPx(getContext(), 20);
 
-            if (textWidth + margin < sliderLeft) {
+            if (getPaddingLeft() + textWidth + margin < sliderLeft) {
                 alarmTimeTextView.setVisibility(VISIBLE);
                 lp.removeRule(RelativeLayout.CENTER_IN_PARENT);
                 lp.addRule(RelativeLayout.ALIGN_PARENT_LEFT);
@@ -389,6 +405,7 @@ public class AlarmClock extends RelativeLayout {
                 alarmTimeTextView.setVisibility(GONE);
             }
         } else {
+            sliderLeftEstimated = false;
             String alarmString = alarmClockView.getAlarmTimeFormatted();
             if (alarmString.isEmpty() || alarmClockView.isUserChangesAlarmTime()) {
                 alarmTimeTextView.setVisibility(GONE);
@@ -400,6 +417,25 @@ public class AlarmClock extends RelativeLayout {
         }
         alarmTimeTextView.setLayoutParams(lp);
         alarmTimeTextView.requestLayout();
+    }
+
+    /**
+     * Left edge of the horizontal slider in the coordinates of this view. The slider is placed
+     * in another parent, so its real bounds are used once it is laid out. Until then the
+     * position is estimated: centered with its maximum length.
+     */
+    private int getSliderLeft(int width) {
+        if (alarmSliderView.getVisibility() == VISIBLE && alarmSliderView.isLaidOut()
+                && alarmSliderView.getWidth() > 0) {
+            alarmSliderView.getLocationInWindow(sliderLocation);
+            getLocationInWindow(ownLocation);
+            sliderLeftEstimated = false;
+            return sliderLocation[0] - ownLocation[0];
+        }
+        sliderLeftEstimated = true;
+        int maxSliderWidth =
+                getResources().getDimensionPixelSize(R.dimen.alarm_slider_max_length);
+        return (width - Math.min(width, maxSliderWidth)) / 2;
     }
 
     public void snooze() {
