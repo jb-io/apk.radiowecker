@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">Исчезать через</string>
     <string name="alarmFadeInMaxVolumePercent">максимальная громкость</string>
     <string name="alarmName">Название будильника</string>
+    <string name="alarmSliderDescriptionHorizontal">Ползунок будильника: сдвиньте вправо, чтобы выключить, влево — чтобы отложить.</string>
+    <string name="alarmSliderDescriptionVertical">Ползунок будильника: сдвиньте вверх, чтобы выключить, вниз — чтобы отложить.</string>
+    <string name="alarmSliderOrientationHorizontal">Горизонтально</string>
+    <string name="alarmSliderOrientationTitle">Ориентация ползунка</string>
+    <string name="alarmSliderOrientationVertical">Вертикально</string>
     <string name="alarmStartDate">Включить следующий будильник</string>
     <string name="alarmStartsFrom">От</string>
     <string name="alarmUpcoming">Время будильника</string>

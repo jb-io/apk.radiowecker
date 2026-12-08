@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">fade in duration</string>
     <string name="alarmFadeInMaxVolumePercent">maximum volume</string>
     <string name="alarmName">Name of the alarm</string>
+    <string name="alarmSliderDescriptionHorizontal">Drsnik budilke: povlecite desno za ustavitev, levo za dremež.</string>
+    <string name="alarmSliderDescriptionVertical">Drsnik budilke: povlecite gor za ustavitev, dol za dremež.</string>
+    <string name="alarmSliderOrientationHorizontal">Vodoravno</string>
+    <string name="alarmSliderOrientationTitle">Usmerjenost drsnika</string>
+    <string name="alarmSliderOrientationVertical">Navpično</string>
     <string name="alarmStartDate">Next alarm on</string>
     <string name="alarmStartsFrom">od</string>
     <string name="alarmUpcoming">Naslednji alarm</string>

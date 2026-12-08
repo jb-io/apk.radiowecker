@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">Yavaş açılma süresi</string>
     <string name="alarmFadeInMaxVolumePercent">maksimum ses seviyesi</string>
     <string name="alarmName">Alarmın adı</string>
+    <string name="alarmSliderDescriptionHorizontal">Alarm kaydırıcısı: durdurmak için sağa, ertelemek için sola kaydırın.</string>
+    <string name="alarmSliderDescriptionVertical">Alarm kaydırıcısı: durdurmak için yukarı, ertelemek için aşağı kaydırın.</string>
+    <string name="alarmSliderOrientationHorizontal">Yatay</string>
+    <string name="alarmSliderOrientationTitle">Kaydırıcı yönü</string>
+    <string name="alarmSliderOrientationVertical">Dikey</string>
     <string name="alarmStartDate">Sonraki alarm açık</string>
     <string name="alarmStartsFrom">Başlangıç</string>
     <string name="alarmUpcoming">Yaklaşan alarm</string>

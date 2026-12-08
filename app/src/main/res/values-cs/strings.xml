@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">doba zesilování</string>
     <string name="alarmFadeInMaxVolumePercent">maximální hlasitost</string>
     <string name="alarmName">Název budíku</string>
+    <string name="alarmSliderDescriptionHorizontal">Posuvník budíku: posuňte doprava pro vypnutí, doleva pro odložení.</string>
+    <string name="alarmSliderDescriptionVertical">Posuvník budíku: posuňte nahoru pro vypnutí, dolů pro odložení.</string>
+    <string name="alarmSliderOrientationHorizontal">Vodorovně</string>
+    <string name="alarmSliderOrientationTitle">Orientace posuvníku</string>
+    <string name="alarmSliderOrientationVertical">Svisle</string>
     <string name="alarmStartDate">Následující budík v</string>
     <string name="alarmStartsFrom">od</string>
     <string name="alarmUpcoming">Následující budík</string>

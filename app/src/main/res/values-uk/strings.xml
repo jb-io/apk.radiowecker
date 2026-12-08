@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">тривалість наростання</string>
     <string name="alarmFadeInMaxVolumePercent">максимальна гучність</string>
     <string name="alarmName">Назва будильника</string>
+    <string name="alarmSliderDescriptionHorizontal">Повзунок будильника: посуньте вправо, щоб вимкнути, вліво — щоб відкласти.</string>
+    <string name="alarmSliderDescriptionVertical">Повзунок будильника: посуньте вгору, щоб вимкнути, вниз — щоб відкласти.</string>
+    <string name="alarmSliderOrientationHorizontal">Горизонтально</string>
+    <string name="alarmSliderOrientationTitle">Орієнтація повзунка</string>
+    <string name="alarmSliderOrientationVertical">Вертикально</string>
     <string name="alarmStartDate">Наступний будильник</string>
     <string name="alarmStartsFrom">Початок</string>
     <string name="alarmUpcoming">Старт будильника</string>

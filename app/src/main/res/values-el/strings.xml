@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">fade in duration</string>
     <string name="alarmFadeInMaxVolumePercent">maximum volume</string>
     <string name="alarmName">Name of the alarm</string>
+    <string name="alarmSliderDescriptionHorizontal">Ρυθμιστικό αφύπνισης: σύρετε δεξιά για διακοπή, αριστερά για αναβολή.</string>
+    <string name="alarmSliderDescriptionVertical">Ρυθμιστικό αφύπνισης: σύρετε πάνω για διακοπή, κάτω για αναβολή.</string>
+    <string name="alarmSliderOrientationHorizontal">Οριζόντια</string>
+    <string name="alarmSliderOrientationTitle">Προσανατολισμός ρυθμιστικού</string>
+    <string name="alarmSliderOrientationVertical">Κατακόρυφα</string>
     <string name="alarmStartDate">Next alarm on</string>
     <string name="alarmStartsFrom">from</string>
     <string name="alarmUpcoming">Upcoming alarm</string>

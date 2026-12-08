@@ -132,6 +132,15 @@
             android:defaultValue="@array/optionsStopAlarmsValuesDefault"
             app:iconSpaceReserved="false"/>
 
+        <ListPreference
+            android:defaultValue="horizontal"
+            android:entries="@array/alarmSliderOrientationEntries"
+            android:entryValues="@array/alarmSliderOrientationValues"
+            android:key="alarmSliderOrientation"
+            android:title="@string/alarmSliderOrientationTitle"
+            app:iconSpaceReserved="false"
+            app:useSimpleSummaryProvider="true" />
+
         <SwitchPreferenceCompat
             android:summary="@string/notifyForUpcomingAlarmsSummary"
             app:defaultValue="false"

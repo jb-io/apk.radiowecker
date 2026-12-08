@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">จางหายไปตามระยะเวลา</string>
     <string name="alarmFadeInMaxVolumePercent">ปริมาณสูงสุด</string>
     <string name="alarmName">ชื่อของการปลุก</string>
+    <string name="alarmSliderDescriptionHorizontal">แถบเลื่อนปลุก: เลื่อนไปทางขวาเพื่อหยุด ไปทางซ้ายเพื่อเลื่อนปลุก</string>
+    <string name="alarmSliderDescriptionVertical">แถบเลื่อนปลุก: เลื่อนขึ้นเพื่อหยุด เลื่อนลงเพื่อเลื่อนปลุก</string>
+    <string name="alarmSliderOrientationHorizontal">แนวนอน</string>
+    <string name="alarmSliderOrientationTitle">ทิศทางของแถบเลื่อน</string>
+    <string name="alarmSliderOrientationVertical">แนวตั้ง</string>
     <string name="alarmStartDate">เปิดปลุกครั้งถัดไป</string>
     <string name="alarmStartsFrom">จาก</string>
     <string name="alarmUpcoming">การปลุกที่กำลังจะเกิดขึ้น</string>

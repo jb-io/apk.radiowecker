@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">Durata dissolvenza iniziale</string>
     <string name="alarmFadeInMaxVolumePercent">volume massimo</string>
     <string name="alarmName">Nome della sveglia</string>
+    <string name="alarmSliderDescriptionHorizontal">Cursore della sveglia: scorri a destra per fermare, a sinistra per posticipare.</string>
+    <string name="alarmSliderDescriptionVertical">Cursore della sveglia: scorri in alto per fermare, in basso per posticipare.</string>
+    <string name="alarmSliderOrientationHorizontal">Orizzontale</string>
+    <string name="alarmSliderOrientationTitle">Orientamento del cursore</string>
+    <string name="alarmSliderOrientationVertical">Verticale</string>
     <string name="alarmStartDate">Prossimo allarme alle</string>
     <string name="alarmStartsFrom">Dalle</string>
     <string name="alarmUpcoming">Sveglia imminente</string>

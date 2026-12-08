@@ -90,8 +90,6 @@ public class AlarmClockView extends View {
     public boolean useAlarmStopSlider = false;
     private boolean useSingleTap = true;
     private boolean useLongPress = false;
-    private float sliderHandleX = -1;
-    private boolean isSliding = false;
     private int customColor = Color.parseColor("#2196F3");
     private int paddingHorizontal = 0;
     private ColorFilter customColorFilter;
@@ -145,8 +143,6 @@ public class AlarmClockView extends View {
                 handler.removeCallbacks(blink);
                 handler.removeCallbacks(powerNapTick);
                 blinkStateOn = false;
-                isSliding = false;
-                sliderHandleX = -1;
                 if (event instanceof OnAlarmStarted) {
                     activateAlarmUI();
                 } else {
@@ -301,7 +297,7 @@ public class AlarmClockView extends View {
     }
 
     public boolean isInteractive() {
-        return (FingerDown || FingerDownDeleteAlarm || isSliding);
+        return (FingerDown || FingerDownDeleteAlarm);
     }
 
     private float distance(Point a, Point b) {
@@ -318,9 +314,8 @@ public class AlarmClockView extends View {
         // the view should be visible before the user interacts with it
         if (!isClickable() || locked) return false;
 
-        if (useAlarmStopSlider && alarmIsRunning()) {
-            return handleAlarmSliderEvents(e);
-        }
+        // the slider is handled by AlarmSliderView
+        if (useAlarmStopSlider && alarmIsRunning()) return false;
 
         if (showRightCorner()) {
             boolean success = mGestureDetector.onTouchEvent(e) || handleAlarmCancelling(e);
@@ -434,53 +429,19 @@ public class AlarmClockView extends View {
         return false;
     }
 
-    private boolean handleAlarmSliderEvents(MotionEvent e) {
-        float x = e.getX();
-        float w = getWidth();
-        int maxSliderWidth = Utility.dpToPx(getContext(), 400);
-        float actualSliderWidth = Math.min(w, maxSliderWidth);
-        float sliderLeft = (w - actualSliderWidth) / 2;
+    /** Called by the AlarmSliderView when it was slid to "stop". */
+    void onSliderStop() {
+        if (!alarmIsRunning()) return;
+        stopAlarm();
+        postAlarmTime();
+        performHapticFeedbackLongPress();
+    }
 
-        float centerX = w / 2;
-        float handleRadius = touch_zone_radius / 3.0f;
-
-        switch (e.getAction()) {
-            case MotionEvent.ACTION_DOWN:
-                if (x >= sliderLeft && x <= sliderLeft + actualSliderWidth && Math.abs(x - centerX) < handleRadius * 3) {
-                    isSliding = true;
-                    sliderHandleX = x;
-                    invalidate();
-                    return true;
-                }
-                break;
-            case MotionEvent.ACTION_MOVE:
-                if (isSliding) {
-                    sliderHandleX = Math.max(sliderLeft, Math.min(x, sliderLeft + actualSliderWidth));
-                    invalidate();
-                    return true;
-                }
-                break;
-            case MotionEvent.ACTION_UP:
-            case MotionEvent.ACTION_CANCEL:
-                if (isSliding) {
-                    float totalSwipe = sliderHandleX - centerX;
-                    float threshold = actualSliderWidth / 4;
-                    if (totalSwipe < -threshold) {
-                        snooze();
-                        performHapticFeedbackLongPress();
-                    } else if (totalSwipe > threshold) {
-                        stopAlarm();
-                        postAlarmTime();
-                        performHapticFeedbackLongPress();
-                    }
-                    isSliding = false;
-                    sliderHandleX = -1;
-                    invalidate();
-                    return true;
-                }
-                break;
-        }
-        return false;
+    /** Called by the AlarmSliderView when it was slid to "snooze". */
+    void onSliderSnooze() {
+        if (!alarmIsRunning()) return;
+        snooze();
+        performHapticFeedbackLongPress();
     }
 
     private void performHapticFeedbackLongPress() {
@@ -563,9 +524,8 @@ public class AlarmClockView extends View {
         touch_zone_radius = Math.min(w, h);
         quiet_zone_size = touch_zone_radius / 4;
 
-        if (useAlarmStopSlider && alarmIsRunning()) {
-            drawSlider(canvas, w, h);
-        } else {
+        // while the alarm rings the AlarmSliderView replaces the hot corners
+        if (!useAlarmStopSlider || !alarmIsRunning()) {
             if (showLeftCorner()) {
                 cornerLeft.setCenter(paddingHorizontal, h);
                 cornerLeft.setRadius(touch_zone_radius);
@@ -650,65 +610,6 @@ public class AlarmClockView extends View {
                 paint.clearShadowLayer();
             }
         }
-    }
-
-    private void drawSlider(Canvas canvas, int w, int h) {
-        int maxSliderWidth = Utility.dpToPx(getContext(), 400);
-        float actualSliderWidth = Math.min(w, maxSliderWidth);
-        float sliderLeft = (w - actualSliderWidth) / 2;
-
-        float handleRadius = h * 0.8f / 2.0f;
-        float centerY = h / 2.0f;
-        float centerX = w / 2.0f;
-
-        // Draw Engraved Pill Background
-        RectF pillRect = new RectF(sliderLeft + 10, centerY - handleRadius, sliderLeft + actualSliderWidth - 10, centerY + handleRadius);
-
-        // Dark inner fill with semi-transparent dark rounded pill background (#99000000)
-        paint.setStyle(Paint.Style.FILL);
-        paint.setColor(Color.parseColor("#99000000"));
-        canvas.drawRoundRect(pillRect, handleRadius, handleRadius, paint);
-
-        // Engraved effect (subtle top shadow and bottom highlight)
-        paint.setStyle(Paint.Style.STROKE);
-        paint.setStrokeWidth(2.0f);
-
-        // Bottom highlight (white)
-        paint.setColor(Color.WHITE);
-        paint.setAlpha(50);
-        canvas.drawRoundRect(pillRect, handleRadius, handleRadius, paint);
-
-        // Top shadow (black)
-        canvas.save();
-        canvas.clipRect(pillRect.left, pillRect.top, pillRect.right, centerY);
-        paint.setColor(Color.BLACK);
-        paint.setAlpha(45);
-        canvas.drawRoundRect(pillRect, handleRadius, handleRadius, paint);
-        canvas.restore();
-
-        // Draw labels with soft text drop-shadow
-        paint.setStyle(Paint.Style.FILL);
-        paint.setAlpha(255);
-        paint.setTextSize(h / 3.2f);
-        paint.setTextAlign(Paint.Align.LEFT);
-        float labelY = centerY + (paint.getTextSize() / 3.0f); // Center vertically
-        float trackPadding = sliderLeft + handleRadius + 20;
-
-        paint.setColor(Color.WHITE);
-        paint.setShadowLayer(8f, 2f, 2f, Color.BLACK);
-        canvas.drawText(ctx.getString(R.string.action_snooze), trackPadding, labelY, paint);
-        paint.setTextAlign(Paint.Align.RIGHT);
-        canvas.drawText(ctx.getString(R.string.action_stop), sliderLeft + actualSliderWidth - handleRadius - 20, labelY, paint);
-        paint.clearShadowLayer();
-
-        // Draw Handle
-        float handleX = isSliding ? sliderHandleX : centerX;
-        float clampedHandleX = Math.max(sliderLeft + handleRadius + 10, Math.min(handleX, sliderLeft + actualSliderWidth - handleRadius - 10));
-
-        paint.setColor(customColor);
-        paint.setAlpha(blinkStateOn ? 255 : 200);
-        canvas.drawCircle(clampedHandleX, centerY, handleRadius - 4, paint);
-        paint.setColorFilter(null);
     }
 
     private boolean showAlarmTime() {
@@ -812,8 +713,6 @@ public class AlarmClockView extends View {
         handler.removeCallbacks(blink);
         handler.removeCallbacks(powerNapTick);
         this.blinkStateOn = false;
-        this.isSliding = false;
-        this.sliderHandleX = -1;
         if (!alarmIsRunning()) {
             SqliteIntentService.deleteAlarm(ctx, time);
         }

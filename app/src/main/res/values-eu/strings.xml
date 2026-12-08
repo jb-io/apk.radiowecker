@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">fade in duration</string>
     <string name="alarmFadeInMaxVolumePercent">maximum volume</string>
     <string name="alarmName">Name of the alarm</string>
+    <string name="alarmSliderDescriptionHorizontal">Alarmaren graduatzailea: irristatu eskuinera gelditzeko, ezkerrera atzeratzeko.</string>
+    <string name="alarmSliderDescriptionVertical">Alarmaren graduatzailea: irristatu gora gelditzeko, behera atzeratzeko.</string>
+    <string name="alarmSliderOrientationHorizontal">Horizontala</string>
+    <string name="alarmSliderOrientationTitle">Graduatzailearen orientazioa</string>
+    <string name="alarmSliderOrientationVertical">Bertikala</string>
     <string name="alarmStartDate">Next alarm on</string>
     <string name="alarmStartsFrom">from</string>
     <string name="alarmUpcoming">Upcoming alarm</string>

@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">Vervaag in duur</string>
     <string name="alarmFadeInMaxVolumePercent">maximaal volume</string>
     <string name="alarmName">Naam van het alarm</string>
+    <string name="alarmSliderDescriptionHorizontal">Wekkerschuifregelaar: schuif naar rechts om te stoppen, naar links om te sluimeren.</string>
+    <string name="alarmSliderDescriptionVertical">Wekkerschuifregelaar: schuif omhoog om te stoppen, omlaag om te sluimeren.</string>
+    <string name="alarmSliderOrientationHorizontal">Horizontaal</string>
+    <string name="alarmSliderOrientationTitle">Richting van de schuifregelaar</string>
+    <string name="alarmSliderOrientationVertical">Verticaal</string>
     <string name="alarmStartDate">Volgend alarm op</string>
     <string name="alarmStartsFrom">Van</string>
     <string name="alarmUpcoming">Aanstaand alarm</string>

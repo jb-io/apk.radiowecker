@@ -103,6 +103,7 @@ public class AlarmsPreferenceFragment extends PreferenceFragmentCompat {
     private void setupStopAlarmOptionsPreference() {
         MultiSelectListPreference pref = findPreference("optionsStopAlarms");
         if (pref != null) {
+            showSliderOrientationPreference(pref.getValues());
             pref.setOnPreferenceChangeListener((preference, newValue) -> {
                 @SuppressWarnings("unchecked")
                 Set<String> values = (Set<String>) newValue;
@@ -110,9 +111,16 @@ public class AlarmsPreferenceFragment extends PreferenceFragmentCompat {
                     Toast.makeText(getContext(), R.string.options_stop_alarms_error_min_one, Toast.LENGTH_LONG).show();
                     return false;
                 }
+                showSliderOrientationPreference(values);
                 return true;
             });
         }
+    }
+
+    private void showSliderOrientationPreference(Set<String> stopAlarmOptions) {
+        // value "2" of optionsStopAlarms is the slider, see Settings
+        boolean sliderSelected = stopAlarmOptions != null && stopAlarmOptions.contains("2");
+        showPreference("alarmSliderOrientation", sliderSelected);
     }
 
     private void setupAlarmClockPreferences() {

@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">تتلاشى في المدة</string>
     <string name="alarmFadeInMaxVolumePercent">الحد الأقصى للحجم</string>
     <string name="alarmName">اسم المنبه</string>
+    <string name="alarmSliderDescriptionHorizontal">شريط التنبيه: اسحب لليمين للإيقاف، ولليسار للغفوة.</string>
+    <string name="alarmSliderDescriptionVertical">شريط التنبيه: اسحب للأعلى للإيقاف، وللأسفل للغفوة.</string>
+    <string name="alarmSliderOrientationHorizontal">أفقي</string>
+    <string name="alarmSliderOrientationTitle">اتجاه الشريط</string>
+    <string name="alarmSliderOrientationVertical">عمودي</string>
     <string name="alarmStartDate">تشغيل المنبه التالي</string>
     <string name="alarmStartsFrom">من</string>
     <string name="alarmUpcoming">المنبه القادم</string>

@@ -191,8 +191,12 @@ public class BottomPanelLayout extends FrameLayout {
     }
 
     public void setAlarmUseSlider(boolean enabled) {
+        setAlarmUseSlider(enabled, Settings.ALARM_SLIDER_ORIENTATION_HORIZONTAL);
+    }
+
+    public void setAlarmUseSlider(boolean enabled, @NonNull String orientation) {
         if (view != null) {
-            view.setUseAlarmStopSlider(enabled);
+            view.setUseAlarmStopSlider(enabled, orientation);
         }
         setup();
     }

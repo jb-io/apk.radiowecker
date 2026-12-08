@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">se estompează în durată</string>
     <string name="alarmFadeInMaxVolumePercent">volum maxim</string>
     <string name="alarmName">Numele alarmei</string>
+    <string name="alarmSliderDescriptionHorizontal">Glisor alarmă: glisați la dreapta pentru oprire, la stânga pentru amânare.</string>
+    <string name="alarmSliderDescriptionVertical">Glisor alarmă: glisați în sus pentru oprire, în jos pentru amânare.</string>
+    <string name="alarmSliderOrientationHorizontal">Orizontal</string>
+    <string name="alarmSliderOrientationTitle">Orientarea glisorului</string>
+    <string name="alarmSliderOrientationVertical">Vertical</string>
     <string name="alarmStartDate">Următoarea alarmă este activată</string>
     <string name="alarmStartsFrom">din</string>
     <string name="alarmUpcoming">Alarma viitoare</string>

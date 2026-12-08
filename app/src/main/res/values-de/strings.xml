@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">Dauer</string>
     <string name="alarmFadeInMaxVolumePercent">maximale Lautstärke</string>
     <string name="alarmName">Name des Weckers</string>
+    <string name="alarmSliderDescriptionHorizontal">Wecker-Schieberegler: nach rechts schieben zum Beenden, nach links zum Schlummern.</string>
+    <string name="alarmSliderDescriptionVertical">Wecker-Schieberegler: nach oben schieben zum Beenden, nach unten zum Schlummern.</string>
+    <string name="alarmSliderOrientationHorizontal">Horizontal</string>
+    <string name="alarmSliderOrientationTitle">Ausrichtung des Schiebereglers</string>
+    <string name="alarmSliderOrientationVertical">Vertikal</string>
     <string name="alarmStartDate">Nächster Alarm am</string>
     <string name="alarmStartsFrom">ab</string>
     <string name="alarmUpcoming">Anstehende Weckzeit</string>

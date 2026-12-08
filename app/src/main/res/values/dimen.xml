@@ -1,4 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- base height of the bottom panel, see NightDreamUI.configureSafeRect() -->
+    <dimen name="alarm_slider_band_height">60dp</dimen>
+    <!-- distance of the horizontal slider to the bottom of the band -->
+    <dimen name="alarm_slider_bottom_gap">24dp</dimen>
+    <dimen name="alarm_slider_label_min_text_size">11sp</dimen>
+    <dimen name="alarm_slider_label_text_size">20sp</dimen>
+    <dimen name="alarm_slider_margin">8dp</dimen>
+    <dimen name="alarm_slider_max_length">520dp</dimen>
+    <!-- the clock area next to the vertical slider must be at least this wide and high -->
+    <dimen name="alarm_slider_min_clock_size">96dp</dimen>
+    <dimen name="alarm_slider_min_length">176dp</dimen>
+    <dimen name="alarm_slider_thickness">64dp</dimen>
+    <!-- handle diameter of the vertical slider, larger than the horizontal one -->
+    <dimen name="alarm_slider_vertical_handle_size">77dp</dimen>
+    <!-- wider than the handle needs, so that upright labels fit -->
+    <dimen name="alarm_slider_vertical_thickness">120dp</dimen>
     <dimen name="preference_horizontal_margin">16dp</dimen>
 </resources>

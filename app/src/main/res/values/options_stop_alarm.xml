@@ -16,4 +16,14 @@
     <string-array name="optionsStopAlarmsValuesDefault">
         <item>2</item>
     </string-array>
+
+    <string-array name="alarmSliderOrientationEntries">
+        <item>@string/alarmSliderOrientationHorizontal</item>
+        <item>@string/alarmSliderOrientationVertical</item>
+    </string-array>
+
+    <string-array name="alarmSliderOrientationValues" translatable="false">
+        <item>horizontal</item>
+        <item>vertical</item>
+    </string-array>
 </resources>

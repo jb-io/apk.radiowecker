@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">fade in duration</string>
     <string name="alarmFadeInMaxVolumePercent">maximum volume</string>
     <string name="alarmName">Name of the alarm</string>
+    <string name="alarmSliderDescriptionHorizontal">Alarm slider: slide right to stop, slide left to snooze.</string>
+    <string name="alarmSliderDescriptionVertical">Alarm slider: slide up to stop, slide down to snooze.</string>
+    <string name="alarmSliderOrientationHorizontal">Horizontal</string>
+    <string name="alarmSliderOrientationTitle">Slider orientation</string>
+    <string name="alarmSliderOrientationVertical">Vertical</string>
     <string name="alarmStartDate">Next alarm on</string>
     <string name="alarmStartsFrom">from</string>
     <string name="alarmSwipeModeAlarm" tools:ignore="MissingTranslation">Normal alarm</string>

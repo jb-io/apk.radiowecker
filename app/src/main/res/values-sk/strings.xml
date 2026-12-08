@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">fade in duration</string>
     <string name="alarmFadeInMaxVolumePercent">maximum volume</string>
     <string name="alarmName">Name of the alarm</string>
+    <string name="alarmSliderDescriptionHorizontal">Posúvač budíka: posuňte doprava na vypnutie, doľava na odloženie.</string>
+    <string name="alarmSliderDescriptionVertical">Posúvač budíka: posuňte nahor na vypnutie, nadol na odloženie.</string>
+    <string name="alarmSliderOrientationHorizontal">Vodorovne</string>
+    <string name="alarmSliderOrientationTitle">Orientácia posúvača</string>
+    <string name="alarmSliderOrientationVertical">Zvisle</string>
     <string name="alarmStartDate">Next alarm on</string>
     <string name="alarmStartsFrom">from</string>
     <string name="alarmUpcoming">Upcoming alarm</string>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="alarm_slider_label_text_size">24sp</dimen>
+    <dimen name="alarm_slider_max_length">640dp</dimen>
+    <dimen name="alarm_slider_min_length">240dp</dimen>
+    <dimen name="alarm_slider_thickness">80dp</dimen>
+    <dimen name="alarm_slider_vertical_handle_size">97dp</dimen>
+    <dimen name="alarm_slider_vertical_thickness">150dp</dimen>
+</resources>

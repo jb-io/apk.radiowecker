@@ -40,10 +40,13 @@ import android.view.ViewConfiguration;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.core.content.ContextCompat;
 
 import de.jbio.radiowecker.R;
 import de.jbio.radiowecker.SetAlarmClockActivity;
+import de.jbio.radiowecker.Settings;
 import de.jbio.radiowecker.Utility;
 import de.jbio.radiowecker.events.AppEventBus;
 import de.jbio.radiowecker.events.OnAlarmDeleted;
@@ -61,6 +64,9 @@ public class AlarmClock extends RelativeLayout {
     private int customSecondaryColor = Color.parseColor("#C2C2C2");
     private boolean hasUserInteraction = false;
     private SimpleTime currentlyActiveAlarm = null;
+    private AlarmSliderView alarmSliderView = null;
+    private boolean useAlarmStopSlider = false;
+    private String alarmSliderOrientation = Settings.ALARM_SLIDER_ORIENTATION_HORIZONTAL;
 
     public AlarmClock(Context context) {
         super(context);
@@ -247,12 +253,18 @@ public class AlarmClock extends RelativeLayout {
 
     public void setLocked(boolean on) {
         alarmClockView.setLocked(on);
+        if (alarmSliderView != null) {
+            alarmSliderView.setLocked(on);
+        }
     }
 
     public void setCustomColor(int primary, int secondary) {
         customSecondaryColor = secondary;
         initColorFilters();
         alarmClockView.setCustomColor(primary);
+        if (alarmSliderView != null) {
+            alarmSliderView.setCustomColor(primary, secondary);
+        }
         ColorStateList colorStateList = new ColorStateList(
                 new int[][]{
                         new int[]{android.R.attr.state_pressed},
@@ -282,7 +294,8 @@ public class AlarmClock extends RelativeLayout {
     }
 
     public boolean isInteractive() {
-        return hasUserInteraction || alarmClockView.isInteractive();
+        return hasUserInteraction || alarmClockView.isInteractive()
+                || (alarmSliderView != null && alarmSliderView.isSliding());
     }
 
     @Override
@@ -297,23 +310,70 @@ public class AlarmClock extends RelativeLayout {
         alarmClockView.activateAlarmUI();
     }
 
+    /**
+     * Connects the slider that stops or snoozes a ringing alarm. The slider triggers the same
+     * actions as before in {@link AlarmClockView}.
+     */
+    public void setAlarmSliderView(@Nullable AlarmSliderView sliderView) {
+        if (alarmSliderView != null) {
+            alarmSliderView.setOnSlideListener(null);
+        }
+        alarmSliderView = sliderView;
+        if (sliderView != null) {
+            sliderView.setOnSlideListener(new AlarmSliderView.OnSlideListener() {
+                @Override
+                public void onSlideStop() {
+                    alarmClockView.onSliderStop();
+                }
+
+                @Override
+                public void onSlideSnooze() {
+                    alarmClockView.onSliderSnooze();
+                }
+
+                @Override
+                public void onOrientationChanged() {
+                    // a vertical slider without room falls back to the bottom panel
+                    updateLabel();
+                }
+            });
+        }
+        setUseAlarmStopSlider(useAlarmStopSlider, alarmSliderOrientation);
+    }
+
     public void setUseAlarmStopSlider(boolean enabled) {
-        alarmClockView.setUseAlarmStopSlider(enabled);
+        setUseAlarmStopSlider(enabled, alarmSliderOrientation);
+    }
+
+    public void setUseAlarmStopSlider(boolean enabled, @NonNull String orientation) {
+        useAlarmStopSlider = enabled;
+        alarmSliderOrientation = orientation;
+        // without slider view fall back to the hot corner, otherwise the alarm can't be stopped
+        alarmClockView.setUseAlarmStopSlider(enabled && alarmSliderView != null);
+        if (alarmSliderView != null) {
+            alarmSliderView.configure(enabled, orientation);
+        }
         updateLabel();
+    }
+
+    private boolean isHorizontalSliderShown() {
+        return AlarmHandlerService.alarmIsRunning() && alarmClockView.useAlarmStopSlider
+                && alarmSliderView != null && !alarmSliderView.isVertical();
     }
 
     private void updateLabel() {
         LayoutParams lp = (LayoutParams) alarmTimeTextView.getLayoutParams();
         if (lp == null) return;
 
-        if (AlarmHandlerService.alarmIsRunning() && alarmClockView.useAlarmStopSlider) {
+        if (isHorizontalSliderShown()) {
             int w = getWidth();
             if (w == 0) {
                 post(this::updateLabel);
                 return;
             }
 
-            int maxSliderWidth = Utility.dpToPx(getContext(), 400);
+            int maxSliderWidth =
+                    getResources().getDimensionPixelSize(R.dimen.alarm_slider_max_length);
             int actualSliderWidth = Math.min(w, maxSliderWidth);
             int sliderLeft = (w - actualSliderWidth) / 2;
 
@@ -352,6 +412,9 @@ public class AlarmClock extends RelativeLayout {
 
     public void setPaddingHorizontal(int paddingHorizontal) {
         alarmClockView.setPaddingHorizontal(paddingHorizontal);
+        if (alarmSliderView != null) {
+            alarmSliderView.setSideInset(paddingHorizontal);
+        }
         alarmTimeTextView.setMaxWidth(getWidth() - 2 * alarmClockView.touch_zone_radius);
     }
 

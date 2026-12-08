@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">falme i varighed</string>
     <string name="alarmFadeInMaxVolumePercent">maksimal lydstyrke</string>
     <string name="alarmName">Navnet på alarmen</string>
+    <string name="alarmSliderDescriptionHorizontal">Alarmskyder: skub til højre for at stoppe, til venstre for at udsætte.</string>
+    <string name="alarmSliderDescriptionVertical">Alarmskyder: skub op for at stoppe, ned for at udsætte.</string>
+    <string name="alarmSliderOrientationHorizontal">Vandret</string>
+    <string name="alarmSliderOrientationTitle">Skyderens retning</string>
+    <string name="alarmSliderOrientationVertical">Lodret</string>
     <string name="alarmStartDate">Næste alarm</string>
     <string name="alarmStartsFrom">fra</string>
     <string name="alarmUpcoming">Kommende alarm</string>

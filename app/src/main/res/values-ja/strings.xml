@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">fade in duration</string>
     <string name="alarmFadeInMaxVolumePercent">maximum volume</string>
     <string name="alarmName">Name of the alarm</string>
+    <string name="alarmSliderDescriptionHorizontal">アラームスライダー: 右にスライドで停止、左にスライドでスヌーズ。</string>
+    <string name="alarmSliderDescriptionVertical">アラームスライダー: 上にスライドで停止、下にスライドでスヌーズ。</string>
+    <string name="alarmSliderOrientationHorizontal">横</string>
+    <string name="alarmSliderOrientationTitle">スライダーの向き</string>
+    <string name="alarmSliderOrientationVertical">縦</string>
     <string name="alarmStartDate">Next alarm on</string>
     <string name="alarmStartsFrom">from</string>
     <string name="alarmUpcoming">Upcoming alarm</string>

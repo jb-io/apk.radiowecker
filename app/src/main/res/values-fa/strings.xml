@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">در مدت زمان محو شدن</string>
     <string name="alarmFadeInMaxVolumePercent">حداکثر حجم</string>
     <string name="alarmName">نام زنگ هشدار</string>
+    <string name="alarmSliderDescriptionHorizontal">لغزنده هشدار: برای توقف به راست و برای تعویق به چپ بکشید.</string>
+    <string name="alarmSliderDescriptionVertical">لغزنده هشدار: برای توقف به بالا و برای تعویق به پایین بکشید.</string>
+    <string name="alarmSliderOrientationHorizontal">افقی</string>
+    <string name="alarmSliderOrientationTitle">جهت لغزنده</string>
+    <string name="alarmSliderOrientationVertical">عمودی</string>
     <string name="alarmStartDate">زنگ بعدی روشن است</string>
     <string name="alarmStartsFrom">از</string>
     <string name="alarmUpcoming">زنگ هشدار آینده</string>

@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">Blijede u trajanju</string>
     <string name="alarmFadeInMaxVolumePercent">maksimalan volumen</string>
     <string name="alarmName">Naziv alarma</string>
+    <string name="alarmSliderDescriptionHorizontal">Klizač alarma: povucite udesno za zaustavljanje, ulijevo za odgodu.</string>
+    <string name="alarmSliderDescriptionVertical">Klizač alarma: povucite gore za zaustavljanje, dolje za odgodu.</string>
+    <string name="alarmSliderOrientationHorizontal">Vodoravno</string>
+    <string name="alarmSliderOrientationTitle">Orijentacija klizača</string>
+    <string name="alarmSliderOrientationVertical">Okomito</string>
     <string name="alarmStartDate">Sljedeći alarm uključen</string>
     <string name="alarmStartsFrom">Iz</string>
     <string name="alarmUpcoming">Dolazni alarm</string>

@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">淡入持续时间</string>
     <string name="alarmFadeInMaxVolumePercent">最大音量</string>
     <string name="alarmName">警报名称</string>
+    <string name="alarmSliderDescriptionHorizontal">闹钟滑块：向右滑动停止，向左滑动贪睡。</string>
+    <string name="alarmSliderDescriptionVertical">闹钟滑块：向上滑动停止，向下滑动贪睡。</string>
+    <string name="alarmSliderOrientationHorizontal">水平</string>
+    <string name="alarmSliderOrientationTitle">滑块方向</string>
+    <string name="alarmSliderOrientationVertical">垂直</string>
     <string name="alarmStartDate">下一个闹钟开启</string>
     <string name="alarmStartsFrom">从</string>
     <string name="alarmUpcoming">即将到来的警报</string>

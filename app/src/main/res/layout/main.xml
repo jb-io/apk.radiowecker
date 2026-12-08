@@ -167,6 +167,13 @@
             android:layout_height="60dp"/>
     </LinearLayout>
 
+    <!-- size and position are set by AlarmSliderView itself -->
+    <de.jbio.radiowecker.ui.AlarmSliderView
+        android:id="@+id/alarmSlider"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone" />
+
     <de.jbio.radiowecker.ui.NotificationPreviewLayout
         android:id="@+id/notification_preview"
         android:layout_width="wrap_content"

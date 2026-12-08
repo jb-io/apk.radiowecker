@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">Tid för at tona ut alarm</string>
     <string name="alarmFadeInMaxVolumePercent">maximal volym</string>
     <string name="alarmName">Namn på larmet</string>
+    <string name="alarmSliderDescriptionHorizontal">Larmreglage: dra åt höger för att stoppa, åt vänster för att snooza.</string>
+    <string name="alarmSliderDescriptionVertical">Larmreglage: dra uppåt för att stoppa, nedåt för att snooza.</string>
+    <string name="alarmSliderOrientationHorizontal">Vågrätt</string>
+    <string name="alarmSliderOrientationTitle">Reglagets riktning</string>
+    <string name="alarmSliderOrientationVertical">Lodrätt</string>
     <string name="alarmStartDate">Nästa alarm</string>
     <string name="alarmStartsFrom">Från</string>
     <string name="alarmUpcoming">Kommande alarm</string>

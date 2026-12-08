@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">fade in duration</string>
     <string name="alarmFadeInMaxVolumePercent">maximum volume</string>
     <string name="alarmName">Name of the alarm</string>
+    <string name="alarmSliderDescriptionHorizontal">Geseran weker: geser nengen kanggo mandeg, ngiwa kanggo tundha.</string>
+    <string name="alarmSliderDescriptionVertical">Geseran weker: geser munggah kanggo mandeg, mudhun kanggo tundha.</string>
+    <string name="alarmSliderOrientationHorizontal">Horisontal</string>
+    <string name="alarmSliderOrientationTitle">Arah geseran</string>
+    <string name="alarmSliderOrientationVertical">Vertikal</string>
     <string name="alarmStartDate">Alarm sabanjure nalika</string>
     <string name="alarmStartsFrom">from</string>
     <string name="alarmUpcoming">Alarm sabanjure</string>

@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">mờ dần trong thời gian</string>
     <string name="alarmFadeInMaxVolumePercent">âm lượng tối đa</string>
     <string name="alarmName">Tên báo động</string>
+    <string name="alarmSliderDescriptionHorizontal">Thanh trượt báo thức: trượt sang phải để dừng, sang trái để báo lại.</string>
+    <string name="alarmSliderDescriptionVertical">Thanh trượt báo thức: trượt lên để dừng, xuống để báo lại.</string>
+    <string name="alarmSliderOrientationHorizontal">Ngang</string>
+    <string name="alarmSliderOrientationTitle">Hướng thanh trượt</string>
+    <string name="alarmSliderOrientationVertical">Dọc</string>
     <string name="alarmStartDate">Bật báo thức tiếp theo</string>
     <string name="alarmStartsFrom">từ</string>
     <string name="alarmUpcoming">Báo thức sắp tới</string>

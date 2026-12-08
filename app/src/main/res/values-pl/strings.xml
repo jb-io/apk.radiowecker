@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">Czas zwiększania głośności</string>
     <string name="alarmFadeInMaxVolumePercent">maksymalna głośność</string>
     <string name="alarmName">Nazwa alarmu</string>
+    <string name="alarmSliderDescriptionHorizontal">Suwak alarmu: przesuń w prawo, aby wyłączyć, w lewo, aby drzemać.</string>
+    <string name="alarmSliderDescriptionVertical">Suwak alarmu: przesuń w górę, aby wyłączyć, w dół, aby drzemać.</string>
+    <string name="alarmSliderOrientationHorizontal">Poziomo</string>
+    <string name="alarmSliderOrientationTitle">Orientacja suwaka</string>
+    <string name="alarmSliderOrientationVertical">Pionowo</string>
     <string name="alarmStartDate">Następny alarm o</string>
     <string name="alarmStartsFrom">od</string>
     <string name="alarmUpcoming">Nadchodzący alarm</string>

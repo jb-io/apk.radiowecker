@@ -68,6 +68,7 @@ import android.widget.ProgressBar;
 import android.widget.RelativeLayout;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
 
@@ -101,6 +102,7 @@ import com.google.android.flexbox.FlexboxLayout;
 
 import java.io.File;
 import java.util.ArrayList;
+import java.util.Objects;
 import java.util.Random;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -220,12 +222,15 @@ public class NightDreamUI {
             Log.d(TAG, "onScale");
             float s = detector.getScaleFactor();
             clockLayoutContainer.applyScaleFactor(s);
+            keepClockInArea();
             return true;
         }
 
         @Override
         public void onScaleEnd(@NonNull ScaleGestureDetector detector) {
             Log.d(TAG, "onScaleEnd");
+            // the scale may be limited by the alarm slider, it is restored afterwards
+            if (clockArea != null) return;
             float s = clockLayout.getAbsScaleFactor();
             Configuration config = getConfiguration();
             settings.setScaleClock(s, config.orientation);
@@ -278,6 +283,12 @@ public class NightDreamUI {
     private LightSensorEventListener lightSensorEventListener = null;
     private float clockLayout_xDelta;
     private float clockLayout_yDelta;
+    // area of the clock container not covered by the alarm slider, null if not restricted
+    private AlarmSliderPlacement.Box clockArea = null;
+    private float clockXBeforeArea = 0.f;
+    private float clockYBeforeArea = 0.f;
+    // screen orientation of the saved position, undefined if no position was saved
+    private int clockOrientationBeforeArea = Configuration.ORIENTATION_UNDEFINED;
     private int vibrantColor = 0;
     private int vibrantColorDark = 0;
     private long lastAnimationTime = 0L;
@@ -516,6 +527,10 @@ public class NightDreamUI {
         UserInteractionObserver bottomPanelUserInteractionObserver = this::resetAlarmClockHideDelay;
         bottomPanelLayout.setUserInteractionObserver(bottomPanelUserInteractionObserver);
         alarmClock = bottomPanelLayout.getAlarmClock();
+        AlarmSliderView alarmSliderView = rootView.findViewById(R.id.alarmSlider);
+        alarmSliderView.setAnchorViews(bottomPanelLayout, clockLayoutContainer, clockLayout);
+        alarmSliderView.setOnClockAreaChangeListener(this::onClockAreaChanged);
+        alarmClock.setAlarmSliderView(alarmSliderView);
 
 
         exifView = new ExifView(mContext);
@@ -575,7 +590,7 @@ public class NightDreamUI {
             Configuration config = getConfiguration();
             clockLayout.updateLayout(clockLayoutContainer.getWidth(), config);
 
-            float s = getScaleFactor(config);
+            float s = constrainClockScale(getScaleFactor(config));
             // set the right scaling and position
             clockLayout.setScaleFactor(s, false);
             setClockPosition(config);
@@ -586,6 +601,8 @@ public class NightDreamUI {
             // finally zoom in
             clockLayout.setVisibility(View.VISIBLE);
             clockLayout.setScaleFactor(s, true);
+            // the size of the clock may have changed meanwhile
+            clockLayout.animate().withEndAction(NightDreamUI.this::keepClockInArea);
 
            // Utility.turnScreenOn(mContext);
             Utility.hideSystemUI(mContext);
@@ -648,8 +665,11 @@ public class NightDreamUI {
     };
 
     private void disableMoveClock() {
-        Configuration config = getConfiguration();
-        settings.setPositionClock(clockLayout.getX(), clockLayout.getY(), config.orientation);
+        // the position may be limited by the alarm slider, it is restored afterwards
+        if (clockArea == null) {
+            Configuration config = getConfiguration();
+            settings.setPositionClock(clockLayout.getX(), clockLayout.getY(), config.orientation);
+        }
         shallMoveClock = false;
         clockLayout.setupBackground(null);
 
@@ -1263,7 +1283,9 @@ public class NightDreamUI {
     private void setupAlarmClock() {
         bottomPanelLayout.setAlarmUseLongPress(settings.stopAlarmOnLongPress);
         bottomPanelLayout.setAlarmUseSingleTap(settings.stopAlarmOnTap);
-        bottomPanelLayout.setAlarmUseSlider(settings.stopAlarmWithSlider);
+        bottomPanelLayout.setAlarmUseSlider(
+                settings.stopAlarmWithSlider, settings.alarmSliderOrientation
+        );
         bottomPanelLayout.setRssEnabled(settings.isRssEnabled());
         bottomPanelLayout.setNotifyForUpComingAlarms(settings.notifyForUpcomingAlarms);
         bottomPanelLayout.setShowAlarmsPersistently(settings.showAlarmsPersistently);
@@ -1364,6 +1386,7 @@ public class NightDreamUI {
         } else {
             centerClockLayout();
         }
+        keepClockInArea();
     }
 
     public void setClockPosition(float x, float y) {
@@ -1371,9 +1394,10 @@ public class NightDreamUI {
 
             float scaled_width = clockLayout.getScaledWidth();
             float scaled_height = clockLayout.getScaledHeight();
+            AlarmSliderPlacement.Box area = getClockArea();
 
-            float rxpos = clockLayoutContainer.getWidth() - scaled_width;
-            float rypos = clockLayoutContainer.getHeight() - scaled_height;
+            float rxpos = area.right - scaled_width;
+            float rypos = area.bottom - scaled_height;
 
             if (x + (clockLayout.getWidth() - scaled_width) / 2 > rxpos) {
                 x = rxpos - ((clockLayout.getWidth() - scaled_width) / 2);
@@ -1383,12 +1407,12 @@ public class NightDreamUI {
                 y = rypos - ((clockLayout.getHeight() - scaled_height) / 2);
             }
 
-            if (x + (clockLayout.getWidth() - scaled_width) / 2 < 0) {
-                x = -((clockLayout.getWidth() - scaled_width) / 2);
+            if (x + (clockLayout.getWidth() - scaled_width) / 2 < area.left) {
+                x = area.left - ((clockLayout.getWidth() - scaled_width) / 2);
             }
 
-            if (y + (clockLayout.getHeight() - scaled_height) / 2 < 0) {
-                y = -((clockLayout.getHeight() - scaled_height) / 2);
+            if (y + (clockLayout.getHeight() - scaled_height) / 2 < area.top) {
+                y = area.top - ((clockLayout.getHeight() - scaled_height) / 2);
             }
             clockLayout.setX(x);
             clockLayout.setY(y);
@@ -1405,8 +1429,10 @@ public class NightDreamUI {
         if (settings.screenProtection != Settings.ScreenProtectionModes.MOVE) {
             return;
         }
-        int w = clockLayoutContainer.getWidth();
-        int h = clockLayoutContainer.getHeight();
+        // while the alarm slider is shown, the clock only moves in the area not covered by it
+        AlarmSliderPlacement.Box area = getClockArea();
+        int w = area.width();
+        int h = area.height();
 
         float scaledWidth = clockLayout.getScaledWidth();
         float scaledHeight = clockLayout.getScaledHeight();
@@ -1425,15 +1451,75 @@ public class NightDreamUI {
             i2 = (rypos > 0) ? random.nextInt(rypos) : 0;
         } else {
             int maxDelta = Utility.dpToPx(mContext, 30);
-            float currentLogicalX = clockLayout.getX() + offsetX;
-            float currentLogicalY = clockLayout.getY() + offsetY;
+            float currentLogicalX = clockLayout.getX() + offsetX - area.left;
+            float currentLogicalY = clockLayout.getY() + offsetY - area.top;
             i1 = (int) to_range(currentLogicalX + (random.nextInt(maxDelta * 2 + 1) - maxDelta), 0, rxpos);
             i2 = (int) to_range(currentLogicalY + (random.nextInt(maxDelta * 2 + 1) - maxDelta), 0, rypos);
         }
 
-        i1 -= (int) offsetX;
-        i2 -= (int) offsetY;
+        i1 += area.left - (int) offsetX;
+        i2 += area.top - (int) offsetY;
         clockLayout.animate().setDuration(screen_transition_animation_duration).x(i1).y(i2);
+    }
+
+    /**
+     * Called by the alarm slider: while it is shown, the clock is restricted to the area that
+     * is not covered by it. Afterwards the clock returns to its former position and scale.
+     */
+    private void onClockAreaChanged(@Nullable AlarmSliderPlacement.Box area) {
+        if (Objects.equals(area, clockArea)) {
+            // the size of the clock may have changed
+            keepClockInArea();
+            return;
+        }
+        Configuration config = getConfiguration();
+        if (clockArea == null) {
+            clockXBeforeArea = clockLayout.getX();
+            clockYBeforeArea = clockLayout.getY();
+            clockOrientationBeforeArea =
+                    zoomFinished ? config.orientation : Configuration.ORIENTATION_UNDEFINED;
+        }
+        clockArea = area;
+        // the initial zoom in respects the area by itself
+        if (!zoomFinished || clockLayout.getWidth() == 0) return;
+        clockLayout.animate().cancel();
+        clockLayout.setScaleFactor(constrainClockScale(getScaleFactor(config)));
+        if (area != null) {
+            keepClockInArea();
+        } else if (clockOrientationBeforeArea == config.orientation) {
+            setClockPosition(clockXBeforeArea, clockYBeforeArea);
+        } else {
+            setClockPosition(config);
+        }
+    }
+
+    @NonNull
+    private AlarmSliderPlacement.Box getClockArea() {
+        if (clockArea != null) return clockArea;
+        return new AlarmSliderPlacement.Box(
+                0, 0, clockLayoutContainer.getWidth(), clockLayoutContainer.getHeight()
+        );
+    }
+
+    /** Largest scale up to {@code scale} at which the clock fits into the clock area. */
+    private float constrainClockScale(float scale) {
+        if (clockArea == null) return scale;
+        float fit = AlarmSliderPlacement.fitScale(
+                clockArea, clockLayout.getWidth(), clockLayout.getHeight()
+        );
+        return Math.min(scale, fit);
+    }
+
+    /** Shrinks and moves the clock into the clock area if necessary. */
+    private void keepClockInArea() {
+        if (clockArea == null) return;
+        float scale = clockLayout.getAbsScaleFactor();
+        float fitted = constrainClockScale(scale);
+        if (fitted < scale) {
+            clockLayout.animate().cancel();
+            clockLayout.setScaleFactor(fitted);
+        }
+        setClockPosition(clockLayout.getX(), clockLayout.getY());
     }
 
     private float to_range(float value, float min, float max) {

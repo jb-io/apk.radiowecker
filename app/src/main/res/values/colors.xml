@@ -27,6 +27,8 @@
     <color name="material_grey">#9E9E9E</color>
     <color name="material_blue_grey">#607D8B</color>
     <color name="material_light_blue_grey">#9CCAE0</color>
+    <color name="alarm_slider_outline">#50FFFFFF</color>
+    <color name="alarm_slider_track">#99000000</color>
 
     <integer-array name="materialColors">
         <item>@color/material_red</item>

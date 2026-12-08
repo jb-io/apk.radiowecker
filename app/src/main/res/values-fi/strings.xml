@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">fade in duration</string>
     <string name="alarmFadeInMaxVolumePercent">maximum volume</string>
     <string name="alarmName">Name of the alarm</string>
+    <string name="alarmSliderDescriptionHorizontal">Hälytyksen liukusäädin: liu\'uta oikealle lopettaaksesi, vasemmalle torkkuaksesi.</string>
+    <string name="alarmSliderDescriptionVertical">Hälytyksen liukusäädin: liu\'uta ylös lopettaaksesi, alas torkkuaksesi.</string>
+    <string name="alarmSliderOrientationHorizontal">Vaakasuora</string>
+    <string name="alarmSliderOrientationTitle">Liukusäätimen suunta</string>
+    <string name="alarmSliderOrientationVertical">Pystysuora</string>
     <string name="alarmStartDate">Seuraava hälytys</string>
     <string name="alarmStartsFrom">Alkaa</string>
     <string name="alarmUpcoming">Tuleva hälytys</string>

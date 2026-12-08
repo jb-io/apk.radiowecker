@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">duração do desbotamento</string>
     <string name="alarmFadeInMaxVolumePercent">volume máximo</string>
     <string name="alarmName">Nome do alarme</string>
+    <string name="alarmSliderDescriptionHorizontal">Controle deslizante do alarme: deslize para a direita para parar, para a esquerda para adiar.</string>
+    <string name="alarmSliderDescriptionVertical">Controle deslizante do alarme: deslize para cima para parar, para baixo para adiar.</string>
+    <string name="alarmSliderOrientationHorizontal">Horizontal</string>
+    <string name="alarmSliderOrientationTitle">Orientação do controle deslizante</string>
+    <string name="alarmSliderOrientationVertical">Vertical</string>
     <string name="alarmStartDate">Próximo alarme ativado</string>
     <string name="alarmStartsFrom">De</string>
     <string name="alarmUpcoming">Próximo alarme</string>

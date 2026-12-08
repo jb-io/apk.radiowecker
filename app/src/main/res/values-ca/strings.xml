@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">s\'esvaeixen en la durada</string>
     <string name="alarmFadeInMaxVolumePercent">volum màxim</string>
     <string name="alarmName">Nom de l\'alarma</string>
+    <string name="alarmSliderDescriptionHorizontal">Control lliscant de l\'alarma: llisca a la dreta per aturar, a l\'esquerra per posposar.</string>
+    <string name="alarmSliderDescriptionVertical">Control lliscant de l\'alarma: llisca amunt per aturar, avall per posposar.</string>
+    <string name="alarmSliderOrientationHorizontal">Horitzontal</string>
+    <string name="alarmSliderOrientationTitle">Orientació del control lliscant</string>
+    <string name="alarmSliderOrientationVertical">Vertical</string>
     <string name="alarmStartDate">Pròxima alarma activada</string>
     <string name="alarmStartsFrom">des de</string>
     <string name="alarmUpcoming">Propera Alarma</string>

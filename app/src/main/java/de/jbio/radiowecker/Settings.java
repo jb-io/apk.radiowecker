@@ -103,6 +103,9 @@ public class Settings {
     public boolean stopAlarmOnTap = true;
     public boolean stopAlarmOnLongPress = false;
     public boolean stopAlarmWithSlider = false;
+    public static final String ALARM_SLIDER_ORIENTATION_HORIZONTAL = "horizontal";
+    public static final String ALARM_SLIDER_ORIENTATION_VERTICAL = "vertical";
+    public String alarmSliderOrientation = ALARM_SLIDER_ORIENTATION_HORIZONTAL;
     public boolean useAlarmSwipeGesture = false;
     public static final String ALARM_SWIPE_MODE_ALARM = "alarm";
     public static final String ALARM_SWIPE_MODE_POWER_NAP = "power_nap";
@@ -539,6 +542,9 @@ public class Settings {
         stopAlarmOnTap = optionsStopAlarms.contains("0");
         stopAlarmOnLongPress = optionsStopAlarms.contains("1");
         stopAlarmWithSlider = optionsStopAlarms.contains("2");
+        alarmSliderOrientation = settings.getString(
+                "alarmSliderOrientation", ALARM_SLIDER_ORIENTATION_HORIZONTAL
+        );
         if (!stopAlarmOnTap && !stopAlarmOnLongPress && !stopAlarmWithSlider) {
             stopAlarmOnTap = true;
         }

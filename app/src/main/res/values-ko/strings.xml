@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">커지는시간</string>
     <string name="alarmFadeInMaxVolumePercent">maximum volume</string>
     <string name="alarmName">Name of the alarm</string>
+    <string name="alarmSliderDescriptionHorizontal">알람 슬라이더: 오른쪽으로 밀어 중지, 왼쪽으로 밀어 다시 알림.</string>
+    <string name="alarmSliderDescriptionVertical">알람 슬라이더: 위로 밀어 중지, 아래로 밀어 다시 알림.</string>
+    <string name="alarmSliderOrientationHorizontal">가로</string>
+    <string name="alarmSliderOrientationTitle">슬라이더 방향</string>
+    <string name="alarmSliderOrientationVertical">세로</string>
     <string name="alarmStartDate">다음알람ON</string>
     <string name="alarmStartsFrom"> 시작</string>
     <string name="alarmUpcoming">Upcoming alarm</string>

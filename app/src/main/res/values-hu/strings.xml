@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">elhalványul az időtartam</string>
     <string name="alarmFadeInMaxVolumePercent">maximális hangerő</string>
     <string name="alarmName">A riasztó neve</string>
+    <string name="alarmSliderDescriptionHorizontal">Ébresztés csúszka: húzza jobbra a leállításhoz, balra a szundihoz.</string>
+    <string name="alarmSliderDescriptionVertical">Ébresztés csúszka: húzza felfelé a leállításhoz, lefelé a szundihoz.</string>
+    <string name="alarmSliderOrientationHorizontal">Vízszintes</string>
+    <string name="alarmSliderOrientationTitle">Csúszka iránya</string>
+    <string name="alarmSliderOrientationVertical">Függőleges</string>
     <string name="alarmStartDate">Következő riasztás bekapcsolva</string>
     <string name="alarmStartsFrom">-tól</string>
     <string name="alarmUpcoming">Közelgő riasztás</string>

@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">Temps de fondu</string>
     <string name="alarmFadeInMaxVolumePercent">volume maximal</string>
     <string name="alarmName">Nom de l\'alarme</string>
+    <string name="alarmSliderDescriptionHorizontal">Curseur d\'alarme : glisser vers la droite pour arrêter, vers la gauche pour répéter.</string>
+    <string name="alarmSliderDescriptionVertical">Curseur d\'alarme : glisser vers le haut pour arrêter, vers le bas pour répéter.</string>
+    <string name="alarmSliderOrientationHorizontal">Horizontal</string>
+    <string name="alarmSliderOrientationTitle">Orientation du curseur</string>
+    <string name="alarmSliderOrientationVertical">Vertical</string>
     <string name="alarmStartDate">Prochaine alarme</string>
     <string name="alarmStartsFrom">À partir de:</string>
     <string name="alarmUpcoming">Alarme à venir</string>

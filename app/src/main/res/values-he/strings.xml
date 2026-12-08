@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">fade in duration</string>
     <string name="alarmFadeInMaxVolumePercent">maximum volume</string>
     <string name="alarmName">Name of the alarm</string>
+    <string name="alarmSliderDescriptionHorizontal">מחוון התראה: החלק ימינה לעצירה, שמאלה לנודניק.</string>
+    <string name="alarmSliderDescriptionVertical">מחוון התראה: החלק למעלה לעצירה, למטה לנודניק.</string>
+    <string name="alarmSliderOrientationHorizontal">אופקי</string>
+    <string name="alarmSliderOrientationTitle">כיוון המחוון</string>
+    <string name="alarmSliderOrientationVertical">אנכי</string>
     <string name="alarmStartDate">Next alarm on</string>
     <string name="alarmStartsFrom">from</string>
     <string name="alarmUpcoming">ההתראה הבאה</string>

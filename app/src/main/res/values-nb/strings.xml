@@ -29,6 +29,11 @@ simply follow these steps
     <string name="alarmFadeInDurationSeconds">fade in duration</string>
     <string name="alarmFadeInMaxVolumePercent">maximum volume</string>
     <string name="alarmName">Name of the alarm</string>
+    <string name="alarmSliderDescriptionHorizontal">Alarmglidebryter: skyv til høyre for å stoppe, til venstre for å slumre.</string>
+    <string name="alarmSliderDescriptionVertical">Alarmglidebryter: skyv opp for å stoppe, ned for å slumre.</string>
+    <string name="alarmSliderOrientationHorizontal">Vannrett</string>
+    <string name="alarmSliderOrientationTitle">Retning på glidebryteren</string>
+    <string name="alarmSliderOrientationVertical">Loddrett</string>
     <string name="alarmStartDate">Dato</string>
     <string name="alarmStartsFrom">Fra</string>
     <string name="alarmUpcoming">Neste alarm</string>
